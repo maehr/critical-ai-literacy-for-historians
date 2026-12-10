@@ -2,17 +2,22 @@
 
 :::: {.callout-note collapse="true" title="AI log: your research journal for AI use (expand)"}
 
-An **AI log** is a short record of your AI use. In each entry you record five things: which material you entered, what you asked, what the AI answered, how you checked the answer, and how you decided.
+An **AI log** is a short record of your AI use.
+
+Document the AI interactions that are relevant to your work. Record how you assessed the results and which methodological decisions you derived from them. Support your assessment with concrete examples. Document the system used and the working environment once, and again when they change.
+
+The log records methodologically consequential decisions, not every interaction.
 
 The AI log works like a research journal. The way to the result stays traceable, for your readers and for you. You need the log later for the method section and for the disclosure of your AI use.
 
 The German version of this course calls this record the **KI-Protokoll**. The English literature also calls it an **audit trail**. That term comes from accounting. There, an auditor follows a trail of records and traces each figure back to its origin. Your log does the same for your work steps. In these exercises we use only the term AI log.
 
-::: callout-important
+::: callout-tip
 
-## Write each entry immediately
+## Record the wording immediately
 
-Write the entry directly after the work step, and not at the end of the exercise. After one hour you no longer know the exact wording of your prompt.
+Record the prompt of a relevant interaction directly after the work step, and not at the end of the exercise. After one hour you no longer know the exact wording of your prompt.
+
 :::
 
 ### Where you keep the log
@@ -26,18 +31,18 @@ You need no special tool. A text file or a document in your word processor is en
 
 ### How long an entry is
 
-An entry is short. It runs to five or ten lines and costs you one or two minutes. One entry covers one work step, that is one prompt and the answer that belongs to it.
+An entry is short, usually five to ten lines. It covers one interaction or a related sequence of prompts.
 
 Different rules apply to the prompt and to the answer:
 
 - **Prompt: verbatim.** Copy the prompt exactly as you entered it. If the prompt is very long, copy the core passage and shorten with `[…]`.
 - **Answer: summarized.** Summarize the answer in two or three sentences. Copy a passage verbatim only when you take that passage into your text, or when you want to document an error of the AI.
 
-Each exercise states how much it requires. Some exercises name a number of entries, and others name a length in words. If an exercise names nothing, write one entry for each work step with AI.
+The exercises do not prescribe a number of entries. You decide which interactions are relevant to your work.
 
-### Template for an entry
+### Example of a possible form
 
-Copy this table again for each entry.
+The following table is an example, not a required template. Use it, shorten it, or choose your own form.
 
 | Field                   | Content |
 | ----------------------- | ------- |
@@ -67,7 +72,7 @@ If you write in Markdown, copy this source text:
 | Reason (1 sentence)     |         |
 ```
 
-A list with the same fields is equally valid. Choose the form that you fill in faster.
+A list or running text is equally valid. Choose the form that suits your work.
 
 ### A filled-in entry as an example
 
@@ -85,7 +90,7 @@ The example comes from the exercise [Source Criticism](source-criticism-federal-
 | Decision                | Partly adopted.                                                                                                                                                                                                                                                           |
 | Reason (1 sentence)     | I adopt the author, the date and the interlocutor, I correct the text type to "memorandum", and I reject the reference as unsupported.                                                                                                                                    |
 
-The entry shows the normal case: one part of the answer is usable, one part is wrong, and one part has no support.
+In this example, one part of the answer is usable, one part is wrong, and one part has no support. Another answer can turn out quite differently.
 
 Note the third category. The student does not claim that the reference is invented. She records only what she can check: the reference is not in the material. Whether the holding exists is a different question. You can call a statement wrong only after you checked it. Until then it has no support. This distinction is the core of source criticism, and it also applies towards the AI.
 ::::

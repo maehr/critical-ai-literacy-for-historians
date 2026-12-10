@@ -12,7 +12,7 @@ author:
   affiliations:
   - University of Bern
 date: '2025-12-24'
-date-modified: "2026-08-16"
+date-modified: "2026-12-10"
 categories: [Methods]
 image: ../../assets/images/writing_Gemini_Generated_Image_ssnsi1ssnsi1ssns.png
 tags:
@@ -119,21 +119,22 @@ This exercise was translated automatically from the [German original](../../de/e
 
 ## Overview and Didactic Goal
 
-This exercise trains the **critical use of generative AI as a writing assistant** in several clearly delimited roles. The roles follow a typical academic writing process: **clarify the problem → develop ideas → structure → draft → revise → finalize**.
+This exercise trains the **critical use of generative AI as a writing assistant** in several clearly delimited roles. The nine roles are a collection of possible uses along an academic writing process (for example: clarify the problem, develop ideas, structure, draft, revise, finalize). You need neither to complete all of them nor to follow this order.
 
 The goal is not to "automate" the production of text. The goal is to raise the **quality of your decisions**: better research questions, more consistent arguments, more precise language. At the same time the **authorship** and the evidence stay traceable.
 
 ## At a Glance
 
-| Item                   | Value                                                                              |
-| ---------------------- | ---------------------------------------------------------------------------------- |
-| **Duration**           | about 45 to 60 minutes                                                             |
-| **Level**              | Beginner                                                                           |
-| **Core path**          | 1 → 2 → 3 → 4 → 6 → 8                                                              |
-| **Optional deepening** | 5 (blockages), 7 (style and translation), 9 (readability test)                     |
-| **Hand-in (minimum)**  | One revised section of text. [AI log](../glossary.qmd#gl-ki-protokoll): 6 entries. |
+| Item                  | Value                                                                                                                                                         |
+| --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Duration**          | about 45 to 60 minutes                                                                                                                                        |
+| **Level**             | Beginner                                                                                                                                                      |
+| **Core path**         | A free selection from roles 1–9, starting from a text of your own                                                                                             |
+| **Hand-in (minimum)** | One substantially revised argument. [AI log](../glossary.qmd#gl-ki-protokoll) of the relevant AI interactions and of the decisions that you derive from them. |
 
-The core path leads you to a revised text in 45 to 60 minutes. Each optional deepening costs about 15 minutes more. Write one entry in the AI log for each step of the core path.
+Start from an academic text of your own and choose suitable forms of AI support. Examine how they change the argument, the terminology and the presentation of historical connections. Justify your decisions in the revision.
+
+The AI log documents the AI interactions that are relevant for your work, and the methodological decisions that you derive from them. The steps, prompts and tables are suggestions, not binding procedures. Choose your own approach and justify your methodological decisions.
 
 ## What You Need
 
@@ -162,7 +163,7 @@ This exercise needs neither a web search nor a file upload. A free account is en
 **Other tools and access**
 
 - A fragment of your own topic, for example from a seminar paper. A section of half a page to one page is enough.
-- Your own bullet points or notes on the topic, at least 10 points.
+- Your own bullet points or notes on the topic.
 - A file for your AI log.
 
 {{< include ../_ai-requirements.qmd >}}
@@ -197,7 +198,7 @@ Use AI only as a **tool of transformation and verification** for _your_ material
 
 ## Structure of the Exercise
 
-The roles form **phases**. You can skip single steps. The core path in the section "At a glance" leads you through one complete round up to the revision.
+The roles are a collection of possible uses, not consecutive phases. Choose the roles that fit your text, and combine them freely. Drafting, translation, critique and revision are equally legitimate uses.
 
 1. **Comprehension checker** (clarify the task, identify blind spots)\
 2. **Brainstorming partner and devil's advocate** (open the space of ideas and find counter-arguments)\
@@ -223,7 +224,7 @@ Make the writing task and your own intent so precise that the later AI steps do 
 **Prompt scaffold**
 
 ```markdown
-You are a comprehension checker. Ask me 8–12 precise questions to clarify my writing task and my goal of argument.
+You are a comprehension checker. Ask me precise questions to clarify my writing task and my goal of argument.
 Mark:
 (1) the missing information,
 (2) the implicit assumptions,
@@ -243,8 +244,8 @@ Target group: …
 
 **Result:**
 
-- 1 revised task (3 to 5 sentences)
-- 3 defined key terms
+- a clarified task
+- defined key terms
 
 ## 2. Brainstorming Partner and Devil's Advocate
 
@@ -255,7 +256,7 @@ Generate ideas without inventing evidence, and think about counter-arguments and
 ### Task A: Brainstorming (oriented on ideas, neutral on evidence)
 
 ```markdown
-Role: brainstorming partner. Generate 12 possible lines of argument or hypotheses on my topic.
+Role: brainstorming partner. Generate possible lines of argument or hypotheses on my topic.
 Conditions:
 - Formulate each line as a claim that I can check (no facts).
 - For each line, state which kind of evidence I would need (source types, literature types).
@@ -284,9 +285,9 @@ Hypotheses: …
 
 **Result:**
 
-- 1 hypothesis or thesis with priority
-- 2 central counter-arguments
-- 1 planned stress test
+- a hypothesis or thesis with priority
+- central counter-arguments
+- a possible stress test
 
 ## 3. Structurer
 
@@ -321,8 +322,8 @@ Material (bullet points, notes): …
 
 **Result:**
 
-- 1 outline
-- 2 to 3 marked gaps in the evidence
+- an outline
+- marked gaps in the evidence
 
 ## 4. Text from Bullet Points
 
@@ -332,7 +333,7 @@ Have paragraphs written from your own material, without giving up control over t
 
 ### Task
 
-Choose **one** point of the outline (for example "main argument 1") and supply 8 to 12 bullet points (evidence, observations, quotations or paraphrases, terms).
+Choose **one** point of the outline (for example "main argument 1") and supply bullet points (evidence, observations, quotations or paraphrases, terms).
 
 ```markdown
 Role: text generator from bullet points.
@@ -349,12 +350,12 @@ Bullet points: …
 ### Critical Comparison
 
 - Delete every sentence that you cannot trace directly to your bullet points.\
-- Check the terminology: where does the AI smooth a term impermissibly (for example "state", "society", "actor")?
+- Check the terminology: how does the AI change your terms (for example "state", "society", "actor")?
 
 **Result:**
 
-- 1 paragraph
-- 1 second version of the paragraph, in which you sharpened 3 to 5 sentences yourself
+- a paragraph
+- a second version, in which you sharpened the argument yourself
 
 ## 5. Blockage Solver
 
@@ -362,7 +363,7 @@ Bullet points: …
 
 Solve local problems (transitions, opening sentences, definitions of terms), without a rewrite of the text.
 
-### Micro-Exercises (Choose 2)
+### Micro-Exercises (Choose as Needed)
 
 **A) Build a transition**
 
@@ -400,8 +401,8 @@ Text: …
 
 **Result:**
 
-- 1 revised transition or 1 revised definition
-- 1 short reason why you chose this variant
+- a revised transition or a revised definition
+- a short reason for your choice
 
 ## 6. Logic Checker
 
@@ -419,7 +420,7 @@ Analyse my text (max. 300 words) as an argument map:
 3) the explicit evidence (from the text)
 4) the implicit premises (that I apparently presuppose)
 5) the possible jumps in logic or contradictions
-Then give 5 concrete recommendations for a revision, ordered by effect.
+Then give concrete recommendations for a revision, ordered by effect.
 Text: …
 ```
 
@@ -430,8 +431,8 @@ Text: …
 
 **Result:**
 
-- 1 argument map
-- 2 targeted revisions in the text, with a note on what improved logically
+- an argument map
+- targeted revisions in the text, with a reason how they change the argument
 
 ## 7. Copy Editor and Translator
 
@@ -466,9 +467,8 @@ Target language: …
 
 **Result:**
 
-- 1 corrected version
-- optional: 1 translation
-- optional: 1 glossary
+- a corrected version
+- optional: a translation and a glossary
 
 ## 8. Abstract Writer
 
@@ -497,8 +497,8 @@ Text base: …
 
 **Result:**
 
-- 1 abstract
-- 1 meta comment in 2 sentences: what did the AI emphasize wrongly, and what did it leave out?
+- an abstract
+- a short comment: how does the abstract weight your argument compared with your text?
 
 ## 9. Comprehension Checker (Second Run)
 
@@ -520,17 +520,17 @@ Text: …
 
 **Result:**
 
-- 3 sharpened passages in the text, each revised in 1 to 2 sentences
+- sharpened passages in the text, with the reason for each revision
 
 ## Learning Outcome
 
 At the end you hold a small package of artifacts that you can reuse in your academic work:
 
 - an outline (with the gaps in evidence)\
-- 1 to 3 revised paragraphs (with traceable revisions)\
+- a substantially revised argument (with traceable revisions)\
 - an argument map (from the logic check)\
 - an abstract (and, as an option, a translation and a glossary)\
-- an AI log with at least 6 entries
+- an AI log of the relevant AI interactions and of the decisions derived from them
 
 ## Further Resources
 

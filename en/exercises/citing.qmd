@@ -10,7 +10,7 @@ author:
     affiliations:
       - "University of Bern"
 date: "2025-12-29"
-date-modified: "2026-08-16"
+date-modified: "2026-12-10"
 categories: [Methods]
 image: ../../assets/images/citing_Gemini_Generated_Image_331x2e331x2e331x.png
 tags:
@@ -118,13 +118,13 @@ The exercise has two parts. The first part covers the **citation** of sources an
 
 ## At a Glance
 
-| Item                   | Value                                                                               |
-| ---------------------- | ----------------------------------------------------------------------------------- |
-| **Duration**           | about 90 minutes                                                                    |
-| **Level**              | Beginner                                                                            |
-| **Core path**          | exercise 1 → exercise 2 → exercise 3                                                |
-| **Optional deepening** | the variant with an article behind a paywall                                        |
-| **Hand-in (minimum)**  | One disclosure of the AI use. [AI log](../glossary.qmd#gl-ki-protokoll): 4 entries. |
+| Item                   | Value                                                                                      |
+| ---------------------- | ------------------------------------------------------------------------------------------ |
+| **Duration**           | about 90 minutes                                                                           |
+| **Level**              | Beginner                                                                                   |
+| **Core path**          | exercise 1 → exercise 2 → exercise 3                                                       |
+| **Optional deepening** | the variant with an article behind a paywall                                               |
+| **Hand-in (minimum)**  | One disclosure of the AI use, derived from your [AI log](../glossary.qmd#gl-ki-protokoll). |
 
 All three exercises belong to the core path. The optional deepening costs about 20 minutes more.
 
@@ -132,12 +132,14 @@ All three exercises belong to the core path. The optional deepening costs about 
 
 ## Bring your AI log
 
-Exercise 3 works with the AI log from the earlier exercises. Without this log you cannot write a disclosure.
+Exercise 3 works with the AI log from the earlier exercises. The log is the basis for your disclosure.
 
 Do you have no log yet? Work through the exercise [Prompt Engineering](prompt-engineering.qmd) first. You set up your log there.
 :::
 
 ## What You Need
+
+The steps, prompts and tables are suggestions, not binding procedures. Choose your own approach and justify your methodological decisions.
 
 **Subject knowledge**
 
@@ -261,7 +263,7 @@ In the other exercises you keep an **AI log**. The log is your private record of
 | Purpose   | reconstruction of the work process  | transparency and responsibility  |
 | Time      | continuous during the work          | at the end, derived from the log |
 
-**Rule to remember**: without a log you cannot write a truthful disclosure.
+**Rule to remember**: the AI log is a basis for a traceable disclosure of AI use.
 
 ### When Must I Disclose?
 
@@ -358,7 +360,7 @@ Model for a footnote:
    [date of generation], [public link, if one exists].
 ```
 
-An AI text is neither a source nor secondary literature. It supports nothing. Treat every statement of the AI as a **hypothesis for a search** that you must verify externally.
+AI-generated texts are not independent evidence for the historical claims they contain. They can, however, themselves be the object of historical source criticism. Treat every statement of the AI as a **hypothesis for a search** that you must verify externally.
 
 ### Model Example: A Disclosure in a Seminar Paper
 
@@ -389,7 +391,7 @@ with the original (wording and page number).
 Responsibility: the content of this work is my own achievement. I answer for
 all statements and for all references.
 
-The complete AI log holds 14 entries. It exists and can be inspected on request.
+The complete AI log exists and can be inspected on request.
 
 [Place], [date]
 [Name]
@@ -460,10 +462,10 @@ YOUR PROMPT
 
 :::
 
-Compare the answer with your manual citation, with the official citation recommendations on the publisher page, and with the DOI import in Zotero. Test further sources of secondary literature (other articles, monographs).
+Compare the answer with your manual citation, with the official citation recommendations on the publisher page, and with the DOI import in Zotero. You can also test further secondary literature, for example other articles or monographs.
 
-- Do all items agree?
-- Do you find systematic deviations, for example in page numbers, editors or journal titles?
+- How do the details given by the AI differ from the checked citation?
+- Which patterns do the differences show, for example in page numbers, editors or journal titles?
 
 ## Exercise 2: AI-Assisted Summary with Original Quotations
 
@@ -474,8 +476,8 @@ Use only original quotations from the article, and cite them according to the Ch
 
 Check the answer against the original article. The PDF is freely available, so you can look up every quotation directly.
 
-- Do the quotations agree with the original text (wording, page number)?
-- Did the answer render the context of the quotations correctly?
+- How do you assess the agreement of the quotations with the original text (wording, page number)?
+- How do you assess the rendering of the context of the quotations?
 
 ## Exercise 3: Declare Your Own AI Use
 
@@ -489,7 +491,7 @@ You write a complete disclosure for a piece of your own work. You derive this di
 2. Search for the binding rule of your institution with the procedure in the section [Find the binding rules](#find-the-binding-rules).
 3. Assign each entry of the log to a purpose, for example search, outline or language.
 4. Write the disclosure after the model example. Use all six items.
-5. Name at least one task for which you used no AI.
+5. Disclose which work you did yourself and which you delegated to AI. Also name checks you left undone.
 
 ### Task with AI
 
@@ -514,11 +516,11 @@ with [MISSING].
 
 Compare the draft of the AI with your own version.
 
-- Which items did the AI invent or embellish?
-- Which gaps in the log did the AI make visible?
+- How does the draft of the AI differ from your version?
+- What does the draft show about how complete your log is?
 - Does the draft meet the rule of your institution?
 
-Correct every wrong item by hand. You answer for the disclosure, and not the AI.
+Check every item and correct by hand what is not accurate. You answer for the disclosure, and not the AI.
 
 ## Learning Outcome
 
@@ -527,7 +529,7 @@ You take four results away from this exercise:
 1. a comparison of AI citations with the checked citation, from exercise 1 and exercise 2
 2. a finished **disclosure** for a piece of your own work, from exercise 3
 3. the place where you found the binding rule of your institution, noted in the AI log
-4. an AI log with at least 4 entries from this exercise
+4. an AI log that documents the AI interactions relevant to your work and the methodological decisions derived from them, and the check of the relevant citations
 
 ## Further Resources
 

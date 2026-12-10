@@ -513,7 +513,7 @@ Protokoll fehlt, mit [FEHLT].
 Vergleichen Sie den Entwurf der KI mit Ihrer eigenen Fassung.
 
 - Wie unterscheidet sich der Entwurf der KI von Ihrer Fassung?
-- Welche Lücken im Protokoll macht der Entwurf sichtbar?
+- Was zeigt der Entwurf über die Vollständigkeit Ihres Protokolls?
 - Erfüllt der Entwurf die Vorgabe Ihrer Institution?
 
 Prüfen Sie jede Angabe und korrigieren Sie, was nicht zutrifft, von Hand. Sie verantworten die Offenlegung, nicht die KI.

@@ -294,7 +294,7 @@ Wichtig:
 
 ### Reflexionsauftrag
 
-- Wie beurteilen Sie die Zuverlässigkeit der Antwort zur Überlieferung? Was ergänzt die KI, und worauf stützt sie diese Ergänzungen?
+- Wie beurteilen Sie die Zuverlässigkeit der Antwort zur Überlieferung? Ergänzt die KI Angaben, die nicht im Material stehen, und worauf stützt sie diese?
 - Wie verhalten sich die Metadaten in der Antwort zu den Angaben der Dodis-Edition?
 - Inwiefern zwingt die explizite Kennzeichnung der Ebenen zu methodischer Klarheit?
 
@@ -569,7 +569,7 @@ Das KI-Protokoll dokumentiert die KI-Interaktionen, die für Ihre Arbeit relevan
 
 - Welche Prompts haben Sie verwendet (wörtlich)?
 - Welche Antworten waren hilfreich (und warum)?
-- Wie beurteilen Sie die Zuverlässigkeit der Antworten, etwa im Hinblick auf Verkürzungen oder Verallgemeinerungen?
+- Wie beurteilen Sie die Zuverlässigkeit der Antworten?
 - Wie unterscheidet sich Ihre Interpretation von der KI-gestützten Interpretation (Kontextualisierung, Gewichtung von Aussagen, Perspektivität, Erkenntniswert)?
 - Welche Schritte blieben **unvermeidlich menschliche Entscheidungen** (z. B. Auswahl der Forschungsfrage, Gewichtung von Evidenz, Kontextentscheidungen)?
 

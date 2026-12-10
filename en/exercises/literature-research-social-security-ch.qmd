@@ -10,7 +10,7 @@ author:
     affiliations:
       - "University of Bern"
 date: "2025-12-29"
-date-modified: "2026-08-16"
+date-modified: "2026-12-10"
 categories: [Methods]
 image: ../../assets/images/literature_research_Gemini_Generated_Image_77nsl877nsl877ns.png
 tags:
@@ -105,13 +105,13 @@ The exercise follows a circular process of search and analysis. It starts from a
 
 ## At a Glance
 
-| Item                   | Value                                                                                                                                                                          |
-| ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| **Duration**           | about 1 working day (6 to 8 hours)                                                                                                                                             |
-| **Level**              | Intermediate                                                                                                                                                                   |
-| **Core path**          | 1 → 2 → 3 → 5 → 6 → 8 → 9                                                                                                                                                      |
-| **Optional deepening** | 4 (special paths), 7 (mapping the debate), the advanced track                                                                                                                  |
-| **Hand-in (minimum)**  | [Search log](../glossary.qmd#gl-rechercheprotokoll): 12 entries. [Reject log](../glossary.qmd#gl-reject-log): 5 entries. [AI log](../glossary.qmd#gl-ki-protokoll): 4 entries. |
+| Item                   | Value                                                                                                                                                                                                          |
+| ---------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Duration**           | about 1 working day (6 to 8 hours)                                                                                                                                                                             |
+| **Level**              | Intermediate                                                                                                                                                                                                   |
+| **Core path**          | 1 → 2 → 3 → 5 → 6 → 8 → 9                                                                                                                                                                                      |
+| **Optional deepening** | 4 (special paths), 7 (mapping the debate), the advanced track                                                                                                                                                  |
+| **Hand-in (minimum)**  | [Search log](../glossary.qmd#gl-rechercheprotokoll) with a section on the search and [Reject log](../glossary.qmd#gl-reject-log). [AI log](../glossary.qmd#gl-ki-protokoll) with the relevant AI interactions. |
 
 Split the working day over two or three sessions. The core path leads you to a precise research question. The optional deepening costs about 2 hours more.
 
@@ -414,9 +414,9 @@ Mark which 3 would be indispensable for a section on the state of research, and 
 
 ### Critical Check
 
-Keep a section _reject log_ in your search log: at least 5 hits that you rejected although they looked plausible, with the reason for the rejection (wrong period, wrong arena, popular science only, and so on).
+Keep a section _reject log_ in your search log: note the hits that you rejected although they looked plausible, with the reason for the rejection (wrong period, wrong arena, popular science only, and so on).
 
-**Deliverable**: a snowball list of at least 30 references and a section _reject log_ with at least 5 entries.
+**Deliverable**: a snowball list and a section _reject log_.
 
 ## 6. Screening and Quality Assessment: Relevance, Argument, Method, Evidence
 
@@ -512,10 +512,10 @@ Work with literature as a traceable research process, oriented on the FAIR princ
 
 ### Minimum Requirements
 
-- **Search log, section on the search**: date, system, query, filters, hits, selection rules (12 entries or more)
+- **Search log, section on the search**: date, system, query, filters, hits, selection rules
 - **Export from the reference manager or in BibTeX**: a versioned state with a date, and a strategy for duplicates
 - **Search log, section on decisions**: why you adopted or rejected a title (in keywords)
-- **AI log (appendix)**: 4 entries or more, each with the prompt, the shortened answer, your corrections or rejections, and the purpose of use
+- **AI log (appendix)**: the relevant AI interactions, each with the prompt, the shortened answer, your corrections or rejections, and the purpose of use, and the methodological decisions that follow from them
 
 ::: callout-warning
 
@@ -534,11 +534,11 @@ In this exercise, AI can help you to widen the search space and to structure tex
 At the end you hold these artifacts:
 
 1. A statement of focus and a map of the debate (1 to 2 pages)
-2. A search log with a section on the search (12 entries or more) and a section _reject log_ (5 entries or more)
+2. A search log with a section on the search and a section _reject log_
 3. A short annotated bibliography (10 to 15 titles)
 4. A memo on the debate (400 to 600 words)
 5. The gap in research, the research question and the field of risk (about 1 page)
-6. An AI log (appendix, 4 entries or more)
+6. An AI log (appendix)
 
 One methodological insight comes on top: you can give reasons for which hits a catalogue shows, and which ones it hides systematically.
 

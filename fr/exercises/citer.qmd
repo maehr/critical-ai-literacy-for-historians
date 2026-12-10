@@ -10,7 +10,7 @@ author:
     affiliations:
       - "Université de Berne"
 date: "2025-12-29"
-date-modified: "2026-08-17"
+date-modified: "2026-12-10"
 categories: [Méthodes]
 image: ../../assets/images/citing_Gemini_Generated_Image_331x2e331x2e331x.png
 tags:
@@ -118,13 +118,13 @@ L'exercice a deux parties. La première partie traite de la **citation** des sou
 
 ## En un coup d'œil
 
-| Indication                      | Valeur                                                                                        |
-| ------------------------------- | --------------------------------------------------------------------------------------------- |
-| **Durée**                       | env. 90 minutes                                                                               |
-| **Niveau**                      | Beginner                                                                                      |
-| **Parcours principal**          | Exercice 1 → exercice 2 → exercice 3                                                          |
-| **Approfondissement optionnel** | La variante avec un article derrière un péage                                                 |
-| **Rendu (minimum)**             | Une déclaration de l'usage de l'IA. [Journal IA](../glossary.qmd#gl-ki-protokoll): 4 entrées. |
+| Indication                      | Valeur                                                                                              |
+| ------------------------------- | --------------------------------------------------------------------------------------------------- |
+| **Durée**                       | env. 90 minutes                                                                                     |
+| **Niveau**                      | Beginner                                                                                            |
+| **Parcours principal**          | Exercice 1 → exercice 2 → exercice 3                                                                |
+| **Approfondissement optionnel** | La variante avec un article derrière un péage                                                       |
+| **Rendu (minimum)**             | Une déclaration de l'usage de l'IA, dérivée de votre [journal IA](../glossary.qmd#gl-ki-protokoll). |
 
 Les trois exercices font tous partie du parcours principal. L'approfondissement optionnel coûte environ 20 minutes de plus.
 
@@ -132,12 +132,14 @@ Les trois exercices font tous partie du parcours principal. L'approfondissement 
 
 ## Apportez votre journal IA
 
-L'exercice 3 travaille avec le journal IA des exercices précédents. Sans ce journal, vous ne pouvez pas écrire de déclaration.
+L'exercice 3 travaille avec le journal IA des exercices précédents. Le journal est la base de votre déclaration.
 
 Vous n'avez pas encore de journal? Faites d'abord l'exercice [Prompt Engineering](prompt-engineering.qmd). Vous y créez votre journal.
 :::
 
 ## Ce dont vous avez besoin
+
+Les étapes, les prompts et les tableaux sont des suggestions, non des procédures contraignantes. Choisissez vous-même votre démarche et justifiez vos décisions méthodologiques.
 
 **Connaissances disciplinaires**
 
@@ -261,7 +263,7 @@ Dans les autres exercices, vous tenez un **journal IA**. Le journal est votre pr
 | But             | reconstruction du processus de travail     | transparence et responsabilité            |
 | Moment          | en continu pendant le travail              | à la fin, dérivée du journal              |
 
-**Règle à retenir**: sans journal, vous ne pouvez pas écrire de déclaration conforme à la vérité.
+**Règle à retenir**: le journal IA est une base pour une déclaration traçable de l'usage de l'IA.
 
 ### Quand dois-je déclarer?
 
@@ -358,7 +360,7 @@ Modèle de note de bas de page:
    [date de production], [lien public, s'il existe].
 ```
 
-Un texte produit par l'IA n'est ni une source ni de la littérature secondaire. Il ne prouve rien. Traitez chaque affirmation de l'IA comme une **hypothèse de recherche** que vous devez vérifier à l'extérieur.
+Les textes produits par l'IA ne constituent pas des preuves autonomes des affirmations historiques qu'ils contiennent. Ils peuvent toutefois eux-mêmes devenir l'objet d'une critique historique des sources. Traitez chaque affirmation de l'IA comme une **hypothèse de recherche** que vous devez vérifier à l'extérieur.
 
 ### Exemple type: une déclaration dans un travail de séminaire
 
@@ -390,8 +392,7 @@ avec l'original (formulation et numéro de page).
 Responsabilité: le contenu de ce travail est ma propre prestation. Je réponds
 de toutes les affirmations et de toutes les références.
 
-Le journal IA complet compte 14 entrées. Il existe et peut être consulté sur
-demande.
+Le journal IA complet existe et peut être consulté sur demande.
 
 [Lieu], [date]
 [Nom]
@@ -463,10 +464,10 @@ VOTRE PROMPT
 
 :::
 
-Comparez la réponse avec votre citation manuelle, avec les recommandations de citation officielles de la page de l'éditeur, ou avec l'import par DOI dans votre logiciel de gestion bibliographique. Testez d'autres sources de littérature secondaire (d'autres articles, des monographies).
+Comparez la réponse avec votre citation manuelle, avec les recommandations de citation officielles de la page de l'éditeur, ou avec l'import par DOI dans votre logiciel de gestion bibliographique. Vous pouvez aussi tester d'autres ouvrages de littérature secondaire, par exemple d'autres articles ou des monographies.
 
-- Toutes les indications concordent-elles?
-- Y a-t-il des écarts systématiques (par exemple sur les numéros de page, les éditeurs, les titres de revue)?
+- En quoi les indications de l'IA diffèrent-elles de la citation vérifiée?
+- Quels schémas les différences révèlent-elles, par exemple sur les numéros de page, les éditeurs ou les titres de revue?
 
 ## Exercice 2: résumé assisté par l'IA avec citations originales
 
@@ -477,8 +478,8 @@ Utilise uniquement des citations originales de l'article et cite-les selon le Ch
 
 Vérifiez la réponse contre l'article original. Le PDF est librement disponible, vous pouvez donc consulter chaque citation directement.
 
-- Les citations concordent-elles avec le texte original (formulation, numéro de page)?
-- Le contexte de sens des citations a-t-il été restitué correctement?
+- Comment évaluez-vous la concordance des citations avec le texte original (formulation, numéro de page)?
+- Comment évaluez-vous la restitution du contexte de sens des citations?
 
 ## Exercice 3: déclarer votre propre usage de l'IA
 
@@ -492,7 +493,7 @@ Vous écrivez une déclaration complète pour un travail à vous. Vous dérivez 
 2. Cherchez la règle contraignante de votre institution, selon la procédure de la section [Trouver les règles contraignantes](#sec-regles-contraignantes).
 3. Rattachez chaque entrée du journal à un but, par exemple la recherche, le plan ou la langue.
 4. Écrivez la déclaration d'après l'exemple type. Utilisez les six indications.
-5. Nommez au moins une tâche pour laquelle vous n'avez employé aucune IA.
+5. Déclarez quels travaux vous avez réalisés vous-même et lesquels vous avez délégués à l'IA. Nommez aussi les vérifications omises.
 
 ### Tâche au moyen de l'IA
 
@@ -517,11 +518,11 @@ absente du journal.
 
 Comparez le projet de l'IA avec votre propre version.
 
-- Quelles indications l'IA a-t-elle inventées ou embellies?
-- Quelles lacunes du journal l'IA a-t-elle rendues visibles?
+- En quoi le projet de l'IA diffère-t-il de votre version?
+- Que révèle le projet sur l'exhaustivité de votre journal?
 - Le projet satisfait-il la consigne de votre institution?
 
-Corrigez à la main chaque indication fausse. C'est vous qui répondez de la déclaration, et non l'IA.
+Vérifiez chaque indication et corrigez à la main ce qui est inexact. C'est vous qui répondez de la déclaration, et non l'IA.
 
 ## Résultat d'apprentissage
 
@@ -530,7 +531,7 @@ Vous retirez quatre résultats de cet exercice:
 1. une comparaison des citations produites par l'IA avec la citation vérifiée, issue des exercices 1 et 2
 2. une déclaration achevée pour un travail à vous, issue de l'exercice 3
 3. la référence de la règle contraignante de votre institution, notée dans le journal IA
-4. un journal IA avec au moins 4 entrées provenant de cet exercice
+4. un journal IA qui documente les interactions avec l'IA pertinentes pour votre travail et les décisions méthodologiques qui en découlent, ainsi que la vérification des citations pertinentes
 
 ## Ressources complémentaires
 

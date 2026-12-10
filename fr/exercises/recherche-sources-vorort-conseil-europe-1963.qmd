@@ -10,7 +10,7 @@ author:
     affiliations:
       - "Université de Berne"
 date: "2025-12-29"
-date-modified: "2026-08-17"
+date-modified: "2026-12-10"
 categories: [Sources]
 image: ../../assets/images/source_research_Gemini_Generated_Image_u5ngfyu5ngfyu5ng.png
 tags:
@@ -66,19 +66,19 @@ Dans le travail en archives, tenez compte des **délais de protection, des condi
 
 ## En un coup d'œil
 
-| Indication                      | Valeur                                                                                                                                            |
-| ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Durée**                       | plusieurs jours, dont environ 6 à 8 heures devant l'écran                                                                                         |
-| **Niveau**                      | Advanced                                                                                                                                          |
-| **Parcours principal**          | 1 → 2 → 3 → 4 → 6 → 7 → 8                                                                                                                         |
-| **Approfondissement optionnel** | 5 (littérature secondaire et ouvrages de référence)                                                                                               |
-| **Rendu (minimum)**             | [Journal de recherche documentaire](../glossary.qmd#gl-rechercheprotokoll): 15 entrées. [Journal IA](../glossary.qmd#gl-ki-protokoll): 3 entrées. |
+| Indication                      | Valeur                                                                                                                                                                              |
+| ------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Durée**                       | plusieurs jours, dont environ 6 à 8 heures devant l'écran                                                                                                                           |
+| **Niveau**                      | Advanced                                                                                                                                                                            |
+| **Parcours principal**          | 1 → 2 → 3 → 4 → 6 → 7 → 8                                                                                                                                                           |
+| **Approfondissement optionnel** | 5 (littérature secondaire et ouvrages de référence)                                                                                                                                 |
+| **Rendu (minimum)**             | [Journal de recherche documentaire](../glossary.qmd#gl-rechercheprotokoll) de vos recherches. [Journal IA](../glossary.qmd#gl-ki-protokoll) des interactions pertinentes avec l'IA. |
 
 ::: callout-important
 
 ## Cet exercice est un projet de recherche de plusieurs jours
 
-Cet exercice n'est pas un exercice d'un après-midi. Vous ouvrez cinq portails, vous menez au moins dix recherches documentées, et vous établissez une liste restreinte de dix unités d'archives.
+Cet exercice n'est pas un exercice d'un après-midi. Vous travaillez avec plusieurs portails, vous documentez vos recherches, et vous établissez une liste restreinte motivée d'unités d'archives.
 
 Planifiez le travail en trois étapes:
 
@@ -92,6 +92,8 @@ Si vous voulez vraiment consulter les dossiers, comptez des semaines supplément
 :::
 
 ## Ce dont vous avez besoin
+
+Développez et testez des stratégies de recherche appropriées. Discutez de la manière dont l'IA, le catalogage des fonds et l'infrastructure de recherche influencent la sélection et la visibilité des sources historiques. Les étapes, les prompts et les tableaux sont des suggestions, et non des procédures obligatoires. Choisissez vous-même votre démarche et justifiez vos décisions méthodologiques.
 
 **Connaissances disciplinaires**
 
@@ -167,7 +169,7 @@ Esquissez en 10 minutes un modèle de travail du _processus de décision_ (acteu
 ### Tâche (exploration par l'IA)
 
 ```markdown
-Décompose la question de recherche en 4–6 sous-questions, chacune vérifiable sur les sources.
+Décompose la question de recherche en sous-questions, chacune vérifiable sur les sources.
 Pour chaque sous-question, indique quels types de documents pourraient servir de preuve.
 ```
 
@@ -209,7 +211,7 @@ Attribue chaque source à une arène (Conseil fédéral / département / parleme
 
 ### Réflexion
 
-Où l'IA «invente»-t-elle typiquement des sources (par exemple des procès-verbaux ou des lettres apparemment concrets, sans référence)? Notez trois champs de risque.
+Comment évaluez-vous la fiabilité des références de sources dans la réponse? Vérifiez si les sources citées sont attestées, et notez les champs de risque que vous reconnaissez ainsi.
 
 ## 3. Recherche systématique I: cadre de contexte par les sources tertiaires
 
@@ -223,25 +225,27 @@ Construire un **cadre de référence d'orientation** avant que la recherche appr
 - [Dodis: Adhésion au Conseil de l'Europe 1963](https://www.dodis.ch/fr/adhesion-au-conseil-de-l-europe-1963)
 - [Année Politique Suisse: Conseil de l'Europe](https://anneepolitique.swiss/articles?keywords%5B%5D=99)
 - [Publications officielles de la Suisse (Archives fédérales)](https://www.amtsdruckschriften.bar.admin.ch/)
-- [chgov.bar.admin.ch (Archives fédérales)](https://www.chgov.bar.admin.ch/)
-- [e-newspaperarchives.ch (Bibliothèque de l'EPF de Zurich)](https://www.e-newspaperarchives.ch/)
-- [Archives Online (archives cantonales de Suisse)](https://www.archives-online.org/)
+- [Procès-verbaux du Conseil fédéral 1848–1975 (chgov.bar.admin.ch, Archives fédérales)](https://www.chgov.bar.admin.ch/)
+- [e-newspaperarchives.ch (Bibliothèque nationale suisse)](https://www.e-newspaperarchives.ch/)
+- [Archives Online (Archives fédérales et archives d'État et cantonales)](https://www.archives-online.org/)
 - [e-periodica.ch (Bibliothèque de l'EPF de Zurich)](https://www.e-periodica.ch/)
 - [Projet IMPRESSO](https://impresso-project.ch/)
 - [Memobase](https://memobase.ch/)
 - [swisscollections.ch](https://swisscollections.ch/)
 
+Chaque portail a sa propre logique de recherche. Les portails diffèrent par exemple selon qu'ils interrogent le plein texte ou seulement les données de catalogue, et selon qu'ils prennent en charge les opérateurs booléens, les expressions et la troncature. Lisez la page d'aide du portail avant d'interpréter les résultats et les résultats nuls.
+
 ### Tâche (l'IA comme assistante de recherche, et non comme source)
 
 ```markdown
-Établis une liste de 15 lieux de recherche (portails, catalogues, éditions, archives, bases de données)
+Établis une liste de lieux de recherche (portails, catalogues, éditions, archives, bases de données)
 qui pourraient être pertinents pour la question du Vorort et de l'adhésion au Conseil de l'Europe en 1963.
 Pour chaque lieu de recherche, indique 1–2 types de résultats typiques (par exemple message, procès-verbal, dossier, article de journal).
 ```
 
 ### Validation
 
-- Ouvrez au moins **5** lieux de recherche nommés et testez **2** requêtes dans chacun.
+- Ouvrez les lieux de recherche qui vous semblent adaptés à votre stratégie et testez plusieurs requêtes. Évaluez la fiabilité de la liste de l'IA.
 - Documentez les **résultats nuls** (mauvaise arène, mauvais terme, mauvaise période, numérisation manquante).
 
 ## 4. Recherche systématique II: catalogues, bases de données, publications officielles
@@ -261,7 +265,7 @@ Développer les termes de recherche comme des **hypothèses testables**, termino
 ### Tâche B (assistée par l'IA): listes de synonymes contrôlées
 
 ```markdown
-Établis pour les trois champs conceptuels (acteur / institution-événement / processus) 12–20 termes de recherche chacun.
+Établis pour les trois champs conceptuels (acteur / institution-événement / processus) une liste de termes de recherche.
 Conditions:
 - Sortir DE/FR/EN séparément
 - Tenir compte des graphies historiques et des abréviations
@@ -278,7 +282,7 @@ Conditions:
 
 ### Objectif
 
-Créer une base de départ solide en littérature secondaire, bibliographies comprises.
+Créer une base de départ solide en littérature secondaire, bibliographies comprises. Cette étape est optionnelle. Elle mène à davantage de littérature si votre question en a besoin.
 
 ### Tâche A: stratégie de catalogue
 
@@ -305,12 +309,12 @@ Voici mes termes de recherche actuels et mes problèmes de résultats:
 - «USCI AND adhésion»: 0 résultat.
 - «groupe d'intérêt AND politique européenne»: plus de 800 résultats, presque aucun pertinent.
 Optimise les termes de recherche pour les catalogues (booléens, expressions, troncature).
-Donne 6 variantes et explique brièvement quel problème chaque variante traite.
+Donne plusieurs variantes et explique brièvement quel problème chaque variante traite.
 ```
 
 ### Livrable
 
-- **Bibliographie brièvement annotée** (8 à 12 titres) avec:
+- **Bibliographie brièvement annotée** des titres que vous avez réellement utilisés, avec:
   - la pertinence pour la question (1 à 2 phrases)
   - la valeur documentaire attendue (quelles sources primaires sont citées?)
 
@@ -330,16 +334,16 @@ Choisissez:
 
 ### Journal de recherche documentaire, section méthode boule de neige
 
-- les références centrales (10 à 20),
+- les références centrales,
 - les sources primaires citées (archives, cotes, types de documents),
 - les acteurs et les commissions récurrents.
 
 ### Tâche (exploration par l'IA)
 
-Remplacez dans le prompt suivant les deux indications d'exemple par vos propres huit indications.
+Remplacez dans le prompt suivant les deux indications d'exemple par vos propres indications.
 
 ```markdown
-J'ai les 8 références bibliographiques ou de sources suivantes:
+J'ai les références bibliographiques ou de sources suivantes:
 1. Altermatt, Bernhard et Gilbert Casasus (dir.): 50 Jahre Engagement der Schweiz im Europarat 1963–2013. Zurich 2013.
 2. Document Dodis 5020: note de dossier Petitpierre, Berne, 7.7.1949.
 3. …
@@ -381,7 +385,7 @@ Reconstruisez pour **un** service d'archives:
 
 ### Tâche B: liste restreinte de dossiers (1960–1963)
 
-Établissez une liste restreinte de **10 unités** avec:
+Établissez une liste restreinte motivée des unités que vous exploiteriez pour votre question, avec:
 
 - la cote ou le permalien,
 - le titre et les dates extrêmes,
@@ -395,7 +399,7 @@ Propose trois voies de recherche:
 1) centrée sur les acteurs
 2) orientée sur le processus
 3) centrée sur l'événement
-Par voie: 8–12 termes de recherche (DE/FR/EN), variantes de noms comprises.
+Par voie: termes de recherche (DE/FR/EN), variantes de noms comprises.
 ```
 
 ::: callout-caution
@@ -422,22 +426,22 @@ Notez dans le journal de recherche documentaire quels textes ont été reconnus 
 
 ### Journal de recherche documentaire, section recherche
 
-Au minimum:
+Le journal de recherche documentaire consigne vos recherches de manière que d'autres puissent les reconstituer. Il contient par exemple:
 
 - date, outil ou portail, requête, filtres, nombre de résultats
 - critères de sélection
 - notes de biais ([reconnaissance de texte](../glossary.qmd#gl-ocr), [reconnaissance de l'écriture manuscrite](../glossary.qmd#gl-htr), catalogage, langue)
 
-### Questions de réflexion (250 à 400 mots)
+### Questions de réflexion
 
-- Qu'est-ce que l'IA a concrètement **accéléré**?
-- Où vous a-t-elle **induit en erreur** (fausse précision, anachronismes)?
+- Qu'est-ce que l'IA a concrètement **influencé** (rythme, sélection, termes)?
+- Comment l'usage de l'IA a-t-il influencé votre recherche?
 - Quelles étapes de validation avez-vous introduites?
 - Quelles décisions sont restées nécessairement humaines?
 
 ### Journal IA (annexe)
 
-Au moins 3 entrées. Chaque entrée contient:
+Le journal IA consigne les interactions avec l'IA qui sont pertinentes pour votre travail, et les décisions méthodologiques que vous en tirez. Une entrée contient par exemple:
 
 - le prompt mot pour mot,
 - la réponse abrégée,
@@ -448,10 +452,10 @@ Au moins 3 entrées. Chaque entrée contient:
 À la fin, vous disposez de ces artefacts:
 
 1. La matrice des sources (sous-questions × types de sources)
-2. Le journal de recherche documentaire (≥ 15 entrées)
-3. La liste restreinte: 10 unités de sources primaires
-4. La bibliographie brièvement annotée (8 à 12 titres)
-5. La réflexion sur l'usage de l'IA, journal IA compris (≥ 3 entrées)
+2. Le journal de recherche documentaire
+3. La liste restreinte motivée d'unités de sources primaires
+4. La bibliographie brièvement annotée de la littérature utilisée
+5. La réflexion sur l'usage de l'IA, journal IA compris
 
 S'y ajoute une connaissance méthodique: vous pouvez justifier quelles voies de recherche livrent des résultats solides, et où une réponse d'IA ne fait que sonner juste.
 
