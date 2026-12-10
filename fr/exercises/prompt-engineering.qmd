@@ -504,7 +504,7 @@ L'itération comme **révision contrôlée**: vous ne produisez pas «plus de te
 ### Exercice 6A: générer → critiquer → réviser (question de recherche)
 
 1. **Générer (v1):** questions de recherche en zero-shot (exercice 3B).\
-2. **Critiquer:** utilisez la confrontation critique de l'exercice [Question de recherche](formuler-question-recherche-historique-suisse-conseil-europe.qmd) («Quels aspects historiques la réponse pondère-t-elle, comment, et avec quelles conséquences?» / «Sur quelles sources cela repose-t-il?»).\
+2. **Critiquer:** utilisez la confrontation critique de l'exercice [Question de recherche](formuler-question-recherche-historique-suisse-conseil-europe.qmd), par exemple avec ces questions («Quels aspects historiques la réponse pondère-t-elle, comment, et avec quelles conséquences?» / «Sur quelles sources cela repose-t-il?»).\
 3. **Réviser (v2):** faites réviser les questions par l'IA, mais uniquement à partir de vos points de critique.
 
 **Prompt de critique (modèle):**

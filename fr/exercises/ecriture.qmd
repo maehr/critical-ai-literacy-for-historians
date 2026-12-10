@@ -126,12 +126,13 @@ Le but n'est pas d'«automatiser» la production de texte, mais d'augmenter la *
 
 ## En un coup d'œil
 
-| Indication             | Valeur                                                                                                                                                            |
-| ---------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Durée**              | env. 45 à 60 minutes                                                                                                                                              |
-| **Niveau**             | Beginner                                                                                                                                                          |
-| **Parcours principal** | Sélection libre parmi les rôles 1 à 9, à partir d'un texte à vous                                                                                                 |
-| **Rendu (minimum)**    | Un argument substantiellement révisé. [Journal IA](../glossary.qmd#gl-ki-protokoll) des interactions pertinentes avec l'IA et des décisions que vous en déduisez. |
+| Indication                      | Valeur                                                                                                                                                            |
+| ------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Durée**                       | env. 45 à 60 minutes                                                                                                                                              |
+| **Niveau**                      | Beginner                                                                                                                                                          |
+| **Parcours principal**          | Sélection libre parmi les rôles 1 à 9, à partir d'un texte à vous                                                                                                 |
+| **Approfondissement optionnel** | Autres rôles selon les besoins                                                                                                                                    |
+| **Rendu (minimum)**             | Un argument substantiellement révisé. [Journal IA](../glossary.qmd#gl-ki-protokoll) des interactions pertinentes avec l'IA et des décisions que vous en déduisez. |
 
 Choisissez, à partir d'un texte scientifique à vous, des formes appropriées de soutien par l'IA. Examinez comment elles modifient l'argumentation, la terminologie et la présentation des contextes historiques. Justifiez vos décisions de révision.
 

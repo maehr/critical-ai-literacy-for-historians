@@ -504,7 +504,7 @@ Iteration as a **controlled revision**: you do not build "more text", but work d
 ### Exercise 6A: Generate → Critique → Revise (Research Question)
 
 1. **Generate (v1):** zero-shot research questions (exercise 3B).\
-2. **Critique:** use the critical comparison from the exercise [Research Question](formulating-historical-research-question-switzerland-council-of-europe.qmd) ("Which historical aspects does the answer weight, and how, and with what consequences?" and "Which sources support this?").\
+2. **Critique:** use the critical comparison from the exercise [Research Question](formulating-historical-research-question-switzerland-council-of-europe.qmd), for example with these questions ("Which historical aspects does the answer weight, and how, and with what consequences?" and "Which sources support this?").\
 3. **Revise (v2):** have the AI revise the questions, but only along your points of criticism.
 
 **Critique prompt (template):**

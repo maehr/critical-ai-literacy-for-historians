@@ -64,13 +64,13 @@ The source that we use here exists in an **edited digital edition**. For source 
 
 ## At a Glance
 
-| Item                   | Value                                                                                                                                                                                                                                                                                                                           |
-| ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Duration**           | about 180 minutes                                                                                                                                                                                                                                                                                                               |
-| **Level**              | Intermediate                                                                                                                                                                                                                                                                                                                    |
-| **Core path**          | 1 → 2 → 3 → 5 → 6                                                                                                                                                                                                                                                                                                               |
-| **Optional deepening** | 4 (systematic counter-check and research plan)                                                                                                                                                                                                                                                                                  |
-| **Hand-in (minimum)**  | [Source analysis log](../glossary.qmd#gl-analyseprotokoll) on one source, with your interpretation. [AI log](../glossary.qmd#gl-ki-protokoll) with the AI interactions that are relevant to your work and the methodological decisions that you derive from them, including the comparison with an AI-supported interpretation. |
+| Item                   | Value                                                                                                                                                                                                                                                                                                                                                    |
+| ---------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Duration**           | about 180 minutes                                                                                                                                                                                                                                                                                                                                        |
+| **Level**              | Intermediate                                                                                                                                                                                                                                                                                                                                             |
+| **Core path**          | 1 → 2 → 3 → 5 → 6                                                                                                                                                                                                                                                                                                                                        |
+| **Optional deepening** | 4 (systematic counter-check and research plan)                                                                                                                                                                                                                                                                                                           |
+| **Hand-in (minimum)**  | [Source analysis log](../glossary.qmd#gl-analyseprotokoll) on one source. Your interpretation of the source as a short text. [AI log](../glossary.qmd#gl-ki-protokoll) with the AI interactions that are relevant to your work and the methodological decisions that you derive from them, including the comparison with an AI-supported interpretation. |
 
 The core path leads you to a complete source criticism in about 180 minutes. Step 4 costs about 90 minutes more, because you search for further sources.
 
@@ -564,11 +564,12 @@ Set up a short log:
 - the date of access
 - the version or display form (HTML, PDF, export)
 - your research question (working version)
-- your interpretation of the source with regard to the research question
 - the external criticism (bullet points)
 - the internal criticism (bullet points)
 - the evidence profile (for example as list A and list B)
 - the open questions and the next search steps
+
+Record your interpretation of the source with regard to the research question separately from the source analysis log, for example as a short text.
 
 ### Task 2: AI Log
 

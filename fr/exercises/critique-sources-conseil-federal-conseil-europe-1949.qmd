@@ -64,13 +64,13 @@ La source utilisée ici existe dans une **édition numérique préparée éditor
 
 ## En un coup d'œil
 
-| Indication                      | Valeur                                                                                                                                                                                                                                                                                                                                          |
-| ------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Durée**                       | env. 180 minutes                                                                                                                                                                                                                                                                                                                                |
-| **Niveau**                      | Intermediate                                                                                                                                                                                                                                                                                                                                    |
-| **Parcours principal**          | 1 → 2 → 3 → 5 → 6                                                                                                                                                                                                                                                                                                                               |
-| **Approfondissement optionnel** | 4 (contre-épreuve systématique et plan de recherche)                                                                                                                                                                                                                                                                                            |
-| **Rendu (minimum)**             | [Journal d'analyse de source](../glossary.qmd#gl-analyseprotokoll) pour une source, avec votre interprétation. [Journal IA](../glossary.qmd#gl-ki-protokoll) avec les interactions avec l'IA pertinentes pour votre travail et les décisions méthodiques que vous en tirez, y compris la comparaison avec une interprétation assistée par l'IA. |
+| Indication                      | Valeur                                                                                                                                                                                                                                                                                                                                                                            |
+| ------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Durée**                       | env. 180 minutes                                                                                                                                                                                                                                                                                                                                                                  |
+| **Niveau**                      | Intermediate                                                                                                                                                                                                                                                                                                                                                                      |
+| **Parcours principal**          | 1 → 2 → 3 → 5 → 6                                                                                                                                                                                                                                                                                                                                                                 |
+| **Approfondissement optionnel** | 4 (contre-épreuve systématique et plan de recherche)                                                                                                                                                                                                                                                                                                                              |
+| **Rendu (minimum)**             | [Journal d'analyse de source](../glossary.qmd#gl-analyseprotokoll) pour une source. Votre interprétation de la source sous forme de texte court. [Journal IA](../glossary.qmd#gl-ki-protokoll) avec les interactions avec l'IA pertinentes pour votre travail et les décisions méthodiques que vous en tirez, y compris la comparaison avec une interprétation assistée par l'IA. |
 
 Le parcours principal vous mène à une critique des sources complète en 180 minutes environ. L'étape 4 coûte environ 90 minutes de plus, car vous y cherchez d'autres sources.
 
@@ -564,11 +564,12 @@ Créez un journal court:
 - date de consultation
 - version et forme d'affichage (HTML, PDF, export)
 - votre question de recherche (version de travail)
-- votre interprétation de la source au regard de la question de recherche
 - critique externe (en mots-clés)
 - critique interne (en mots-clés)
 - profil de preuve (par exemple sous forme de liste A/B)
 - questions ouvertes et prochaines étapes de recherche
+
+Consignez votre interprétation de la source au regard de la question de recherche séparément du journal d'analyse de source, par exemple sous forme de texte court.
 
 ### Tâche 2: journal IA
 

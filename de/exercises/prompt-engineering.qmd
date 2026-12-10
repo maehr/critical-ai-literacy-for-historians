@@ -497,7 +497,7 @@ Iteration als **kontrollierte Revision**: Sie bauen nicht «mehr Text», sondern
 ### Übung 6A: Generate → Critique → Revise (Forschungsfrage)
 
 1. **Generate (v1):** Zero-shot Forschungsfragen (Übung 3B).\
-2. **Critique:** Nutzen Sie den kritischen Abgleich aus der Übung [Forschungsfrage](formulieren-historische-forschungsfrage-schweiz-europarat.qmd) («Welche historischen Aspekte gewichtet die Antwort wie und mit welchen Folgen?» / «Auf welche Quellen stützt sich das?»).\
+2. **Critique:** Nutzen Sie den kritischen Abgleich aus der Übung [Forschungsfrage](formulieren-historische-forschungsfrage-schweiz-europarat.qmd), zum Beispiel mit diesen Fragen («Welche historischen Aspekte gewichtet die Antwort wie und mit welchen Folgen?» / «Auf welche Quellen stützt sich das?»).\
 3. **Revise (v2):** Lassen Sie die KI die Fragen revidieren, aber nur anhand Ihrer Kritikpunkte.
 
 **Critique-Prompt (Vorlage):**

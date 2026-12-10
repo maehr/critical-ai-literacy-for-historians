@@ -3,7 +3,7 @@ lang: fr
 title: "Glossaire"
 description: "Définitions de travail courtes des termes techniques que les exercices utilisent."
 date: "2026-08-14"
-date-modified: "2026-08-17"
+date-modified: "2026-12-10"
 toc-depth: 2
 draft: false
 citation: false
@@ -92,7 +92,7 @@ Une persona est un profil court et inventé d'un public cible, avec ses connaiss
 
 ### Journal IA (KI-Protokoll) {#gl-ki-protokoll}
 
-Le journal IA documente votre usage de l'IA: matériel, prompt, réponse, étapes de vérification et décision. La définition, le modèle et un exemple rempli figurent dans l'exercice [Prompt Engineering](exercises/prompt-engineering.qmd).
+Le journal IA documente les interactions avec l'IA pertinentes pour votre travail, la manière dont vous avez jugé les résultats et les décisions méthodologiques que vous en tirez. La définition, un exemple de forme et une entrée remplie figurent dans l'exercice [Prompt Engineering](exercises/prompt-engineering.qmd).
 
 ### Journal de recherche documentaire (Rechercheprotokoll) {#gl-rechercheprotokoll}
 

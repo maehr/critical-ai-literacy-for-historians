@@ -57,13 +57,13 @@ Die hier verwendete Quelle liegt in einer **editorisch aufbereiteten digitalen E
 
 ## Auf einen Blick
 
-| Angabe                   | Wert                                                                                                                                                                                                                                                                                                                                                 |
-| ------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Dauer**                | ca. 180 Minuten                                                                                                                                                                                                                                                                                                                                      |
-| **Niveau**               | Intermediate                                                                                                                                                                                                                                                                                                                                         |
-| **Kernpfad**             | 1 → 2 → 3 → 5 → 6                                                                                                                                                                                                                                                                                                                                    |
-| **Optionale Vertiefung** | 4 (systematische Gegenprobe und Rechercheplan)                                                                                                                                                                                                                                                                                                       |
-| **Abgabe (Minimum)**     | [Analyseprotokoll](../glossary.qmd#gl-analyseprotokoll) zu einer Quelle, mit Ihrer Interpretation. [KI-Protokoll](../glossary.qmd#gl-ki-protokoll) mit den KI-Interaktionen, die für Ihre Arbeit relevant sind, und den methodischen Entscheidungen, die Sie daraus ableiten, einschliesslich des Vergleichs mit einer KI-gestützten Interpretation. |
+| Angabe                   | Wert                                                                                                                                                                                                                                                                                                                                                                       |
+| ------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Dauer**                | ca. 180 Minuten                                                                                                                                                                                                                                                                                                                                                            |
+| **Niveau**               | Intermediate                                                                                                                                                                                                                                                                                                                                                               |
+| **Kernpfad**             | 1 → 2 → 3 → 5 → 6                                                                                                                                                                                                                                                                                                                                                          |
+| **Optionale Vertiefung** | 4 (systematische Gegenprobe und Rechercheplan)                                                                                                                                                                                                                                                                                                                             |
+| **Abgabe (Minimum)**     | [Analyseprotokoll](../glossary.qmd#gl-analyseprotokoll) zu einer Quelle. Ihre Interpretation der Quelle als kurzer Text. [KI-Protokoll](../glossary.qmd#gl-ki-protokoll) mit den KI-Interaktionen, die für Ihre Arbeit relevant sind, und den methodischen Entscheidungen, die Sie daraus ableiten, einschliesslich des Vergleichs mit einer KI-gestützten Interpretation. |
 
 Der Kernpfad führt Sie in ca. 180 Minuten zu einer vollständigen Quellenkritik. Schritt 4 kostet ca. 90 Minuten zusätzlich, denn Sie suchen dafür weitere Quellen.
 
@@ -557,11 +557,12 @@ Legen Sie ein kurzes Protokoll an:
 - Datum des Zugriffs
 - Version/Anzeigeform (HTML, PDF, Export)
 - Ihre Forschungsfrage (Arbeitsversion)
-- Ihre Interpretation der Quelle im Hinblick auf die Forschungsfrage
 - Externe Kritik (Stichpunkte)
 - Interne Kritik (Stichpunkte)
 - Evidenzprofil (zum Beispiel als A/B-Liste)
 - Offene Fragen & nächste Rechercheschritte
+
+Halten Sie Ihre Interpretation der Quelle im Hinblick auf die Forschungsfrage getrennt vom Analyseprotokoll fest, zum Beispiel als kurzen Text.
 
 ### Aufgabe 2: KI-Protokoll
 

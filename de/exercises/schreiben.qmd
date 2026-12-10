@@ -119,12 +119,13 @@ Ziel ist nicht, Textproduktion zu «automatisieren», sondern **Entscheidungsqua
 
 ## Auf einen Blick
 
-| Angabe               | Wert                                                                                                                                                                  |
-| -------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Dauer**            | ca. 45 bis 60 Minuten                                                                                                                                                 |
-| **Niveau**           | Beginner                                                                                                                                                              |
-| **Kernpfad**         | Frei wählbare Auswahl aus den Rollen 1–9, ausgehend von einem eigenen Text                                                                                            |
-| **Abgabe (Minimum)** | Ein substanziell überarbeitetes Argument. [KI-Protokoll](../glossary.qmd#gl-ki-protokoll) der relevanten KI-Interaktionen und der daraus abgeleiteten Entscheidungen. |
+| Angabe                   | Wert                                                                                                                                                                  |
+| ------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Dauer**                | ca. 45 bis 60 Minuten                                                                                                                                                 |
+| **Niveau**               | Beginner                                                                                                                                                              |
+| **Kernpfad**             | Frei wählbare Auswahl aus den Rollen 1–9, ausgehend von einem eigenen Text                                                                                            |
+| **Optionale Vertiefung** | Weitere Rollen nach Bedarf                                                                                                                                            |
+| **Abgabe (Minimum)**     | Ein substanziell überarbeitetes Argument. [KI-Protokoll](../glossary.qmd#gl-ki-protokoll) der relevanten KI-Interaktionen und der daraus abgeleiteten Entscheidungen. |
 
 Wählen Sie ausgehend von einem eigenen wissenschaftlichen Text geeignete Formen der KI-Unterstützung. Untersuchen Sie, wie diese die Argumentation, die Begrifflichkeit und die Darstellung historischer Zusammenhänge verändern. Begründen Sie Ihre Überarbeitungsentscheidungen.
 

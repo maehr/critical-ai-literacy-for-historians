@@ -125,12 +125,13 @@ The goal is not to "automate" the production of text. The goal is to raise the *
 
 ## At a Glance
 
-| Item                  | Value                                                                                                                                                         |
-| --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Duration**          | about 45 to 60 minutes                                                                                                                                        |
-| **Level**             | Beginner                                                                                                                                                      |
-| **Core path**         | A free selection from roles 1–9, starting from a text of your own                                                                                             |
-| **Hand-in (minimum)** | One substantially revised argument. [AI log](../glossary.qmd#gl-ki-protokoll) of the relevant AI interactions and of the decisions that you derive from them. |
+| Item                   | Value                                                                                                                                                         |
+| ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Duration**           | about 45 to 60 minutes                                                                                                                                        |
+| **Level**              | Beginner                                                                                                                                                      |
+| **Core path**          | A free selection from roles 1–9, starting from a text of your own                                                                                             |
+| **Optional deepening** | Further roles as needed                                                                                                                                       |
+| **Hand-in (minimum)**  | One substantially revised argument. [AI log](../glossary.qmd#gl-ki-protokoll) of the relevant AI interactions and of the decisions that you derive from them. |
 
 Start from an academic text of your own and choose suitable forms of AI support. Examine how they change the argument, the terminology and the presentation of historical connections. Justify your decisions in the revision.
 
