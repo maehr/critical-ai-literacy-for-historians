@@ -10,7 +10,7 @@ author:
     affiliations:
       - "University of Bern"
 date: "2025-12-29"
-date-modified: "2026-08-16"
+date-modified: "2026-12-10"
 categories: [AI & Digital Methods]
 image: ../../assets/images/prompting_Gemini_Generated_Image_ez3ygnez3ygnez3y.png
 tags:
@@ -53,19 +53,22 @@ Unlike the thematic exercises ([Research Question](formulating-historical-resear
 ## Basic rule: AI as hypothesis
 
 As soon as the model delivers facts, literature, archives, references or citations that do not come from your input or from verifiable records, treat that as a **hypothesis** and not as a result. [@bender2021stochastic] Your work stays the same: **counter-check, record, decide**.
+
 :::
 
 ## At a Glance
 
-| Item                   | Value                                                             |
-| ---------------------- | ----------------------------------------------------------------- |
-| **Duration**           | about 150 minutes                                                 |
-| **Level**              | Beginner                                                          |
-| **Core path**          | 1 → 2 → 3 → 4 → 6 → 7 → 8                                         |
-| **Optional deepening** | 5 (structured reasoning trace)                                    |
-| **Hand-in (minimum)**  | [AI log](../glossary.qmd#gl-ki-protokoll) with at least 8 entries |
+| Item                   | Value                                                                                                                                                    |
+| ---------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Duration**           | about 150 minutes                                                                                                                                        |
+| **Level**              | Beginner                                                                                                                                                 |
+| **Core path**          | 1 → 2 → 3 → 4 → 6 → 7 → 8                                                                                                                                |
+| **Optional deepening** | 5 (structured reasoning trace)                                                                                                                           |
+| **Hand-in (minimum)**  | [AI log](../glossary.qmd#gl-ki-protokoll) with the AI interactions that are relevant to your work and the methodological decisions that follow from them |
 
 The core path leads you to a complete result in about 150 minutes. The optional deepening costs about 30 minutes more.
+
+The steps, prompts and tables are suggestions, not binding procedures. Choose your own approach and justify your methodological decisions.
 
 This exercise is the basis for all other exercises. Plan more time for the first run, because you also set up your AI log here.
 
@@ -99,23 +102,33 @@ After the exercise you can:
 - choose zero-shot and few-shot prompting **to fit the situation**,
 - request a **structured reasoning trace** (task decomposition, intermediate products, self-checks),
 - run iterative prompting as a **controlled workflow** (generate → critique → revise → verify),
-- optimize prompts against **quality criteria** (error reduction, format stability, verifiability, reproducibility),
+- compare prompt variants against **quality criteria** and judge them with reasons (input binding, format stability, verifiability, reproducibility),
 - tell a requested reasoning trace apart from a **built-in reasoning mode**,
 - name five newer **capabilities** of AI systems and classify their sources of error (reasoning mode, agentic workflows, retrieval from your own documents, handwritten text recognition, local models).
 
 ## Working Mode: AI Log and A/B Testing
 
-Keep an AI log. Use it in the other exercises as well.
+Keep an AI log. Use it in the other exercises as well. The AI log documents the AI interactions that are relevant to your work and the methodological decisions that you derive from them.
 
 {{< include ../_ai-log.qmd >}}
 
-### A/B Testing (Minimum)
+### A/B Comparison
 
-Run at least **two prompt variants** for each technique. Then compare:
+Choose the prompting techniques that you want to test. You do not have to test every technique. For a comparison, run **two prompt variants**. Compare, for example:
 
 1. format stability,
 2. overreach (speculation),
 3. fit with your next work steps.
+
+Give reasons for your judgment of the selected techniques.
+
+::: callout-note
+
+## Open judgment
+
+A critical engagement with AI presupposes neither errors nor added value. Give reasons for your judgment on the basis of the material and your research question.
+
+:::
 
 ## Case Package for All Exercises
 
@@ -188,7 +201,7 @@ Reformulate an imprecise request so that the answer becomes **verifiable**, **fo
 
 ### Exercise: From "vague" to "operationalized"
 
-**Vague request (intentionally bad):**
+**Vague request (starting point):**
 
 ```markdown
 Summarize the document and tell me what is important.
@@ -197,11 +210,13 @@ Summarize the document and tell me what is important.
 **Task:** Build two clean prompts from it:
 
 - **Variant A (minimal):** only goal and answer format.
-- **Variant B (robust):** goal, structured context, constraints, answer format and self-check.
+- **Variant B (detailed):** goal, structured context, constraints, answer format and self-check.
+
+Compare the answers of the two variants. How do they differ in method, and which variant fits your task?
 
 Take the setup from the exercise [Source Criticism](source-criticism-federal-council-council-of-europe-1949.qmd) as your model (minimal paraphrase, at most 4 sentences).
 
-**Prompt scaffold (robust, adaptable):**
+**Prompt scaffold (detailed, adaptable):**
 
 ```markdown
 Task: [concrete, 1–2 sentences]
@@ -281,7 +296,7 @@ Take the **best** answer from 2A and have a second role **check** it, not rewrit
 
 ### Goal
 
-Use zero-shot as a **baseline**: fast, but prone to error. You learn _where_ zero-shot is enough and _where_ it evades systematically.
+Use zero-shot as a **baseline**: fast and without examples. You check _where_ zero-shot is enough for your task and _where_ it is not.
 
 ### Exercise 3A: Minimal Paraphrase (Zero-shot)
 
@@ -322,10 +337,10 @@ YOUR PROMPT
 
 **Diagnosis:**
 
-Mark in the answer:
+Check the answer. Mark, if present:
 
 - the passages that do not follow clearly from the text,
-- the implicit context assumptions (where does the model "know" more than your input?).
+- the implicit context assumptions (does the model "know" more than your input?).
 
 ### Exercise 3B: Three Research Questions (Zero-shot)
 
@@ -345,17 +360,17 @@ For each question, name the additional source types that I need for the counter-
 
 ## Definition: few-shot prompting
 
-[Few-shot prompting](../glossary.qmd#gl-few-shot) means that the model receives explicit examples, which often leads to better answers.
+[Few-shot prompting](../glossary.qmd#gl-few-shot) means that the model receives explicit examples. How the examples affect the answer depends on the task and on the examples.
 
 :::
 
 ### Goal
 
-Few-shot uses examples to stabilize **categories**, **answer formats** and **quality standards**.
+Few-shot is meant to stabilize **categories**, **answer formats** and **quality standards** with examples. You check how the examples affect the answer.
 
 ### Exercise 4A: Few-shot for the Separation of Levels (Document Text, Edition, Conclusion)
 
-Write 3 to 5 short example sentences and label them. The sentences can be **fictional**, but they must be historically plausible.
+Write a few short example sentences, for example 3 to 5, and label them. The sentences can be **fictional**, but they must be historically plausible.
 
 **Example:**
 
@@ -372,11 +387,11 @@ For each label, give 1 piece of evidence (a quotation fragment or a metadata fie
 Material: ...
 ```
 
-**Work assignment:** Then take the few-shot block into your prompt from the exercise [Source Criticism](source-criticism-federal-council-council-of-europe-1949.qmd), and check whether the labels become more reliable.
+**Work assignment:** Then take the few-shot block into your prompt from the exercise [Source Criticism](source-criticism-federal-council-council-of-europe-1949.qmd). Compare the answers with and without the few-shot block: how do the answers differ in method?
 
 ### Exercise 4B: Few-shot for Research Questions (Weak Against Strong)
 
-Take 2 weak and 2 strong questions from your exercise [Research Question](formulating-historical-research-question-switzerland-council-of-europe.qmd) or from the seminar. Enter them as examples with a short comment.
+Take weak and strong questions, for example two of each. The questions come from your exercise [Research Question](formulating-historical-research-question-switzerland-council-of-europe.qmd) or from the seminar. Enter them as examples with a short comment.
 
 **Scaffold:**
 
@@ -415,6 +430,7 @@ Break complex tasks into **intermediate products** (decomposition) and enforce a
 ## Note on the reasoning trace
 
 Formulate the reasoning trace so that it stays **short** and **auditable** (bullet points, criteria, tests). The goal is verifiability and not a detailed "inner diary".
+
 :::
 
 ::: callout-caution
@@ -431,6 +447,7 @@ Only the requested reasoning trace is an artifact that you made yourself. Only i
 The same limit applies to both forms. The visible steps do not prove the actual computation. Models name reasons that hide the real influence on the answer. [@turpin2023unfaithful] Treat every reasoning trace as an aid to your check and never as evidence.
 
 The section [Check and classify capabilities](#sec-capabilities) goes deeper into the reasoning mode.
+
 :::
 
 ### Exercise 5A: Argument Mapping with Intermediate Steps
@@ -476,18 +493,18 @@ Answer: table (sub-question | evidence | search string | search location | risk)
 
 ## Definition: iterative prompting
 
-Iterative prompting names a **controlled work cycle** in which you improve AI answers step by step, because you **critique and revise each output deliberately**.
+Iterative prompting names a **controlled work cycle** in which you have each AI output **deliberately critiqued and revised**.
 
 :::
 
 ### Goal
 
-Iteration as a **controlled revision**: you do not build "more text", but improve the precision of the goal, the evidence discipline and the format.
+Iteration as a **controlled revision**: you do not build "more text", but work deliberately on the precision of the goal, the evidence discipline and the format.
 
 ### Exercise 6A: Generate → Critique → Revise (Research Question)
 
 1. **Generate (v1):** zero-shot research questions (exercise 3B).\
-2. **Critique:** use the critical comparison from the exercise [Research Question](formulating-historical-research-question-switzerland-council-of-europe.qmd) ("Why is the aspect of neutrality missing?" and "Which sources support this?").\
+2. **Critique:** use the critical comparison from the exercise [Research Question](formulating-historical-research-question-switzerland-council-of-europe.qmd), for example with these questions ("Which historical aspects does the answer weight, and how, and with what consequences?" and "Which sources support this?").\
 3. **Revise (v2):** have the AI revise the questions, but only along your points of criticism.
 
 **Critique prompt (template):**
@@ -511,29 +528,29 @@ Take the exercise [Citing](citing.qmd) and enforce a two-stage output:
 1. extraction of structured metadata (fields),\
 2. only then the Chicago citation and the Zotero import format.
 
-**Optimization question:** Does the two-stage form improve the diagnosis of errors, for example missing page numbers or wrong editors?
+**Reflection question:** How does the two-stage form affect the checking of the details, for example page numbers or editors?
 
 ## 7. Prompt Optimization
 
 ### Goal
 
-Improve prompts systematically: not "prettier", but **more robust** (less hallucination, better format stability, clearer verifiability).
+Compare prompt variants systematically and judge them with reasons: not by "beauty", but by criteria such as **input binding**, **format stability** and **verifiability**.
 
-### Quality Criteria (Rubric)
+### Quality Criteria (Rubric, optional)
 
-Rate each prompt variant with 0 to 2 points per criterion:
+The rubric is an aid, not a duty. You can, for example, rate a prompt variant with 0 to 2 points per criterion. You can also choose your own criteria and justify them.
 
 1. **Input binding** (does it really work only with the material?)
 2. **Separation of levels** (text against metadata against conclusion)
 3. **Format stability** (does it deliver what you asked for, without evading?)
 4. **Error transparency** (does it mark uncertainties?)
-5. **Fit** (can you use the answer directly, for example for an excerpt, an outline or a search log?)
+5. **Fit** (can you use the answer directly, for example for an excerpt, an outline or a [search log](../glossary.qmd#gl-rechercheprotokoll)?)
 
-### Exercise 7A: "Harden" a Prompt (Literature Research)
+### Exercise 7A: Revise a Prompt (Literature Research)
 
-Take a naive literature prompt ("Name the central literature on X") and optimize it so that it works as a **research assistant** and not as a producer of sources. For guidance, see the exercise [Literature Research](literature-research-social-security-ch.qmd) ("no invented titles; no pretended knowledge of the catalogue; mark uncertainties").
+Take a simple literature prompt ("Name the central literature on X") and revise it so that it works as a **research assistant** and not as a producer of sources. For guidance, see the exercise [Literature Research](literature-research-social-security-ch.qmd) ("no invented titles; no pretended knowledge of the catalogue; mark uncertainties"). Compare the answers of both versions.
 
-**Optimized prompt (scaffold):**
+**Revised prompt (scaffold):**
 
 ```markdown
 You are a historical research assistant.
@@ -548,17 +565,17 @@ Answer:
 3) 6 verification steps (how I verify, export and document hits)
 ```
 
-### Exercise 7B: Prompt Optimization as an "Error Budget"
+### Exercise 7B: Align Iterations with a Checking Criterion
 
-Define an error budget and optimize against it:
+You can set a checking criterion for your iterations, for example:
 
-- **Budget A:** "0 invented titles" (literature),
-- **Budget B:** "0 unsupported context assumptions" (source criticism),
-- **Budget C:** "0 format violations" (for example at most 4 sentences, a table, claim IDs).
+- **Criterion A:** no invented titles (literature),
+- **Criterion B:** no unsupported context assumptions (source criticism),
+- **Criterion C:** no format violations (for example at most 4 sentences, a table, claim IDs).
 
-Run 3 iterations (v1 to v3) and record:
+Run as many iterations as your question requires, and record:
 
-- which prompt change reduced which error field,
+- what effect the change of the prompt had on the result,
 - which side effects appear (for example an answer that becomes too vague).
 
 ## 8. Check and Classify Capabilities {#sec-capabilities}
@@ -572,6 +589,7 @@ Name five newer capabilities of AI systems, check them in your own account, and 
 ## These capabilities produce no evidence either
 
 None of the five capabilities turns an output into evidence. Each one produces hypotheses, and you check each hypothesis against the original. [@bender2021stochastic] The capabilities only move **where** the error appears: in the reasoning mode, in the search step, in the retrieval, in the transcription or in the model itself.
+
 :::
 
 ### 8.1 Built-in Reasoning Mode
@@ -617,6 +635,7 @@ This exercise is an exercise on source criticism. The error therefore stands in 
 ## Treat a machine transcription as a reading hypothesis
 
 Compare every citation with the digitized item before you adopt it. Note in the [source analysis log](../glossary.qmd#gl-analyseprotokoll) that a machine recognized the text. Note the date and the display form as well. In your text, a transcription without this note is indistinguishable from a reading that you checked.
+
 :::
 
 ### 8.5 Local and Open-Weight Models
@@ -652,17 +671,17 @@ Do not rely on the statement of the system about itself. Check the settings and 
 
 ### Task 8B: Reasoning Trace Against Reasoning Mode
 
-Take the task from exercise 5A and run it twice.
+Take a prompt that prescribes intermediate steps, and run it twice. If you worked on step 5, take the prompt from exercise 5A. Otherwise, add a few intermediate steps to a prompt from step 1 or step 3.
 
-1. Run the prompt from 5A without the reasoning mode.
+1. Run the prompt without the reasoning mode.
 2. Run the same prompt with the reasoning mode switched on.
 3. Note both answers in the AI log.
 
-If your account has no reasoning mode, compare the prompt from 5A with a version without the prescribed intermediate steps instead.
+If your account has no reasoning mode, compare the prompt with a version without the prescribed intermediate steps instead.
 
 ### Work Assignment (Reflection)
 
-Write five to eight sentences on these questions:
+Answer these questions in a few sentences:
 
 - Which part of the result did you steer yourself in task 8B?
 - Which part did the system steer?
@@ -700,8 +719,8 @@ Self-check: Name 3 plausible counter-records or alternative readings, and what y
 
 At the end you hold these artifacts:
 
-1. An AI log with at least 8 entries, spread over the techniques.\
-2. One short A/B comparison per technique, and 5 to 8 sentences of reflection. Describe there what improved or worsened in method terms.\
+1. An AI log. It documents the AI interactions that are relevant to your work and the methodological decisions that you derive from them.\
+2. For the techniques that you selected, one short A/B comparison with a reasoned judgment. Describe there how the answers differ in method.\
 3. A "best practice" template. That is your personal standard prompt for (a) source criticism or (b) literature research or (c) writing support.\
 4. The filled-in table from task 8A. It describes the capabilities of your account and belongs to the documentation of your work environment.
 

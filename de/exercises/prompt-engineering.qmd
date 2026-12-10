@@ -10,7 +10,7 @@ author:
     affiliations:
       - "Universität Bern"
 date: "2025-12-29"
-date-modified: "2026-08-16"
+date-modified: "2026-12-10"
 categories: [KI & Digitale Methoden]
 image: ../../assets/images/prompting_Gemini_Generated_Image_ez3ygnez3ygnez3y.png
 tags:
@@ -46,19 +46,22 @@ Im Unterschied zu den thematischen Übungen ([Forschungsfrage](formulieren-histo
 ## Grundregel: KI als Hypothese
 
 Sobald das Modell Fakten, Literatur, Archive, Signaturen oder Zitate liefert, die nicht aus Ihrem Input oder verifizierbaren Nachweisen stammen, behandeln Sie das als **Hypothese** (nicht als Ergebnis). [@bender2021stochastic] Ihre Arbeit bleibt: **Gegenprobe, Nachweis, Entscheidung**.
+
 :::
 
 ## Auf einen Blick
 
-| Angabe                   | Wert                                                                       |
-| ------------------------ | -------------------------------------------------------------------------- |
-| **Dauer**                | ca. 150 Minuten                                                            |
-| **Niveau**               | Beginner                                                                   |
-| **Kernpfad**             | 1 → 2 → 3 → 4 → 6 → 7 → 8                                                  |
-| **Optionale Vertiefung** | 5 (strukturierte Denkspur)                                                 |
-| **Abgabe (Minimum)**     | [KI-Protokoll](../glossary.qmd#gl-ki-protokoll) mit mindestens 8 Einträgen |
+| Angabe                   | Wert                                                                                                                                           |
+| ------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Dauer**                | ca. 150 Minuten                                                                                                                                |
+| **Niveau**               | Beginner                                                                                                                                       |
+| **Kernpfad**             | 1 → 2 → 3 → 4 → 6 → 7 → 8                                                                                                                      |
+| **Optionale Vertiefung** | 5 (strukturierte Denkspur)                                                                                                                     |
+| **Abgabe (Minimum)**     | [KI-Protokoll](../glossary.qmd#gl-ki-protokoll) mit den für Ihre Arbeit relevanten KI-Interaktionen und den methodischen Entscheidungen daraus |
 
 Der Kernpfad führt Sie in ca. 150 Minuten zu einem vollständigen Ergebnis. Die optionale Vertiefung kostet ca. 30 Minuten zusätzlich.
+
+Die Schritte, Prompts und Tabellen sind Anregungen, keine verbindlichen Abläufe. Wählen Sie Ihr Vorgehen selbst und begründen Sie Ihre methodischen Entscheidungen.
 
 Diese Übung ist die Grundlage für alle anderen Übungen. Rechnen Sie beim ersten Durchgang mit mehr Zeit, denn Sie richten hier auch Ihr KI-Protokoll ein.
 
@@ -92,23 +95,33 @@ Nach Abschluss der Übung können Sie:
 - Zero-shot und Few-shot Prompting **situationsgerecht** wählen,
 - eine **strukturierte Denkspur** anfordern (Aufgabendecomposition, Zwischenprodukte, Self-Checks),
 - iteratives Prompting als **kontrollierten Workflow** umsetzen (Generate → Critique → Revise → Verify),
-- Prompts anhand von **Qualitätskriterien** optimieren (Fehlerreduktion, Formatstabilität, Prüfbarkeit, Reproduzierbarkeit),
+- Prompt-Varianten anhand von **Qualitätskriterien** vergleichen und begründet beurteilen (Input-Bindung, Formatstabilität, Prüfbarkeit, Reproduzierbarkeit),
 - eine angeforderte Denkspur von einem **eingebauten Denkmodus** unterscheiden,
 - fünf neuere **Fähigkeiten** von KI-Systemen benennen und ihre Fehlerquellen einordnen (Denkmodus, agentische Abläufe, Abruf aus eigenen Dokumenten, Handschriftenerkennung, lokale Modelle).
 
 ## Arbeitsmodus: KI-Protokoll und A/B-Testing
 
-Führen Sie ein KI-Protokoll. Nutzen Sie es auch in den anderen Übungen.
+Führen Sie ein KI-Protokoll. Nutzen Sie es auch in den anderen Übungen. Das KI-Protokoll dokumentiert die KI-Interaktionen, die für Ihre Arbeit relevant sind, und die methodischen Entscheidungen, die Sie daraus ableiten.
 
 {{< include ../_ki-protokoll.qmd >}}
 
-### A/B-Testing (Minimum)
+### A/B-Vergleich
 
-Lassen Sie für jede Technik mindestens **zwei Prompt-Varianten** laufen. Vergleichen Sie dann:
+Wählen Sie die Prompting-Techniken aus, die Sie testen wollen. Sie müssen nicht jede Technik testen. Für einen Vergleich lassen Sie **zwei Prompt-Varianten** laufen. Vergleichen Sie zum Beispiel:
 
 1. Formatstabilität,
-2. Übergriffigkeit (Spekulationen)
+2. Übergriffigkeit (Spekulationen),
 3. Anschlussfähigkeit an Ihre nächsten Arbeitsschritte.
+
+Begründen Sie Ihre Beurteilung der ausgewählten Techniken.
+
+::: callout-note
+
+## Offene Beurteilung
+
+Die kritische Auseinandersetzung mit KI setzt weder Fehler noch einen Mehrwert voraus. Begründen Sie Ihre Beurteilung anhand des Materials und Ihrer Forschungsfrage.
+
+:::
 
 ## Fallpaket für alle Übungen
 
@@ -181,7 +194,7 @@ Eine unpräzise Anfrage so zu reformulieren, dass Antwort **prüfbar**, **format
 
 ### Übung: Von «vage» zu «operationalisiert»
 
-**Vage Anfrage (absichtlich schlecht):**
+**Vage Anfrage (Ausgangspunkt):**
 
 ```markdown
 Fasse das Dokument zusammen und sag mir, was wichtig ist.
@@ -190,11 +203,13 @@ Fasse das Dokument zusammen und sag mir, was wichtig ist.
 **Aufgabe:** Erstellen Sie daraus zwei saubere Prompts:
 
 - **Variante A (minimal):** nur Ziel + Antwort-Format.
-- **Variante B (robust):** Ziel + strukturierter Kontext + Vorgaben + Antwort-Format + Self-Check.
+- **Variante B (ausführlich):** Ziel + strukturierter Kontext + Vorgaben + Antwort-Format + Self-Check.
+
+Vergleichen Sie die Antworten der beiden Varianten. Wie unterscheiden sie sich methodisch, und welche Variante passt zu Ihrer Aufgabe?
 
 Orientieren Sie sich am Setup aus der Übung [Quellenkritik](quellenkritik-bundesrat-europarat-1949.qmd) (Minimalparaphrase, max. 4 Sätze).
 
-**Prompt-Gerüst (robust, adaptierbar):**
+**Prompt-Gerüst (ausführlich, adaptierbar):**
 
 ```markdown
 Aufgabe: [konkret, 1–2 Sätze]
@@ -274,7 +289,7 @@ Zero-shot Prompting heisst, dass das Modell keine Beispiele erhält, sondern nur
 
 ### Ziel
 
-Zero-shot als **Baseline** einsetzen: schnell, aber fehleranfällig. Sie lernen, _wo_ Zero-shot reicht und _wo_ er systematisch ausweicht.
+Zero-shot als **Baseline** einsetzen: schnell und ohne Beispiele. Sie prüfen, _wo_ Zero-shot für Ihre Aufgabe reicht und _wo_ nicht.
 
 ### Übung 3A: Minimalparaphrase (Zero-shot)
 
@@ -315,10 +330,10 @@ IHR PROMPT
 
 **Diagnose:**
 
-Markieren Sie in der Antwort:
+Prüfen Sie die Antwort. Markieren Sie, falls vorhanden:
 
 - Stellen, die nicht eindeutig aus dem Text folgen,
-- implizite Kontextannahmen (wo «weiss» das Modell mehr als Ihr Input?).
+- implizite Kontextannahmen (weiss das Modell mehr als Ihr Input?).
 
 ### Übung 3B: Drei Forschungsfragen (Zero-shot)
 
@@ -338,17 +353,17 @@ Nenne zu jeder Frage, welche zusätzlichen Quellengattungen ich zur Gegenprobe b
 
 ## Definition: Few-shot Prompting
 
-Few-shot Prompting heisst, dass das Modell explizite Beispiele erhält, was oft zu besseren Antworten führt.
+Few-shot Prompting heisst, dass das Modell explizite Beispiele erhält. Wie sich die Beispiele auf die Antwort auswirken, hängt von der Aufgabe und von den Beispielen ab.
 
 :::
 
 ### Ziel
 
-Few-shot nutzt Beispiele, um **Kategorien**, **Antwort-Formate** und **Qualitätsmassstäbe** zu stabilisieren.
+Few-shot soll mit Beispielen **Kategorien**, **Antwort-Formate** und **Qualitätsmassstäbe** stabilisieren. Sie prüfen, wie sich die Beispiele auf die Antwort auswirken.
 
 ### Übung 4A: Few-shot für Ebenen-Trennung (Dokumenttext/Edition/Schlussfolgerung)
 
-Erstellen Sie 3–5 kurze Beispielsätze (dürfen **fiktiv**, aber historisch plausibel sein) und labeln Sie sie.
+Erstellen Sie einige kurze Beispielsätze, zum Beispiel 3–5, und labeln Sie sie. Die Sätze dürfen **fiktiv**, aber historisch plausibel sein.
 
 **Beispiel:**
 
@@ -365,11 +380,11 @@ Geben Sie bei jedem Label 1 Evidenzhinweis (Zitatfragment/Metadatenfeld) oder 'k
 Material: ...
 ```
 
-**Arbeitsauftrag:** Übernehmen Sie danach den Few-shot-Block in Ihren Prompt aus der Übung [Quellenkritik](quellenkritik-bundesrat-europarat-1949.qmd) und prüfen Sie, ob die Labels zuverlässiger werden.
+**Arbeitsauftrag:** Übernehmen Sie danach den Few-shot-Block in Ihren Prompt aus der Übung [Quellenkritik](quellenkritik-bundesrat-europarat-1949.qmd). Vergleichen Sie die Antworten mit und ohne Few-shot-Block: Wie unterscheiden sich die Antworten methodisch?
 
 ### Übung 4B: Few-shot für Forschungsfragen (schwach vs. stark)
 
-Nehmen Sie 2 schwache und 2 starke Fragen (aus Ihrer Übung [Forschungsfrage](formulieren-historische-forschungsfrage-schweiz-europarat.qmd) oder aus dem Seminar) und geben Sie sie als Beispiele mit kurzem Kommentar ein.
+Nehmen Sie schwache und starke Fragen, zum Beispiel je zwei. Die Fragen stammen aus Ihrer Übung [Forschungsfrage](formulieren-historische-forschungsfrage-schweiz-europarat.qmd) oder aus dem Seminar. Geben Sie sie als Beispiele mit kurzem Kommentar ein.
 
 **Gerüst:**
 
@@ -408,6 +423,7 @@ Komplexe Aufgaben in **Zwischenprodukte** zerlegen (Decomposition) und einen **S
 ## Hinweis zur «Denkspur»
 
 Formulieren Sie die Denkspur so, dass sie **kurz** und **auditierbar** bleibt (Stichpunkte, Kriterien, Tests). Ziel ist Prüfbarkeit, nicht ein ausführliches «inneres Tagebuch».
+
 :::
 
 ::: callout-caution
@@ -424,6 +440,7 @@ Nur die angeforderte Denkspur ist ein Artefakt, das Sie selbst hergestellt haben
 Für beide Formen gilt dieselbe Grenze. Die sichtbaren Schritte belegen den tatsächlichen Rechenweg nicht. Modelle nennen Gründe, die den wirklichen Einfluss auf die Antwort verschweigen. [@turpin2023unfaithful] Behandeln Sie jede Denkspur als Prüfhilfe und nie als Beleg.
 
 Der Abschnitt [Fähigkeiten prüfen und einordnen](#sec-faehigkeiten) vertieft den Denkmodus.
+
 :::
 
 ### Übung 5A: Argumentmapping mit Zwischenschritten
@@ -469,18 +486,18 @@ Antwort: Tabelle (Teilfrage | Evidenz | Suchstring | Suchort | Risiko).
 
 ## Definition: Iteratives Prompting
 
-Iteratives Prompting bezeichnet einen **kontrollierten Arbeitszyklus**, bei dem KI-Antworten schrittweise verbessert werden, indem jede Ausgabe **gezielt kritisiert und revidiert** wird.
+Iteratives Prompting bezeichnet einen **kontrollierten Arbeitszyklus**, bei dem Sie jede KI-Ausgabe **gezielt kritisieren und revidieren** lassen.
 
 :::
 
 ### Ziel
 
-Iteration als **kontrollierte Revision**: Sie bauen nicht «mehr Text», sondern verbessern Zielpräzision, Evidenzdisziplin und Format.
+Iteration als **kontrollierte Revision**: Sie bauen nicht «mehr Text», sondern arbeiten gezielt an Zielpräzision, Evidenzdisziplin und Format.
 
 ### Übung 6A: Generate → Critique → Revise (Forschungsfrage)
 
 1. **Generate (v1):** Zero-shot Forschungsfragen (Übung 3B).\
-2. **Critique:** Nutzen Sie den kritischen Abgleich aus der Übung [Forschungsfrage](formulieren-historische-forschungsfrage-schweiz-europarat.qmd) («Warum fehlt der Aspekt Neutralität?» / «Auf welche Quellen stützt sich das?»).\
+2. **Critique:** Nutzen Sie den kritischen Abgleich aus der Übung [Forschungsfrage](formulieren-historische-forschungsfrage-schweiz-europarat.qmd), zum Beispiel mit diesen Fragen («Welche historischen Aspekte gewichtet die Antwort wie und mit welchen Folgen?» / «Auf welche Quellen stützt sich das?»).\
 3. **Revise (v2):** Lassen Sie die KI die Fragen revidieren, aber nur anhand Ihrer Kritikpunkte.
 
 **Critique-Prompt (Vorlage):**
@@ -504,29 +521,29 @@ Nehmen Sie die Übung [Zitieren](zitieren.qmd) und erzwingen Sie eine zweistufig
 1. Extraktion strukturierter Metadaten (Felder),\
 2. erst dann Chicago-Zitat + Zotero-Importformat.
 
-**Optimierungsfrage:** Verbessert die Zweistufigkeit Fehlerdiagnose (z. B. fehlende Seitenzahlen, falsche Herausgeber:innen)?
+**Reflexionsfrage:** Wie wirkt sich die Zweistufigkeit auf die Prüfung der Angaben aus (z. B. Seitenzahlen, Herausgeber:innen)?
 
 ## 7. Prompt Optimierung
 
 ### Ziel
 
-Prompts systematisch verbessern: nicht «schöner», sondern **robuster** (weniger Halluzination, bessere Formatstabilität, klarere Prüfbarkeit).
+Prompt-Varianten systematisch vergleichen und begründet beurteilen: nicht nach «Schönheit», sondern nach Kriterien wie **Input-Bindung**, **Formatstabilität** und **Prüfbarkeit**.
 
-### Qualitätskriterien (Rubrik)
+### Qualitätskriterien (Rubrik, optional)
 
-Bewerten Sie jede Prompt-Variante (0–2 Punkte pro Kriterium):
+Die Rubrik ist ein Hilfsmittel, keine Pflicht. Sie können eine Prompt-Variante zum Beispiel mit 0–2 Punkten pro Kriterium bewerten. Sie können auch eigene Kriterien wählen und begründen.
 
 1. **Input-Bindung** (arbeitet wirklich nur mit Material?)
 2. **Ebenen-Trennung** (Text vs. Metadaten vs. Schlussfolgerung)
 3. **Formatstabilität** (liefert, was gefordert ist, ohne Ausweichen)
 4. **Fehlertransparenz** (markiert Unsicherheiten)
-5. **Anschlussfähigkeit** (Antwort ist direkt weiterverwendbar, z. B. für Exzerpt/Gliederung/Recherchelog)
+5. **Anschlussfähigkeit** (Antwort ist direkt weiterverwendbar, z. B. für Exzerpt/Gliederung/[Rechercheprotokoll](../glossary.qmd#gl-rechercheprotokoll))
 
-### Übung 7A: Prompt «härten» (Literaturrecherche)
+### Übung 7A: Prompt überarbeiten (Literaturrecherche)
 
-Nehmen Sie einen naiven Literaturprompt («Nenne zentrale Literatur zu X») und optimieren Sie ihn so, dass er als **Rechercheassistenz** taugt (nicht als Quellenproduzent). Orientierung: Übung [Literaturrecherche](literaturrecherche-sozialversicherung-ch.qmd) («Keine erfundenen Titel; keine vorgetäuschte Katalogkenntnis; Unsicherheiten markieren»).
+Nehmen Sie einen einfachen Literaturprompt («Nenne zentrale Literatur zu X») und überarbeiten Sie ihn so, dass er als **Rechercheassistenz** taugt (nicht als Quellenproduzent). Orientierung: Übung [Literaturrecherche](literaturrecherche-sozialversicherung-ch.qmd) («Keine erfundenen Titel; keine vorgetäuschte Katalogkenntnis; Unsicherheiten markieren»). Vergleichen Sie die Antworten beider Fassungen.
 
-**Optimierter Prompt (Gerüst):**
+**Überarbeiteter Prompt (Gerüst):**
 
 ```markdown
 Du bist historischer Rechercheassistent.
@@ -541,17 +558,17 @@ Antwort:
 3) 6 Prüfschritte (wie ich Treffer verifiziere, exportiere, dokumentiere)
 ```
 
-### Übung 7B: Prompt-Optimierung als «Fehlerbudget»
+### Übung 7B: Iterationen an einem Prüfkriterium ausrichten
 
-Definieren Sie ein Fehlerbudget und optimieren Sie darauf:
+Sie können für Ihre Iterationen ein Prüfkriterium festlegen, zum Beispiel:
 
-- **Budget A:** «0 erfundene Titel» (Literatur),
-- **Budget B:** «0 ungestützte Kontextannahmen» (Quellenkritik),
-- **Budget C:** «0 Formatverstösse» (z. B. max. 4 Sätze, Tabelle, Claim-IDs).
+- **Kriterium A:** keine erfundenen Titel (Literatur),
+- **Kriterium B:** keine ungestützten Kontextannahmen (Quellenkritik),
+- **Kriterium C:** keine Formatverstösse (z. B. max. 4 Sätze, Tabelle, Claim-IDs).
 
-Führen Sie 3 Iterationen durch (v1–v3) und protokollieren Sie:
+Führen Sie so viele Iterationen durch, wie Ihre Fragestellung verlangt, und protokollieren Sie:
 
-- welche Prompt-Änderung welches Fehlerfeld reduziert hat,
+- welche Auswirkungen die Änderung des Prompts auf das Ergebnis hatte,
 - welche Nebenwirkungen entstehen (z. B. Antwort wird zu vage).
 
 ## 8. Fähigkeiten prüfen und einordnen {#sec-faehigkeiten}
@@ -565,6 +582,7 @@ Fünf neuere Fähigkeiten von KI-Systemen benennen, im eigenen Konto prüfen und
 ## Auch diese Fähigkeiten erzeugen keine Evidenz
 
 Keine der fünf Fähigkeiten macht eine Ausgabe zum Beleg. Jede erzeugt Hypothesen, und Sie prüfen jede Hypothese am Original. [@bender2021stochastic] Die Fähigkeiten verschieben nur, **wo** der Fehler entsteht: im Denkmodus, im Suchschritt, im Abruf, in der Transkription oder im Modell selbst.
+
 :::
 
 ### 8.1 Eingebauter Denkmodus
@@ -610,6 +628,7 @@ Diese Übung ist eine Übung zur Quellenkritik. Deshalb steht hier der Fehler im
 ## Behandeln Sie eine maschinelle Transkription als Lesehypothese
 
 Vergleichen Sie jedes Zitat mit dem Digitalisat, bevor Sie es übernehmen. Notieren Sie im [Analyseprotokoll](../glossary.qmd#gl-analyseprotokoll), dass der Text maschinell erkannt wurde. Notieren Sie auch das Datum und die Anzeigeform. Eine Transkription ohne diesen Vermerk ist im Text nicht von einer geprüften Lesart zu unterscheiden.
+
 :::
 
 ### 8.5 Lokale und offene Modelle
@@ -645,17 +664,17 @@ Verlassen Sie sich dabei nicht auf die Auskunft des Systems über sich selbst. P
 
 ### Aufgabe 8B: Denkspur gegen Denkmodus
 
-Nehmen Sie die Aufgabe aus Übung 5A und lassen Sie sie zweimal laufen.
+Nehmen Sie einen Prompt, der Zwischenschritte vorgibt, und lassen Sie ihn zweimal laufen. Falls Sie Schritt 5 bearbeitet haben, nehmen Sie den Prompt aus Übung 5A. Sonst ergänzen Sie einen Prompt aus Schritt 1 oder Schritt 3 um einige Zwischenschritte.
 
-1. Führen Sie den Prompt aus 5A ohne Denkmodus aus.
+1. Führen Sie den Prompt ohne Denkmodus aus.
 2. Führen Sie denselben Prompt mit eingeschaltetem Denkmodus aus.
 3. Notieren Sie beide Antworten im KI-Protokoll.
 
-Hat Ihr Konto keinen Denkmodus, vergleichen Sie stattdessen den Prompt aus 5A mit einer Fassung ohne die vorgegebenen Zwischenschritte.
+Hat Ihr Konto keinen Denkmodus, vergleichen Sie stattdessen den Prompt mit einer Fassung ohne die vorgegebenen Zwischenschritte.
 
 ### Arbeitsauftrag (Reflexion)
 
-Schreiben Sie fünf bis acht Sätze zu diesen Fragen:
+Beantworten Sie diese Fragen in einigen Sätzen:
 
 - Welchen Teil des Ergebnisses haben Sie in Aufgabe 8B selbst gesteuert?
 - Welchen Teil hat das System gesteuert?
@@ -693,8 +712,8 @@ Self-Check: Nenne 3 plausible Gegenbelege oder alternative Deutungen und was du 
 
 Am Ende verfügen Sie über diese Artefakte:
 
-1. Ein KI-Protokoll mit mindestens 8 Einträgen, verteilt über die Techniken.\
-2. Pro Technik einen kurzen A/B-Vergleich und 5–8 Sätze Reflexion. Beschreiben Sie darin, was sich methodisch verbessert oder verschlechtert hat.\
+1. Ein KI-Protokoll. Es dokumentiert die KI-Interaktionen, die für Ihre Arbeit relevant sind, und die methodischen Entscheidungen, die Sie daraus ableiten.\
+2. Für die Techniken, die Sie ausgewählt haben, einen kurzen A/B-Vergleich mit einer begründeten Beurteilung. Beschreiben Sie darin, wie sich die Antworten methodisch unterscheiden.\
 3. Eine «beste Praxis»-Vorlage. Das ist Ihr persönlicher Standardprompt für (a) Quellenkritik oder (b) Literaturrecherche oder (c) Schreibassistenz.\
 4. Die ausgefüllte Tabelle aus Aufgabe 8A. Sie beschreibt die Fähigkeiten Ihres Kontos und gehört zur Dokumentation Ihrer Arbeitsumgebung.
 

@@ -10,7 +10,7 @@ author:
     affiliations:
       - "Université de Berne"
 date: "2025-12-29"
-date-modified: "2026-08-17"
+date-modified: "2026-12-10"
 categories: [Public History]
 image: ../../assets/images/public_history_Gemini_Generated_Image_alc722alc722alc7.png
 tags:
@@ -115,19 +115,19 @@ Cet exercice entraîne la communication des savoirs en Public History comme un *
 
 ## En un coup d'œil
 
-| Indication                      | Valeur                                                                                                                                     |
-| ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
-| **Durée**                       | env. 4 heures                                                                                                                              |
-| **Niveau**                      | Intermediate                                                                                                                               |
-| **Parcours principal**          | 1 → 2 → 3 → 4 → 5A → 6                                                                                                                     |
-| **Approfondissement optionnel** | 5B (script de podcast), 5C (blocs de texte d'affiche)                                                                                      |
-| **Rendu (minimum)**             | Un billet de blog de 700 à 1000 mots. [Journal IA](../glossary.qmd#gl-ki-protokoll): 8 entrées et une note de réflexion de 300 à 500 mots. |
+| Indication                      | Valeur                                                                                                                                                                                               |
+| ------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Durée**                       | env. 4 heures                                                                                                                                                                                        |
+| **Niveau**                      | Intermediate                                                                                                                                                                                         |
+| **Parcours principal**          | 1 → 2 → 3 → 4 → 5A → 6                                                                                                                                                                               |
+| **Approfondissement optionnel** | 5B (script de podcast), 5C (blocs de texte d'affiche)                                                                                                                                                |
+| **Rendu (minimum)**             | Un billet de blog de 700 à 1000 mots. [Journal IA](../glossary.qmd#gl-ki-protokoll) (KI-Protokoll): les interactions IA pertinentes et les décisions qui en découlent. Une courte note de réflexion. |
 
 Le parcours principal vous mène en 4 heures environ à un billet de blog et à deux formats courts. Répartissez le temps sur deux séances. Chaque approfondissement optionnel coûte environ 45 minutes de plus.
 
 À la place du billet de blog, vous pouvez rendre un script de podcast de 6 à 8 minutes. Remplacez pour cela l'étape 3 par l'étape 5B.
 
-Le billet de blog reste un rendu textuel, l'exercice nomme donc un nombre de mots. Pour le journal IA, vous comptez des entrées.
+Le billet de blog reste un rendu textuel, l'exercice nomme donc un nombre de mots. Le journal IA documente les interactions IA pertinentes et les décisions que vous en déduisez.
 
 ## Ce dont vous avez besoin
 
@@ -437,7 +437,7 @@ Entrée: carte des messages + paquet de sources + ébauche du blog ou du podcast
 2. La **carte des messages et la matrice de preuves** (en tableau ou en mots-clés)
 3. Le **billet de blog** (env. 700 à 1000 mots) _ou_ le **script de podcast** (env. 6 à 8 minutes)
 4. **Deux formats courts** parmi: médias sociaux, blocs de texte d'affiche, kit d'entretien
-5. Le **journal IA** avec au moins 8 entrées et une note de réflexion (env. 300 à 500 mots)
+5. Le **journal IA** avec les interactions IA pertinentes, les décisions méthodologiques qui en découlent et une courte note de réflexion
 
 S'y ajoute une connaissance méthodique: vous pouvez justifier où l'IA améliore une médiation, et où vous portez vous-même la responsabilité des preuves et de l'interprétation.
 

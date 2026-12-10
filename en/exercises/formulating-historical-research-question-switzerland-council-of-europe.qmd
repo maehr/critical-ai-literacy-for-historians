@@ -10,7 +10,7 @@ author:
     affiliations:
       - "University of Bern"
 date: "2025-12-29"
-date-modified: "2026-08-16"
+date-modified: "2026-12-10"
 categories: [Methods]
 image: ../../assets/images/research_question_Gemini_Generated_Image_25bend25bend25be.png
 tags:
@@ -54,6 +54,8 @@ This exercise teaches **transferable methodological competencies** for the devel
 
 One shared case study stands at the centre: **Switzerland and the Council of Europe**.
 
+Examine how AI influences the development of your research question. Discuss in particular the historiographical assumptions, the choice of perspective and the historical relevance of the questions that it proposes.
+
 The exercise follows a **circular understanding of research**: you can revise the result of a single step, and you should.
 
 ::: callout-note
@@ -65,13 +67,13 @@ Digitization advances, but historical research is not possible online alone. Sec
 
 ## At a Glance
 
-| Item                   | Value                                                                        |
-| ---------------------- | ---------------------------------------------------------------------------- |
-| **Duration**           | about 90 minutes                                                             |
-| **Level**              | Beginner                                                                     |
-| **Core path**          | 1 → 2 → 4 → 5 → 6                                                            |
-| **Optional deepening** | 3 (the state of research and the gaps in research)                           |
-| **Hand-in (minimum)**  | One research question. [AI log](../glossary.qmd#gl-ki-protokoll): 5 entries. |
+| Item                   | Value                                                                                                                                                       |
+| ---------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Duration**           | about 90 minutes                                                                                                                                            |
+| **Level**              | Beginner                                                                                                                                                    |
+| **Core path**          | 1 → 2 → 4 → 5 → 6                                                                                                                                           |
+| **Optional deepening** | 3 (the state of research and the gaps in research)                                                                                                          |
+| **Hand-in (minimum)**  | One research question. [AI log](../glossary.qmd#gl-ki-protokoll): the relevant AI interactions and the methodological decisions that you derived from them. |
 
 The core path leads you to a research question that you can work on in about 90 minutes. Step 3 costs about 60 minutes more. You practise the state of research in detail in the exercise [Literature Research](literature-research-social-security-ch.qmd).
 
@@ -81,6 +83,8 @@ The core path leads you to a research question that you can work on in about 90 
 
 - A basic understanding of historical research methods
 - Basic knowledge of work with generative AI, above all prompting
+
+The steps, prompts and tables are suggestions, not binding procedures. Choose your own approach and justify your methodological decisions.
 
 ::: callout-note
 
@@ -118,7 +122,7 @@ After the exercise you can:
 The exercise is modular. Each step holds:
 
 - a **clear objective**,
-- one or several **concrete tasks (prompts)**,
+- **tasks and prompts** as suggestions,
 - a **work assignment and a reflection assignment**.
 
 1. Clarify the terms: what is a historical research question?
@@ -149,23 +153,19 @@ Which steps are necessary to develop a historical research question?
 
 ### Work Assignment (Critical Comparison)
 
-Compare the AI answer systematically with:
+For revision, you can compare the AI answer with guides of the discipline, for example with:
 
 - [History: A Toolkit for Students (University of Basel)](https://dg.philhist.unibas.ch/fileadmin/user_upload/dg/Studium/Fuer_Studierende/Werkzeugkasten/Dokumente/Texte_des_Werkzeugkastens/History_a_Toolkit_en.pdf)
-- [Kompass Geschichtsstudium (University of Zurich)](https://www.hist.uzh.ch/de/studium/geschichte-studieren-in-zuerich/studienrelevante-dokumente/kompass.html) (GERMAN only)
-- [Leitfaden Geschichtswissenschaft (University of Bremen)](https://www.uni-bremen.de/fileadmin/user_upload/fachbereiche/fb8/ifges/Geschaeftsfuehrung/Sonstiges/Leitfaden_8._Auflage_IS.pdf) (GERMAN only)
+- [Kompass Geschichtsstudium (University of Zurich)](https://www.hist.uzh.ch/de/studium/geschichte-studieren-in-zuerich/studienrelevante-dokumente/kompass-geschichtsstudium.html) (GERMAN only)
+- [Studienleitfaden Geschichtswissenschaft (University of Bremen)](https://www.uni-bremen.de/fileadmin/user_upload/fachbereiche/fb8/ifges/Geschaeftsfuehrung/Sonstiges/Leitfaden9Nov26.pdf) (GERMAN only)
 - [Studienleitfaden Fachbereich Geschichte (University of Hamburg)](https://www.geschichte.uni-hamburg.de/1ressourcen/studienleitfaden.pdf) (GERMAN only)
 
-Identify:
+Look for agreements, deviations and shifts of terms.
 
-- the agreements,
-- the omissions,
-- the shifts or simplifications of terms.
-
-Put targeted follow-up questions to the AI. Insert the element that you miss in the answer. The example names the state of research.
+Possible follow-up questions to the AI: insert an element that interests you. The example names the state of research.
 
 ```markdown
-Why is the element "state of research" missing?
+What role does the element "state of research" play in a historical research question?
 ```
 
 ```markdown
@@ -203,16 +203,16 @@ Give me a historical overview of the relation between Switzerland and the Counci
 
 ### Comparison and Critique
 
-Compare the overview with:
+Suitable for comparison are, for example:
 
 - [Dodis: Switzerland and the Council of Europe](https://www.dodis.ch/en/switzerland-and-the-council-of-europe)
 - [Dodis: Accession to the Council of Europe 1963](https://www.dodis.ch/en/accession-to-the-council-of-europe-1963)
-- [Wikipedia: Council of Europe](https://en.wikipedia.org/wiki/Council_of_Europe) (use it with care, and look at the [talk page](https://en.wikipedia.org/wiki/Talk:Council_of_Europe))
+- [Wikipedia: Council of Europe](https://en.wikipedia.org/wiki/Council_of_Europe) (optionally also the [talk page](https://en.wikipedia.org/wiki/Talk:Council_of_Europe))
 
-Put targeted follow-up questions. Insert the aspect that you miss. Further examples are the European Convention on Human Rights and its court.
+Possible follow-up questions: insert an aspect of your choice. Further examples are the European Convention on Human Rights and its court.
 
 ```markdown
-Why is the aspect "neutrality" missing?
+What role does the aspect "neutrality" play in this account?
 ```
 
 ```markdown
@@ -246,17 +246,17 @@ Which open questions or gaps in research exist in the research so far?
 - @altermatt-casasus-2013-europarat
 - [Historical Dictionary of Switzerland: Council of Europe](https://hls-dhs-dss.ch/en/articles/026470/2009-10-29/)
 
-Put targeted follow-up questions. Insert the title that you miss in the answer. The example names the edited volume of Altermatt and Casasus.
+Possible follow-up questions: insert a title of your choice. The example names the edited volume of Altermatt and Casasus.
 
 ```markdown
-Why is the work "50 Jahre Engagement der Schweiz im Europarat 1963–2013" missing?
+What does the work "50 Jahre Engagement der Schweiz im Europarat 1963–2013" mean for research?
 ```
 
 Insert your own question and your own work in the second follow-up question.
 
 ```markdown
-Why do you call the question about the role of neutrality a gap in research,
-although "50 Jahre Engagement der Schweiz im Europarat 1963–2013" treats it?
+In what sense is the question about the role of neutrality a gap in research,
+if "50 Jahre Engagement der Schweiz im Europarat 1963–2013" treats it?
 ```
 
 ## 4. Which Sources Exist, and Is the Project Feasible?
@@ -343,20 +343,20 @@ Separate the **support from the AI** from **your own research decision** deliber
 
 Note briefly:
 
-- What did the AI make easier?
-- Where was it misleading, imprecise or too short?
+- What did the AI make easier or harder?
+- How did the AI use influence your research question?
 - Which decisions could only you make?
 
 ### AI Log
 
-Close your AI log. It holds at least 5 entries, that is one entry per work step with AI.
+Close your AI log. It documents the AI interactions that were relevant for your work, and the methodological decisions that you derived from them.
 
 ## Learning Outcome
 
 At the end of the exercise you hold:
 
 - a **clearly formulated analytical historical research question**,
-- an **AI log** with at least 5 entries,
+- an **AI log** with the relevant AI interactions and the decisions derived from them,
 - a considered understanding of the **potential and the limits of AI** in a research design,
 - a methodologically reasoned judgement on the **feasibility** of your project.
 

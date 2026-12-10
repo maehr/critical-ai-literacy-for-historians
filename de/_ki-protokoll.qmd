@@ -2,17 +2,21 @@
 
 :::: {.callout-note collapse="true" title="KI-Protokoll: Ihr Forschungsjournal für die KI-Nutzung (aufklappen)"}
 
-Ein **KI-Protokoll** ist eine kurze Dokumentation Ihrer KI-Nutzung. Sie halten in jedem Eintrag fest: welches Material Sie eingegeben haben, was Sie gefragt haben, was die KI geantwortet hat, wie Sie die Antwort geprüft haben und wie Sie entschieden haben.
+Ein **KI-Protokoll** ist eine kurze Dokumentation Ihrer KI-Nutzung.
+
+Dokumentieren Sie die für Ihre Arbeit relevanten KI-Interaktionen. Halten Sie fest, wie Sie die Ergebnisse beurteilt und welche methodischen Entscheidungen Sie daraus abgeleitet haben. Belegen Sie Ihre Beurteilung anhand konkreter Beispiele. Dokumentieren Sie das verwendete System und die Arbeitsumgebung einmalig sowie bei Änderungen.
+
+Das Protokoll hält methodisch folgenreiche Entscheidungen fest, nicht jede Interaktion.
 
 Das KI-Protokoll funktioniert wie ein Forschungsjournal. Der Weg zum Ergebnis bleibt nachvollziehbar, für Ihre Leserinnen und Leser und für Sie selbst. Sie brauchen das Protokoll später für den Methodenteil und für die Offenlegung der KI-Nutzung.
 
 In der englischsprachigen Literatur heisst dieses Protokoll **Audit Trail**. Der Begriff stammt aus der Buchprüfung. Eine Prüferin folgt dort einer Spur von Belegen und verfolgt jede Zahl bis zu ihrem Ursprung zurück. Ihr Protokoll leistet dasselbe für Ihre Arbeitsschritte. In den Übungen verwenden wir nur den Begriff KI-Protokoll.
 
-::: callout-important
+::: callout-tip
 
-## Schreiben Sie jeden Eintrag sofort
+## Notieren Sie den Wortlaut sofort
 
-Schreiben Sie den Eintrag direkt nach dem Arbeitsschritt, nicht am Ende der Übung. Nach einer Stunde kennen Sie den genauen Wortlaut Ihres Prompts nicht mehr.
+Halten Sie den Prompt einer relevanten Interaktion direkt nach dem Arbeitsschritt fest, nicht am Ende der Übung. Nach einer Stunde kennen Sie den genauen Wortlaut Ihres Prompts nicht mehr.
 :::
 
 ### Wo Sie das Protokoll führen
@@ -26,18 +30,18 @@ Sie brauchen kein besonderes Werkzeug. Eine Textdatei oder ein Dokument in Ihrer
 
 ### Wie lang ein Eintrag ist
 
-Ein Eintrag ist kurz. Er umfasst fünf bis zehn Zeilen und kostet Sie ein bis zwei Minuten. Ein Eintrag deckt einen Arbeitsschritt ab, also einen Prompt und die dazugehörige Antwort.
+Ein Eintrag ist kurz, meist fünf bis zehn Zeilen. Er deckt eine Interaktion oder eine zusammenhängende Folge von Prompts ab.
 
 Für den Prompt und für die Antwort gelten unterschiedliche Regeln:
 
 - **Prompt: wörtlich.** Kopieren Sie den Prompt genau so, wie Sie ihn eingegeben haben. Ist der Prompt sehr lang, kopieren Sie den Kernausschnitt und kürzen Sie mit `[…]`.
 - **Antwort: zusammengefasst.** Fassen Sie die Antwort in zwei bis drei Sätzen zusammen. Kopieren Sie eine Stelle nur dann wörtlich, wenn Sie diese Stelle in Ihren Text übernehmen oder wenn Sie einen Fehler der KI belegen wollen.
 
-Wie viel eine Übung verlangt, steht in der jeweiligen Übung. Manche Übungen nennen eine Zahl von Einträgen, andere einen Umfang in Wörtern. Nennt eine Übung nichts, führen Sie für jeden Arbeitsschritt mit KI einen Eintrag.
+Die Übungen schreiben keine Zahl von Einträgen vor. Sie entscheiden, welche Interaktionen für Ihre Arbeit relevant sind.
 
-### Vorlage für einen Eintrag
+### Beispiel für eine mögliche Form
 
-Kopieren Sie diese Tabelle für jeden Eintrag neu.
+Die folgende Tabelle ist ein Beispiel, keine Pflichtvorlage. Verwenden Sie sie, kürzen Sie sie, oder wählen Sie eine eigene Form.
 
 | Feld                    | Inhalt |
 | ----------------------- | ------ |
@@ -67,7 +71,7 @@ Wenn Sie in Markdown schreiben, kopieren Sie diesen Quelltext:
 | Begründung (1 Satz)     |        |
 ```
 
-Eine Liste mit denselben Feldern ist ebenso gültig. Wählen Sie die Form, die Sie schneller ausfüllen.
+Eine Liste oder ein Fliesstext ist ebenso gültig. Wählen Sie die Form, die zu Ihrer Arbeit passt.
 
 ### Ein ausgefüllter Eintrag als Beispiel
 
@@ -85,7 +89,7 @@ Das Beispiel stammt aus der Übung [Quellenkritik](quellenkritik-bundesrat-europ
 | Entscheidung            | Teilweise übernommen.                                                                                                                                                                                                                                                                   |
 | Begründung (1 Satz)     | Ich übernehme Verfasser, Datum und Gesprächspartner, ich korrigiere die Textsorte zu «Aktennotiz», und ich verwerfe die Signatur als unbelegt.                                                                                                                                          |
 
-Der Eintrag zeigt den Normalfall: Ein Teil der Antwort ist brauchbar, ein Teil ist falsch, und ein Teil ist unbelegt.
+In diesem Beispiel ist ein Teil der Antwort brauchbar, ein Teil falsch und ein Teil unbelegt. Eine andere Antwort kann ganz anders ausfallen.
 
 Beachten Sie die dritte Kategorie. Die Studentin behauptet nicht, die Signatur sei erfunden. Sie hält nur fest, was sie prüfen kann: Die Signatur steht nicht im Material. Ob es den Bestand gibt, ist eine andere Frage. Sie können eine Angabe erst dann als falsch bezeichnen, wenn Sie sie geprüft haben. Bis dahin ist sie unbelegt. Diese Unterscheidung ist der Kern der Quellenkritik, und sie gilt auch gegenüber der KI.
 ::::

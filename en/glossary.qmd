@@ -3,7 +3,7 @@ lang: en
 title: "Glossary"
 description: "Short working definitions of the technical terms that the exercises use."
 date: "2026-08-14"
-date-modified: "2026-08-16"
+date-modified: "2026-12-10"
 toc-depth: 2
 draft: false
 citation: false
@@ -92,7 +92,7 @@ A persona is an invented short profile of a target group, with prior knowledge, 
 
 ### AI Log (KI-Protokoll) {#gl-ki-protokoll}
 
-The AI log records your AI use: material, prompt, answer, verification steps and decision. The definition, the template and a filled-in example are in the exercise [Prompt Engineering](exercises/prompt-engineering.qmd).
+The AI log records the AI interactions that are relevant to your work, how you assessed the results, and the methodological decisions that you derive from them. The definition, an example form and a filled-in entry are in the exercise [Prompt Engineering](exercises/prompt-engineering.qmd).
 
 ### Search Log (Rechercheprotokoll) {#gl-rechercheprotokoll}
 
