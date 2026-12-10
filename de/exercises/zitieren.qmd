@@ -10,7 +10,7 @@ author:
     affiliations:
       - "Universität Bern"
 date: "2025-12-29"
-date-modified: "2026-08-16"
+date-modified: "2026-12-10"
 categories: [Methoden]
 image: ../../assets/images/citing_Gemini_Generated_Image_331x2e331x2e331x.png
 tags:
@@ -111,13 +111,13 @@ Die Übung hat zwei Teile. Der erste Teil behandelt das **Zitieren** von Quellen
 
 ## Auf einen Blick
 
-| Angabe                   | Wert                                                                                            |
-| ------------------------ | ----------------------------------------------------------------------------------------------- |
-| **Dauer**                | ca. 90 Minuten                                                                                  |
-| **Niveau**               | Beginner                                                                                        |
-| **Kernpfad**             | Übung 1 → Übung 2 → Übung 3                                                                     |
-| **Optionale Vertiefung** | Die Variante mit einem Artikel hinter einer Bezahlschranke                                      |
-| **Abgabe (Minimum)**     | Eine Offenlegung des KI-Einsatzes. [KI-Protokoll](../glossary.qmd#gl-ki-protokoll): 4 Einträge. |
+| Angabe                   | Wert                                                                                                     |
+| ------------------------ | -------------------------------------------------------------------------------------------------------- |
+| **Dauer**                | ca. 90 Minuten                                                                                           |
+| **Niveau**               | Beginner                                                                                                 |
+| **Kernpfad**             | Übung 1 → Übung 2 → Übung 3                                                                              |
+| **Optionale Vertiefung** | Die Variante mit einem Artikel hinter einer Bezahlschranke                                               |
+| **Abgabe (Minimum)**     | Eine Offenlegung des KI-Einsatzes, abgeleitet aus Ihrem [KI-Protokoll](../glossary.qmd#gl-ki-protokoll). |
 
 Alle drei Übungen gehören zum Kernpfad. Die optionale Vertiefung kostet ca. 20 Minuten zusätzlich.
 
@@ -125,12 +125,14 @@ Alle drei Übungen gehören zum Kernpfad. Die optionale Vertiefung kostet ca. 20
 
 ## Bringen Sie Ihr KI-Protokoll mit
 
-Übung 3 arbeitet mit dem KI-Protokoll aus den vorherigen Übungen. Ohne dieses Protokoll können Sie keine Offenlegung schreiben.
+Übung 3 arbeitet mit dem KI-Protokoll aus den vorherigen Übungen. Das Protokoll bildet die Grundlage für Ihre Offenlegung.
 
 Haben Sie noch kein Protokoll? Führen Sie zuerst die Übung [Prompt Engineering](prompt-engineering.qmd) durch. Sie legen dort Ihr Protokoll an.
 :::
 
 ## Was Sie brauchen
+
+Die Schritte, Prompts und Tabellen sind Anregungen, keine verbindlichen Abläufe. Wählen Sie Ihr Vorgehen selbst und begründen Sie Ihre methodischen Entscheidungen.
 
 **Fachliches Wissen**
 
@@ -244,7 +246,7 @@ Ein Zitat und eine Offenlegung sind zwei verschiedene Dinge. Ein **Zitat** weist
 
 ### Vom KI-Protokoll zur Offenlegung
 
-In den anderen Übungen führen Sie ein **KI-Protokoll** (Audit Trail). Das Protokoll ist Ihr privater Arbeitsnachweis. Es enthält Prompts, Antworten, Prüfschritte und Entscheidungen. Die Offenlegung ist die öffentliche Aussage. Sie fassen das Protokoll auf wenige Sätze zusammen.
+In den anderen Übungen führen Sie ein **KI-Protokoll**. Das Protokoll ist Ihr privater Arbeitsnachweis. Es enthält Prompts, Antworten, Prüfschritte und Entscheidungen. Die Offenlegung ist die öffentliche Aussage. Sie fassen das Protokoll auf wenige Sätze zusammen.
 
 | Merkmal   | KI-Protokoll                              | Offenlegung                              |
 | --------- | ----------------------------------------- | ---------------------------------------- |
@@ -254,7 +256,7 @@ In den anderen Übungen führen Sie ein **KI-Protokoll** (Audit Trail). Das Prot
 | Zweck     | Rekonstruktion des Arbeitsprozesses       | Transparenz und Verantwortung            |
 | Zeitpunkt | laufend während der Arbeit                | am Schluss, aus dem Protokoll abgeleitet |
 
-**Merksatz**: Ohne Protokoll können Sie keine wahrheitsgemässe Offenlegung schreiben.
+**Merksatz**: Das KI-Protokoll bildet eine Grundlage für die nachvollziehbare Offenlegung der KI-Nutzung.
 
 ### Wann muss ich offenlegen?
 
@@ -351,7 +353,7 @@ Muster für eine Fussnote:
    [Datum der Erzeugung], [öffentlicher Link, falls vorhanden].
 ```
 
-Ein KI-Text ist keine Quelle und keine Sekundärliteratur. Er belegt nichts. Behandeln Sie jede Aussage der KI als **Recherche-Hypothese**, die Sie extern verifizieren müssen.
+KI-generierte Texte sind keine eigenständigen Belege für die darin enthaltenen historischen Behauptungen. Sie können jedoch selbst Gegenstand historischer Quellenkritik sein. Behandeln Sie jede Aussage der KI als **Recherche-Hypothese**, die Sie extern verifizieren müssen.
 
 ### Musterbeispiel: Offenlegung in einer Seminararbeit
 
@@ -383,8 +385,8 @@ abgeglichen (Wortlaut und Seitenzahl).
 Verantwortung: Der Inhalt dieser Arbeit ist meine eigene Leistung. Ich
 verantworte alle Aussagen und alle Nachweise.
 
-Das vollständige KI-Protokoll umfasst 14 Einträge. Es liegt vor und kann auf
-Anfrage eingesehen werden.
+Das vollständige KI-Protokoll liegt vor und kann auf Anfrage eingesehen
+werden.
 
 [Ort], [Datum]
 [Name]
@@ -456,10 +458,10 @@ IHR PROMPT
 
 :::
 
-Vergleichen Sie die Antwort mit Ihrer manuellen Zitation, den offiziellen Zitierempfehlungen auf der Verlagsseite bzw. dem DOI-Import in Zotero. Testen Sie weitere Sekundärliteraturquellen (andere Artikel, Monographien).
+Vergleichen Sie die Antwort mit Ihrer manuellen Zitation, den offiziellen Zitierempfehlungen auf der Verlagsseite bzw. dem DOI-Import in Zotero. Sie können zusätzlich weitere Sekundärliteratur testen, zum Beispiel andere Artikel oder Monographien.
 
-- Stimmen alle Angaben überein?
-- Gibt es systematische Abweichungen (z.B. bei Seitenzahlen, Herausgebern, Zeitschriftentiteln)?
+- Wie unterscheiden sich die Angaben der KI von der geprüften Zitation?
+- Welche Muster zeigen die Unterschiede, zum Beispiel bei Seitenzahlen, Herausgebern oder Zeitschriftentiteln?
 
 ## Übung 2: KI-gestützte Zusammenfassung mit Originalzitaten
 
@@ -470,8 +472,8 @@ Verwende nur Originalzitate aus dem Artikel und zitiere diese nach Chicago Manua
 
 Überprüfen Sie die Antwort gegen den Originalartikel. Das PDF steht frei zur Verfügung, deshalb können Sie jedes Zitat direkt nachschlagen.
 
-- Stimmen die Zitate mit dem Originaltext überein (Wortlaut, Seitenzahl)?
-- Wurde der Sinnzusammenhang der Zitate korrekt wiedergegeben?
+- Wie beurteilen Sie die Übereinstimmung der Zitate mit dem Originaltext (Wortlaut, Seitenzahl)?
+- Wie beurteilen Sie die Wiedergabe des Sinnzusammenhangs der Zitate?
 
 ## Übung 3: Die eigene KI-Nutzung ausweisen
 
@@ -485,7 +487,7 @@ Sie schreiben eine vollständige Offenlegung für eine eigene Arbeit. Sie leiten
 2. Suchen Sie die verbindliche Regel Ihrer Institution nach dem Verfahren im Abschnitt [Die verbindlichen Regeln finden](#die-verbindlichen-regeln-finden).
 3. Ordnen Sie jeden Protokolleintrag einem Zweck zu, zum Beispiel Recherche, Gliederung oder Sprache.
 4. Schreiben Sie die Offenlegung nach dem Musterbeispiel. Verwenden Sie alle sechs Angaben.
-5. Nennen Sie mindestens eine Aufgabe, für die Sie keine KI eingesetzt haben.
+5. Legen Sie offen, welche Arbeiten Sie selbst durchgeführt und welche Sie an KI delegiert haben. Benennen Sie auch unterlassene Prüfungen.
 
 ### Aufgabe mittels KI
 
@@ -510,11 +512,11 @@ Protokoll fehlt, mit [FEHLT].
 
 Vergleichen Sie den Entwurf der KI mit Ihrer eigenen Fassung.
 
-- Welche Angaben hat die KI erfunden oder beschönigt?
-- Welche Lücken im Protokoll hat die KI sichtbar gemacht?
+- Wie unterscheidet sich der Entwurf der KI von Ihrer Fassung?
+- Welche Lücken im Protokoll macht der Entwurf sichtbar?
 - Erfüllt der Entwurf die Vorgabe Ihrer Institution?
 
-Korrigieren Sie jede falsche Angabe von Hand. Sie verantworten die Offenlegung, nicht die KI.
+Prüfen Sie jede Angabe und korrigieren Sie, was nicht zutrifft, von Hand. Sie verantworten die Offenlegung, nicht die KI.
 
 ## Lernergebnis
 
@@ -523,7 +525,7 @@ Sie nehmen aus dieser Übung vier Ergebnisse mit:
 1. einen Vergleich von KI-Zitaten mit der geprüften Zitation aus Übung 1 und Übung 2
 2. eine fertige **Offenlegung** für eine eigene Arbeit aus Übung 3
 3. die Fundstelle der verbindlichen Regel Ihrer Institution, notiert im KI-Protokoll
-4. ein KI-Protokoll mit mindestens 4 Einträgen aus dieser Übung
+4. ein KI-Protokoll, das die für Ihre Arbeit relevanten KI-Interaktionen und die daraus abgeleiteten methodischen Entscheidungen dokumentiert, und die Prüfung der relevanten Zitate
 
 ## Weiterführende Ressourcen
 

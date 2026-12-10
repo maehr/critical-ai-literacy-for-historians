@@ -23,7 +23,7 @@ author:
     affiliations:
       - "Universität Bern"
 date: "2025-12-29"
-date-modified: "2026-08-16"
+date-modified: "2026-12-10"
 references:
 - id: altermatt-casasus-2013-europarat
   type: book
@@ -52,21 +52,28 @@ Diese Übung vermittelt **übertragbare Kompetenzen der Quellenkritik** (äusser
 ## Hinweis zur digitalen Überlieferung
 
 Die hier verwendete Quelle liegt in einer **editorisch aufbereiteten digitalen Edition** vor. Für die Quellenkritik gehört deshalb nicht nur der Text, sondern auch die **Editionsebene** (Metadaten, Archivsignatur, Verlinkungen, Editionsrichtlinien) zum Untersuchungsgegenstand. [@fickers2022criticism]
+
 :::
 
 ## Auf einen Blick
 
-| Angabe                   | Wert                                                                                                                                  |
-| ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
-| **Dauer**                | ca. 180 Minuten                                                                                                                       |
-| **Niveau**               | Intermediate                                                                                                                          |
-| **Kernpfad**             | 1 → 2 → 3 → 5 → 6                                                                                                                     |
-| **Optionale Vertiefung** | 4 (Kontextualisierung und Gegenprobe)                                                                                                 |
-| **Abgabe (Minimum)**     | [Analyseprotokoll](../glossary.qmd#gl-analyseprotokoll) zu einer Quelle. [KI-Protokoll](../glossary.qmd#gl-ki-protokoll): 6 Einträge. |
+| Angabe                   | Wert                                                                                                                                                                                                                                                                                                                                                 |
+| ------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Dauer**                | ca. 180 Minuten                                                                                                                                                                                                                                                                                                                                      |
+| **Niveau**               | Intermediate                                                                                                                                                                                                                                                                                                                                         |
+| **Kernpfad**             | 1 → 2 → 3 → 5 → 6                                                                                                                                                                                                                                                                                                                                    |
+| **Optionale Vertiefung** | 4 (systematische Gegenprobe und Rechercheplan)                                                                                                                                                                                                                                                                                                       |
+| **Abgabe (Minimum)**     | [Analyseprotokoll](../glossary.qmd#gl-analyseprotokoll) zu einer Quelle, mit Ihrer Interpretation. [KI-Protokoll](../glossary.qmd#gl-ki-protokoll) mit den KI-Interaktionen, die für Ihre Arbeit relevant sind, und den methodischen Entscheidungen, die Sie daraus ableiten, einschliesslich des Vergleichs mit einer KI-gestützten Interpretation. |
 
 Der Kernpfad führt Sie in ca. 180 Minuten zu einer vollständigen Quellenkritik. Schritt 4 kostet ca. 90 Minuten zusätzlich, denn Sie suchen dafür weitere Quellen.
 
+Kontextualisierung gehört zu jeder Interpretation, auch im Kernpfad. Schritt 4 vertieft sie mit einer systematischen Gegenprobe und einem Rechercheplan. Diese Vertiefung ist optional.
+
 Die zwei Protokolle haben unterschiedliche Aufgaben. Das Analyseprotokoll beschreibt die Quelle. Das KI-Protokoll beschreibt Ihre KI-Nutzung. Führen Sie beide getrennt.
+
+**Kernauftrag:** Interpretieren Sie die Quelle im Hinblick auf Ihre Forschungsfrage. Vergleichen Sie Ihre Interpretation mit einer KI-gestützten Interpretation. Diskutieren Sie Unterschiede in der Kontextualisierung, der Gewichtung von Aussagen, der Perspektivität und dem Erkenntniswert.
+
+Die Schritte, Prompts, Matrizen und Tabellen sind Anregungen, keine verbindlichen Abläufe. Wählen Sie Ihr Vorgehen selbst und begründen Sie Ihre methodischen Entscheidungen.
 
 ## Was Sie brauchen
 
@@ -112,16 +119,16 @@ Nach Abschluss der Übung sind Sie in der Lage:
 
 ## Struktur der Übung
 
-Jeder Schritt enthält:
+Jeder Schritt bietet:
 
 - eine **Zielsetzung**,
-- **konkrete Aufgaben** (inkl. optionaler KI-Prompts),
+- **Anregungen für Aufgaben** (inkl. optionaler KI-Prompts),
 - einen **Arbeits- und Reflexionsauftrag**.
 
 1. Orientierung: Quellengattung, Minimalparaphrase, erste Forschungsheuristik
 2. Externe Kritik: Provenienz, Authentizität, Überlieferung, Edition
 3. Interne Kritik: Sprecherposition, Intention, Argumentlogik, Bias
-4. Kontextualisierung & Gegenprobe: Triangulation mit weiteren Quellen
+4. Kontextualisierung & Gegenprobe (optionale Vertiefung): Triangulation mit weiteren Quellen
 5. Evidenzwert & „Veto-Macht“: was lässt sich stützen, was nicht?
 6. Dokumentation & Reflexion: Reproduzierbarkeit, KI-Protokoll
 
@@ -133,7 +140,7 @@ Eine **erste kontrollierte Einordnung** der Quelle als Objekt: Gattung, Situatio
 
 ### Aufgabe 1a: Minimalparaphrase ohne KI
 
-Formulieren Sie in **max. 4 Sätzen**:
+Formulieren Sie knapp, zum Beispiel in vier Sätzen:
 
 - Wer spricht/handelt?
 - Was ist der Anlass?
@@ -183,6 +190,7 @@ Diese Übung nutzt eine edierte Fassung mit geprüftem Text. Bei einem Scan oder
 Ein allgemeines KI-System hält an einer unleserlichen Stelle nicht an. Es setzt ein plausibles Wort ein und markiert nichts. Die Fehlerrate der [Handschriftenerkennung](../glossary.qmd#gl-htr) hängt stark von Schrift, Layout und Sprache ab [@romein2025assessing; @diezgarcia2025evaluating]. Solche Fehler verändern jede spätere Auswertung [@vanstrien2020assessing].
 
 Vergleichen Sie deshalb jedes Zitat mit dem Digitalisat. Notieren Sie im [Analyseprotokoll](../glossary.qmd#gl-analyseprotokoll), ob der Text maschinell erkannt wurde. Der Abschnitt [Fähigkeiten prüfen und einordnen](prompt-engineering.qmd#sec-faehigkeiten) erklärt diesen Punkt ausführlich.
+
 :::
 
 ### Arbeitsauftrag (Reflexion)
@@ -193,7 +201,7 @@ Vergleichen Sie deshalb jedes Zitat mit dem Digitalisat. Notieren Sie im [Analys
 
 ### Aufgabe 2a: Erste Forschungsheuristik ohne KI
 
-Notieren Sie drei **potenzielle Forschungsfragen**, die _prinzipiell_ mit dieser Quelle bearbeitbar wären (noch ohne Eingrenzung). Beispiele für Fragetypen:
+Notieren Sie einige **potenzielle Forschungsfragen**, die _prinzipiell_ mit dieser Quelle bearbeitbar wären (noch ohne Eingrenzung). Beispiele für Fragetypen:
 
 - begriffsgeschichtlich (Neutralität als Argument)
 - institutionsgeschichtlich (Aussenpolitische Entscheidungswege)
@@ -210,7 +218,7 @@ Nenne zu jeder Frage, welche zusätzlichen Quellengattungen ich zur Gegenprobe b
 
 ### Arbeitsauftrag (Reflexion)
 
-- Welche Ihrer drei Fragen **hängt am stärksten** an dieser spezifischen Quelle (hohe Quellenbindung)?
+- Welche Ihrer Fragen **hängt am stärksten** an dieser spezifischen Quelle (hohe Quellenbindung)?
 - Welche Frage ist **am wenigsten** quellenabhängig (würde auch mit anderen Quellen „ähnlich“ formuliert)?
 - Welche Begriffe sind bereits **interpretativ aufgeladen** (z. B. „Neutralität“, „Europa“, „Vereinbarkeit“)?
 
@@ -232,11 +240,11 @@ Erheben Sie (von der Dodis-Seite) und protokollieren Sie:
 - Institutioneller Kontext (Departement, Kommissionen, beteiligte Organisationen)
 - Tags/Personen/Organisationen/Geografie (als Editionsmetadaten)
 
-**Ergebnis:** eine kleine Tabelle + 5–8 Zeilen „Editionsnotizen“ (Was liefert die Edition? Was bleibt offen?).
+**Mögliches Ergebnis:** zum Beispiel eine kleine Tabelle und kurze „Editionsnotizen“ (Was liefert die Edition? Was bleibt offen?).
 
 ### Aufgabe 2: Authentizität als Frageform
 
-Formulieren Sie drei prüfbare Fragen zur Authentizität, z. B.:
+Formulieren Sie prüfbare Fragen zur Authentizität, zum Beispiel:
 
 - Handelt es sich um ein Original oder eine Abschrift/Redaktion?
 - Gibt es Hinweise auf nachträgliche Bearbeitung (Kürzungen, Übersetzungen, redaktionelle Normalisierung)?
@@ -286,8 +294,8 @@ Wichtig:
 
 ### Reflexionsauftrag
 
-- Wo ergänzt die KI systematisch, wo **halluziniert** sie Überlieferungsannahmen?
-- Welche Metadaten übernimmt sie korrekt, welche bleiben vage oder falsch?
+- Wie beurteilen Sie die Zuverlässigkeit der Antwort zur Überlieferung? Was ergänzt die KI, und worauf stützt sie diese Ergänzungen?
+- Wie verhalten sich die Metadaten in der Antwort zu den Angaben der Dodis-Edition?
 - Inwiefern zwingt die explizite Kennzeichnung der Ebenen zu methodischer Klarheit?
 
 ## 3. Interne Quellenkritik: Aussageabsicht, Standpunkt, Argumentlogik, Bias
@@ -305,7 +313,7 @@ Bestimmen Sie die Funktion der Notiz im Verwaltungskontext (plausibilisiert):
 - Steuert sie interne Meinungsbildung?
 - Markiert sie eine rote Linie (Neutralität als Stoppsignal)?
 
-**Ergebnis:** 1 Absatz (6–10 Sätze), der _Funktion_ und _Adressierung_ argumentiert (mit Textbelegen).
+**Mögliches Ergebnis:** ein Absatz, der _Funktion_ und _Adressierung_ argumentiert (mit Textbelegen).
 
 ### Aufgabe 2: Argumentmapping (Neutralität als Schlüsseloperator)
 
@@ -316,7 +324,7 @@ Extrahieren Sie alle Passagen, die Neutralität, Vereinbarkeit oder Entscheidung
 - **Voraussetzung** (assumption)
 - **Implikation** (so what)
 
-**Formatvorschlag (Markdown):**
+**Formatvorschlag (Markdown, optional):**
 
 ```markdown
 - Claim:
@@ -328,7 +336,7 @@ Extrahieren Sie alle Passagen, die Neutralität, Vereinbarkeit oder Entscheidung
 
 ### Aufgabe 3: Wissentliche vs. unwissentliche Aussageebene
 
-Markieren Sie zwei Beispiele für:
+Markieren Sie Beispiele für:
 
 - **wissentliche Aussagen** (gezielt adressierte Mitteilungen, Positionsdarstellung)
 - **unwissentliche Aussagen** (Selbstverständlichkeiten, implizite Normen, institutionelle Routinen)
@@ -383,8 +391,8 @@ Regeln:
 ### Reflexionsauftrag
 
 - Welche Interpretationen der KI sind textnah, welche spekulativ?
-- Wo nivelliert die KI institutionelle Perspektiven zu allgemeinen Aussagen?
-- Welche hermeneutischen Schritte bleiben auch hier nicht automatisierbar?
+- Wie geht die KI mit institutionellen Perspektiven um, und mit welchen Folgen für die Deutung?
+- Welche hermeneutischen Schritte konnte die KI übernehmen, und welche nicht?
 
 ## 4. Kontextualisierung und Gegenprobe: Triangulation statt „Kontext als Dekor“
 
@@ -392,11 +400,13 @@ Regeln:
 
 Die Aussagekraft der Notiz durch **vergleichende Einbettung** prüfen: Was ist spezifisch? Was ist routiniert? Was ist strategisch?
 
+Dieser Schritt ist eine optionale Vertiefung. Er ergänzt die Kontextualisierung Ihrer Interpretation um eine systematische Gegenprobe und einen Rechercheplan.
+
 ### Aufgabe 1: Intertextuelle Spurensuche (im Dokument angelegt)
 
 Die Notiz verweist indirekt auf weitere Kontexte (z. B. Kommissionen, private föderalistische Netzwerke, Vergleich mit Schweden).
 
-Erstellen Sie eine **Recherche-Matrix** (mind. 6 Zeilen):
+Sie können zum Beispiel eine **Recherche-Matrix** anlegen:
 
 | Spur im Text | Was genau suchen? | Erwartete Quellengattung | Wo suchen? | Zweck der Gegenprobe |
 | ------------ | ----------------- | ------------------------ | ---------- | -------------------- |
@@ -411,7 +421,7 @@ Beispiele für „Wo suchen?“ (als Kategorien, nicht als Vollständigkeit):
 
 ### Aufgabe 2: Kontrafaktische Gegenfrage (Kontrollinstrument)
 
-Formulieren Sie zwei Gegenfragen, die die Notiz _herausfordern_:
+Formulieren Sie Gegenfragen, die die Notiz _herausfordern_, zum Beispiel:
 
 - Was müsste ich finden, damit die These „Neutralität verhinderte den Beitritt“ **zu grob** wird?
 - Was müsste ich finden, damit die Aussage zur Volksabstimmung **als strategische Rhetorik** statt als Prognose erscheint?
@@ -438,9 +448,9 @@ Gib keine Behauptungen über Inhalte dieser Quellen, sondern nur Plan/Heuristik.
 ```markdown
 Leite aus der Aktennotiz (Bern, 7.7.1949, Petitpierre/Hansen) einen systematischen Rechercheplan ab.
 
-1) Nenne mindestens:
-   - 5 ergänzende Primärquellen (unterschiedliche Gattungen)
-   - 3 Typen von Sekundärliteratur
+1) Nenne:
+   - ergänzende Primärquellen (unterschiedliche Gattungen)
+   - Typen von Sekundärliteratur
 
 2) Ordne jede Quelle einer konkreten Prüfabsicht zu
    (z. B. Bestätigung, Kontextualisierung, Widerlegung).
@@ -455,9 +465,9 @@ Vorgaben:
 
 ### Reflexionsauftrag
 
-- Welche Kontexte priorisiert die KI systematisch (Politik, Institutionen)?
-- Welche Kontexte fehlen auffällig (z. B. Medien, Recht, Ökonomie)?
-- Wo tendiert die KI dazu, „Kontext“ als Erklärung statt als Prüfmittel zu verwenden?
+- Welche Kontexte gewichtet die KI wie (z. B. Politik, Institutionen, Medien, Recht, Ökonomie)?
+- Welche Folgen hat diese Gewichtung für Ihre Gegenprobe?
+- Verwendet die KI „Kontext“ als Prüfmittel oder als Erklärung?
 
 ## 5. Evidenzwert und „Veto-Macht“: Was belegt die Quelle – und was nicht?
 
@@ -481,7 +491,7 @@ Leitfragen:
 
 ### Aufgabe 2: Mikro-Hypothesen mit Falsifikationspfad
 
-Formulieren Sie zwei Mikro-Hypothesen (je 1 Satz), z. B.:
+Formulieren Sie knappe Mikro-Hypothesen, zum Beispiel:
 
 - „Neutralität fungiert 1949 als institutioneller Gatekeeper-Begriff, der eine Annäherung an den Europarat politisch blockiert.“
 - „Die Referendums-/Volksabstimmungsreferenz dient als Legitimationsargument gegenüber ausländischen Gesprächspartnern.“
@@ -522,8 +532,8 @@ konkreten Falsifikationspfad (welche Quelle müsste was zeigen?).
 
 ### Reflexionsauftrag
 
-- Wo ist die KI überraschend restriktiv, wo zu grosszügig?
-- Welche Aussagen erscheinen „plausibel“, werden aber korrekt vetoisiert?
+- Wie beurteilen Sie die Einstufungen der KI im Vergleich zu Ihren eigenen?
+- Welche plausibel erscheinenden Aussagen ordnet die KI der Liste B zu, und wie beurteilen Sie diese Zuordnung?
 - Wie verändert die explizite A/B-Trennung den eigenen Interpretationsdrang?
 
 ### Arbeitsauftrag (Reflexion)
@@ -547,18 +557,20 @@ Legen Sie ein kurzes Protokoll an:
 - Datum des Zugriffs
 - Version/Anzeigeform (HTML, PDF, Export)
 - Ihre Forschungsfrage (Arbeitsversion)
+- Ihre Interpretation der Quelle im Hinblick auf die Forschungsfrage
 - Externe Kritik (Stichpunkte)
 - Interne Kritik (Stichpunkte)
-- Evidenzprofil (A/B-Liste)
+- Evidenzprofil (zum Beispiel als A/B-Liste)
 - Offene Fragen & nächste Rechercheschritte
 
-### Aufgabe 2: KI-Protokoll (mindestens 6 Einträge)
+### Aufgabe 2: KI-Protokoll
 
-Notieren Sie:
+Das KI-Protokoll dokumentiert die KI-Interaktionen, die für Ihre Arbeit relevant sind, und die methodischen Entscheidungen, die Sie daraus ableiten. Sie können zum Beispiel notieren:
 
 - Welche Prompts haben Sie verwendet (wörtlich)?
 - Welche Antworten waren hilfreich (und warum)?
-- Wo traten Verkürzungen/Übergeneralisierungen auf?
+- Wie beurteilen Sie die Zuverlässigkeit der Antworten, etwa im Hinblick auf Verkürzungen oder Verallgemeinerungen?
+- Wie unterscheidet sich Ihre Interpretation von der KI-gestützten Interpretation (Kontextualisierung, Gewichtung von Aussagen, Perspektivität, Erkenntniswert)?
 - Welche Schritte blieben **unvermeidlich menschliche Entscheidungen** (z. B. Auswahl der Forschungsfrage, Gewichtung von Evidenz, Kontextentscheidungen)?
 
 ::: callout-tip
@@ -566,6 +578,7 @@ Notieren Sie:
 ## Qualitätskriterium
 
 Eine gute Quellenkritik ist nicht die, die „alles erklärt“, sondern die, die **Grenzen und Prüfschritte** sichtbar macht: Was ist belegt? Was ist hypothetisch? Was müsste als Nächstes geprüft werden?
+
 :::
 
 ## Lernergebnis
@@ -573,10 +586,11 @@ Eine gute Quellenkritik ist nicht die, die „alles erklärt“, sondern die, di
 Am Ende verfügen Sie über:
 
 - eine **begründete externe und interne Quellenkritik** zu Dodis 5020,
+- eine **eigene Interpretation** der Quelle im Hinblick auf Ihre Forschungsfrage, verglichen mit einer KI-gestützten Interpretation,
 - ein **Evidenzprofil** (inkl. Veto-Punkten) in Relation zu einer Forschungsfrage,
-- einen **Rechercheplan** zur Kontext- und Gegenprobe,
-- ein **reproduzierbares Analyseprotokoll** (inkl. strukturierter Claim-Extraktion),
-- ein **KI-Protokoll** mit mindestens 6 Einträgen,
+- optional einen **Rechercheplan** zur Kontext- und Gegenprobe (Schritt 4),
+- ein **reproduzierbares Analyseprotokoll**,
+- ein **KI-Protokoll** mit den KI-Interaktionen, die für Ihre Arbeit relevant sind, und den methodischen Entscheidungen, die Sie daraus ableiten,
 - eine reflektierte Einschätzung, **wo KI Exploration unterstützt** und **wo sie methodisch zu begrenzen** ist.
 
 ## Weiterführende Ressourcen
