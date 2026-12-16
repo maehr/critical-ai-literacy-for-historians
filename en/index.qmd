@@ -94,7 +94,7 @@ Utilize the methods and templates for your own research project.
 
 ## About the author
 
-Moritz Mähr (Dr. sc. ETH Zurich) is an associate researcher in Digital Humanities at the University of Bern and an information and library science specialist with Research Analytics Services at ETH Zurich. His work bridges digital history, science and technology studies, and open research infrastructure, with a focus on digital source criticism in the age of AI, the history of digitization in public administration, minimal-computing approaches to public history, and digital sustainability grounded in FAIR and CARE principles.
+Moritz Mähr (Dr. sc. ETH Zurich) is a research associate in Digital History at the Institute of History, University of Bern, and an associate researcher in Digital Humanities at the University of Bern. His work bridges digital history, science and technology studies, and open research infrastructure, with a focus on digital source criticism in the age of AI, the history of digitization in public administration, minimal-computing approaches to public history, and digital sustainability grounded in FAIR and CARE principles.
 
 - Email: [moritz.maehr@gmail.com](mailto:moritz.maehr@gmail.com)
 - Website: <https://moritzmaehr.ch/>

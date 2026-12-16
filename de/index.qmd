@@ -92,7 +92,7 @@ Nutzen Sie die Methoden und Vorlagen für Ihr eigenes Forschungsprojekt.
 
 ## Über den Autor
 
-Moritz Mähr (Dr. sc. ETH Zürich) ist assoziierter Forscher im Bereich Digital Humanities an der Universität Bern und Spezialist für Informations- und Bibliothekswissenschaft bei den Research Analytics Services der ETH Zürich. Seine Arbeit verbindet Digital History, Science and Technology Studies sowie offene Forschungsinfrastrukturen. Schwerpunkte sind digitale Quellenkritik im Zeitalter von KI, die Geschichte der Digitalisierung in der öffentlichen Verwaltung, Minimal-Computing-Ansätze in der Public History sowie digitale Nachhaltigkeit auf Basis der FAIR- und CARE-Prinzipien.
+Moritz Mähr (Dr. sc. ETH Zürich) ist wissenschaftlicher Mitarbeiter für Digital History am Historischen Institut der Universität Bern und assoziierter Forscher im Bereich Digital Humanities an der Universität Bern. Seine Arbeit verbindet Digital History, Science and Technology Studies sowie offene Forschungsinfrastrukturen. Schwerpunkte sind digitale Quellenkritik im Zeitalter von KI, die Geschichte der Digitalisierung in der öffentlichen Verwaltung, Minimal-Computing-Ansätze in der Public History sowie digitale Nachhaltigkeit auf Basis der FAIR- und CARE-Prinzipien.
 
 - E-Mail: [moritz.maehr@gmail.com](mailto:moritz.maehr@gmail.com)
 - Website: <https://moritzmaehr.ch/>

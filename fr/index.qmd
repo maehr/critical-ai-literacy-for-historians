@@ -92,7 +92,7 @@ Utilisez les méthodes et les modèles pour votre propre projet de recherche.
 
 ## À propos de l’auteur
 
-Moritz Mähr (Dr. sc. ETH Zurich) est chercheur associé en humanités numériques à l’Université de Berne et spécialiste des sciences de l’information et des bibliothèques au sein des Research Analytics Services de l’ETH Zurich. Ses travaux articulent histoire numérique, science and technology studies et infrastructures de recherche ouvertes. Ses domaines d’intérêt incluent la critique des sources numériques à l’ère de l’IA, l’histoire de la numérisation dans l’administration publique, les approches de minimal computing en histoire publique, ainsi que la durabilité numérique fondée sur les principes FAIR et CARE.
+Moritz Mähr (Dr. sc. ETH Zurich) est collaborateur scientifique en histoire numérique à l’Institut d’histoire de l’Université de Berne et chercheur associé en humanités numériques à l’Université de Berne. Ses travaux articulent histoire numérique, science and technology studies et infrastructures de recherche ouvertes. Ses domaines d’intérêt incluent la critique des sources numériques à l’ère de l’IA, l’histoire de la numérisation dans l’administration publique, les approches de minimal computing en histoire publique, ainsi que la durabilité numérique fondée sur les principes FAIR et CARE.
 
 - E-mail: [moritz.maehr@gmail.com](mailto:moritz.maehr@gmail.com)
 - Site web: <https://moritzmaehr.ch/>
