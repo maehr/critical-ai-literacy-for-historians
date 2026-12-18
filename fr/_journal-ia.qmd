@@ -2,17 +2,22 @@
 
 :::: {.callout-note collapse="true" title="Journal IA: votre journal de recherche pour l'usage de l'IA (déplier)"}
 
-Un **journal IA** est une documentation courte de votre usage de l'IA. Dans chaque entrée, vous retenez cinq choses: quel matériel vous avez saisi, ce que vous avez demandé, ce que l'IA a répondu, comment vous avez vérifié la réponse et comment vous avez décidé.
+Un **journal IA** est une documentation courte de votre usage de l'IA.
+
+Documentez les interactions avec l'IA qui sont pertinentes pour votre travail. Notez comment vous avez évalué les résultats et quelles décisions méthodologiques vous en avez tirées. Appuyez votre évaluation sur des exemples concrets. Documentez le système utilisé et l'environnement de travail une fois, puis à chaque changement.
+
+Le journal retient les décisions aux conséquences méthodologiques, et non chaque interaction.
 
 Le journal IA fonctionne comme un journal de recherche. Le chemin vers le résultat reste traçable, pour vos lectrices et vos lecteurs, et pour vous-même. Vous avez besoin de ce journal plus tard, pour la partie méthode et pour la déclaration de votre usage de l'IA.
 
 La version allemande de ce cours nomme ce journal **KI-Protokoll**. La littérature anglophone le nomme aussi **audit trail**. Ce terme vient de la vérification comptable. Un vérificateur y suit une piste de pièces justificatives et remonte chaque chiffre jusqu'à son origine. Votre journal fait la même chose pour vos étapes de travail. Dans les exercices, nous utilisons uniquement le terme journal IA.
 
-::: callout-important
+::: callout-tip
 
-## Écrivez chaque entrée immédiatement
+## Notez la formulation immédiatement
 
-Écrivez l'entrée directement après l'étape de travail, et non à la fin de l'exercice. Après une heure, vous ne connaissez plus la formulation exacte de votre prompt.
+Notez le prompt d'une interaction pertinente directement après l'étape de travail, et non à la fin de l'exercice. Après une heure, vous ne connaissez plus la formulation exacte de votre prompt.
+
 :::
 
 ### Où tenir le journal
@@ -26,18 +31,18 @@ Vous n'avez besoin d'aucun outil particulier. Un fichier texte ou un document da
 
 ### Quelle longueur pour une entrée
 
-Une entrée est courte. Elle compte cinq à dix lignes et vous coûte une à deux minutes. Une entrée couvre une étape de travail, c'est-à-dire un prompt et la réponse qui lui correspond.
+Une entrée est courte, en général cinq à dix lignes. Elle couvre une interaction ou une suite cohérente de prompts.
 
 Des règles différentes valent pour le prompt et pour la réponse:
 
 - **Prompt: mot pour mot.** Copiez le prompt exactement comme vous l'avez saisi. Si le prompt est très long, copiez le passage central et abrégez avec `[…]`.
 - **Réponse: résumée.** Résumez la réponse en deux ou trois phrases. Ne copiez un passage mot pour mot que si vous reprenez ce passage dans votre texte, ou si vous voulez documenter une erreur de l'IA.
 
-Chaque exercice indique ce qu'il exige. Certains exercices nomment un nombre d'entrées, d'autres une longueur en mots. Si un exercice n'indique rien, écrivez une entrée pour chaque étape de travail avec l'IA.
+Les exercices n'imposent aucun nombre d'entrées. Vous décidez quelles interactions sont pertinentes pour votre travail.
 
-### Modèle pour une entrée
+### Exemple de forme possible
 
-Copiez ce tableau à nouveau pour chaque entrée.
+Le tableau suivant est un exemple, et non un modèle obligatoire. Utilisez-le, raccourcissez-le ou choisissez une forme propre.
 
 | Champ                    | Contenu |
 | ------------------------ | ------- |
@@ -67,7 +72,7 @@ Si vous écrivez en Markdown, copiez ce code source:
 | Justification (1 phrase) |         |
 ```
 
-Une liste avec les mêmes champs est tout aussi valable. Choisissez la forme que vous remplissez le plus vite.
+Une liste ou un texte suivi est tout aussi valable. Choisissez la forme qui convient à votre travail.
 
 ### Une entrée remplie comme exemple
 
@@ -85,7 +90,7 @@ L'exemple vient de l'exercice [Critique des sources](critique-sources-conseil-fe
 | Décision                 | Repris en partie.                                                                                                                                                                                                                                                                              |
 | Justification (1 phrase) | Je reprends l'auteur, la date et l'interlocuteur, je corrige le genre de texte en «note de dossier», et je rejette la cote comme non étayée.                                                                                                                                                   |
 
-L'entrée montre le cas normal: une partie de la réponse est utilisable, une partie est fausse, et une partie n'est pas étayée.
+Dans cet exemple, une partie de la réponse est utilisable, une partie est fausse et une partie n'est pas étayée. Une autre réponse peut se révéler très différente.
 
 Notez la troisième catégorie. L'étudiante n'affirme pas que la cote est inventée. Elle retient seulement ce qu'elle peut vérifier: la cote ne figure pas dans le matériel. La question de savoir si le fonds existe est une autre question. Vous ne pouvez qualifier une indication de fausse qu'après l'avoir vérifiée. Jusque-là, elle n'est pas étayée. Cette distinction est le cœur de la critique des sources, et elle vaut aussi face à l'IA.
 ::::

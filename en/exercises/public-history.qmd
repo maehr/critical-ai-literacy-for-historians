@@ -10,7 +10,7 @@ author:
     affiliations:
       - "University of Bern"
 date: "2025-12-29"
-date-modified: "2026-08-16"
+date-modified: "2026-12-10"
 categories: [Public History]
 image: ../../assets/images/public_history_Gemini_Generated_Image_alc722alc722alc7.png
 tags:
@@ -115,19 +115,19 @@ This exercise trains knowledge communication in public history as **translation 
 
 ## At a Glance
 
-| Item                   | Value                                                                                                                                |
-| ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
-| **Duration**           | about 4 hours                                                                                                                        |
-| **Level**              | Intermediate                                                                                                                         |
-| **Core path**          | 1 → 2 → 3 → 4 → 5A → 6                                                                                                               |
-| **Optional deepening** | 5B (podcast script), 5C (poster text blocks)                                                                                         |
-| **Hand-in (minimum)**  | A blog post of 700 to 1000 words. [AI log](../glossary.qmd#gl-ki-protokoll): 8 entries and a note of reflection of 300 to 500 words. |
+| Item                   | Value                                                                                                                                                                                             |
+| ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Duration**           | about 4 hours                                                                                                                                                                                     |
+| **Level**              | Intermediate                                                                                                                                                                                      |
+| **Core path**          | 1 → 2 → 3 → 4 → 5A → 6                                                                                                                                                                            |
+| **Optional deepening** | 5B (podcast script), 5C (poster text blocks)                                                                                                                                                      |
+| **Hand-in (minimum)**  | A blog post of 700 to 1000 words. [AI log](../glossary.qmd#gl-ki-protokoll) (KI-Protokoll): the relevant AI interactions and the decisions that you derive from them. A short note of reflection. |
 
 The core path leads you to a blog post and to two short formats in about 4 hours. Split the time over two sessions. Each optional deepening costs about 45 minutes more.
 
 Instead of the blog post you can hand in a podcast script of 6 to 8 minutes. Replace step 3 with step 5B for that.
 
-The blog post stays a hand-in of text, so the exercise names a word count for it. For the AI log you count entries.
+The blog post stays a hand-in of text, so the exercise names a word count for it. The AI log records the relevant AI interactions and the decisions that you derive from them.
 
 ## What You Need
 
@@ -437,7 +437,7 @@ At the end you hold these artifacts:
 2. A **message map and a matrix of evidence** (as a table or in bullet points)
 3. A **blog post** (about 700 to 1000 words) _or_ a **podcast script** (about 6 to 8 minutes)
 4. **Two short formats** from: social media, poster text blocks, interview kit
-5. An **AI log** with at least 8 entries and a note of reflection (about 300 to 500 words)
+5. An **AI log** with the relevant AI interactions, the methodological decisions that you derive from them, and a short note of reflection
 
 One methodological insight comes on top: you can give reasons for where the AI improves a communication, and where you carry the responsibility for the evidence and the interpretation yourself.
 

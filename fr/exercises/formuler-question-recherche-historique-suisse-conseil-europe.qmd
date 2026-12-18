@@ -10,7 +10,7 @@ author:
     affiliations:
       - "Université de Berne"
 date: "2025-12-29"
-date-modified: "2026-08-17"
+date-modified: "2026-12-10"
 categories: [Méthodes]
 image: ../../assets/images/research_question_Gemini_Generated_Image_25bend25bend25be.png
 tags:
@@ -54,6 +54,8 @@ Cet exercice transmet des **compétences méthodiques transférables** pour dév
 
 Au centre se trouve une étude de cas commune: **la Suisse et le Conseil de l'Europe**.
 
+Examinez comment l'IA influence le développement de votre question de recherche. Discutez en particulier les présupposés historiographiques, le choix de la perspective et la pertinence historique des questions proposées.
+
 L'exercice suit une **conception circulaire de la recherche**: les résultats de chaque étape peuvent, et doivent, être révisés.
 
 ::: callout-note
@@ -65,13 +67,13 @@ Malgré la numérisation croissante, la recherche historique ne peut pas se mene
 
 ## En un coup d'œil
 
-| Indication                      | Valeur                                                                               |
-| ------------------------------- | ------------------------------------------------------------------------------------ |
-| **Durée**                       | env. 90 minutes                                                                      |
-| **Niveau**                      | Beginner                                                                             |
-| **Parcours principal**          | 1 → 2 → 4 → 5 → 6                                                                    |
-| **Approfondissement optionnel** | 3 (état de la recherche et lacunes)                                                  |
-| **Rendu (minimum)**             | Une question de recherche. [Journal IA](../glossary.qmd#gl-ki-protokoll): 5 entrées. |
+| Indication                      | Valeur                                                                                                                                                          |
+| ------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Durée**                       | env. 90 minutes                                                                                                                                                 |
+| **Niveau**                      | Beginner                                                                                                                                                        |
+| **Parcours principal**          | 1 → 2 → 4 → 5 → 6                                                                                                                                               |
+| **Approfondissement optionnel** | 3 (état de la recherche et lacunes)                                                                                                                             |
+| **Rendu (minimum)**             | Une question de recherche. [Journal IA](../glossary.qmd#gl-ki-protokoll): les interactions pertinentes avec l'IA et les décisions méthodiques qui en découlent. |
 
 Le parcours principal vous mène à une question de recherche traitable en 90 minutes environ. L'étape 3 coûte environ 60 minutes de plus. Vous entraînez l'état de la recherche en détail dans l'exercice [Recherche bibliographique](recherche-bibliographique-securite-sociale-ch.qmd).
 
@@ -81,6 +83,8 @@ Le parcours principal vous mène à une question de recherche traitable en 90 mi
 
 - Compréhension de base des méthodes de recherche historique
 - Connaissances de base de l'IA générative, en particulier du prompting
+
+Les étapes, les prompts et les tableaux sont des suggestions, non des procédures obligatoires. Choisissez votre démarche et justifiez vos décisions méthodiques.
 
 ::: callout-note
 
@@ -118,7 +122,7 @@ Le système doit savoir faire les deux choses suivantes:
 L'exercice est modulaire. Chaque étape contient:
 
 - un **objectif clair**,
-- une ou plusieurs **tâches concrètes (prompts)**,
+- des **tâches et des prompts** à titre de suggestion,
 - une **consigne de travail et de réflexion**.
 
 1. Clarification conceptuelle: qu'est-ce qu'une question de recherche historique?
@@ -149,23 +153,19 @@ Quelles étapes sont nécessaires pour développer une question de recherche his
 
 ### Consigne de travail (confrontation critique)
 
-Comparez systématiquement la réponse de l'IA avec:
+Pour réviser, vous pouvez comparer la réponse de l'IA avec des guides de la discipline, par exemple avec:
 
 - [History: A Toolkit for Students (Université de Bâle)](https://dg.philhist.unibas.ch/fileadmin/user_upload/dg/Studium/Fuer_Studierende/Werkzeugkasten/Dokumente/Texte_des_Werkzeugkastens/History_a_Toolkit_en.pdf) (ENGLISH only)
-- [Kompass Geschichtsstudium (Université de Zurich)](https://www.hist.uzh.ch/de/studium/geschichte-studieren-in-zuerich/studienrelevante-dokumente/kompass.html) (GERMAN only)
-- [Leitfaden Geschichtswissenschaft (Université de Brême)](https://www.uni-bremen.de/fileadmin/user_upload/fachbereiche/fb8/ifges/Geschaeftsfuehrung/Sonstiges/Leitfaden_8._Auflage_IS.pdf) (GERMAN only)
+- [Kompass Geschichtsstudium (Université de Zurich)](https://www.hist.uzh.ch/de/studium/geschichte-studieren-in-zuerich/studienrelevante-dokumente/kompass-geschichtsstudium.html) (GERMAN only)
+- [Studienleitfaden Geschichtswissenschaft (Université de Brême)](https://www.uni-bremen.de/fileadmin/user_upload/fachbereiche/fb8/ifges/Geschaeftsfuehrung/Sonstiges/Leitfaden9Nov26.pdf) (GERMAN only)
 - [Studienleitfaden Fachbereich Geschichte (Université de Hambourg)](https://www.geschichte.uni-hamburg.de/1ressourcen/studienleitfaden.pdf) (GERMAN only)
 
-Identifiez:
+Soyez attentif aux concordances, aux écarts et aux glissements de termes.
 
-- les concordances,
-- les omissions,
-- les glissements ou les simplifications de termes.
-
-Posez des questions de suivi ciblées à l'IA. Insérez l'élément qui vous manque dans la réponse. L'exemple nomme l'état de la recherche.
+Questions de suivi possibles à l'IA: insérez un élément qui vous intéresse. L'exemple nomme l'état de la recherche.
 
 ```markdown
-Pourquoi l'élément «état de la recherche» manque-t-il?
+Quel rôle l'élément «état de la recherche» joue-t-il dans une question de recherche historique?
 ```
 
 ```markdown
@@ -203,16 +203,16 @@ Donne-moi une vue d'ensemble historique de la relation entre la Suisse et le Con
 
 ### Confrontation et critique
 
-Comparez la vue d'ensemble avec:
+Pour la confrontation, conviennent par exemple:
 
 - [Dodis: La Suisse et le Conseil de l'Europe](https://www.dodis.ch/fr/la-suisse-et-le-conseil-de-l-europe)
 - [Dodis: Adhésion au Conseil de l'Europe 1963](https://www.dodis.ch/fr/adhesion-au-conseil-de-l-europe-1963)
-- [Wikipédia: Conseil de l'Europe](https://fr.wikipedia.org/wiki/Conseil_de_l%27Europe) (à utiliser avec prudence; consultez la [page de discussion](https://fr.wikipedia.org/wiki/Discussion:Conseil_de_l%27Europe))
+- [Wikipédia: Conseil de l'Europe](https://fr.wikipedia.org/wiki/Conseil_de_l%27Europe) (éventuellement aussi la [page de discussion](https://fr.wikipedia.org/wiki/Discussion:Conseil_de_l%27Europe))
 
-Questions de suivi ciblées: insérez l'aspect qui vous manque. D'autres exemples sont la CEDH et la CourEDH.
+Questions de suivi possibles: insérez un aspect de votre choix. D'autres exemples sont la CEDH et la CourEDH.
 
 ```markdown
-Pourquoi l'aspect «neutralité» manque-t-il?
+Quel rôle l'aspect «neutralité» joue-t-il dans cet exposé?
 ```
 
 ```markdown
@@ -246,17 +246,17 @@ Quelles questions ouvertes ou quelles lacunes de recherche subsistent dans la re
 - @altermatt-casasus-2013-europarat
 - [Dictionnaire historique de la Suisse: Conseil de l'Europe](https://hls-dhs-dss.ch/fr/articles/026470/2009-10-29/)
 
-Questions de suivi ciblées: insérez le titre qui vous manque dans la réponse. L'exemple nomme l'ouvrage collectif d'Altermatt et Casasus.
+Questions de suivi possibles: insérez un titre de votre choix. L'exemple nomme l'ouvrage collectif d'Altermatt et Casasus.
 
 ```markdown
-Pourquoi l'ouvrage «50 Jahre Engagement der Schweiz im Europarat 1963–2013» manque-t-il?
+Quelle importance l'ouvrage «50 Jahre Engagement der Schweiz im Europarat 1963–2013» a-t-il pour la recherche?
 ```
 
 Insérez dans la deuxième question de suivi votre propre question et votre propre ouvrage.
 
 ```markdown
-Pourquoi la question du rôle de la neutralité est-elle qualifiée de lacune de recherche,
-alors qu'elle est traitée dans «50 Jahre Engagement der Schweiz im Europarat 1963–2013»?
+En quel sens la question du rôle de la neutralité est-elle une lacune de recherche,
+si elle est traitée dans «50 Jahre Engagement der Schweiz im Europarat 1963–2013»?
 ```
 
 ## 4. Situation documentaire et faisabilité
@@ -343,20 +343,20 @@ Séparer consciemment le **soutien de l'IA** et votre **propre décision de rech
 
 Notez brièvement:
 
-- Qu'est-ce que l'IA a facilité?
-- Où a-t-elle induit en erreur, manqué de précision ou raccourci?
+- Qu'est-ce que l'IA a facilité ou compliqué?
+- Comment l'usage de l'IA a-t-il influencé votre question de recherche?
 - Quelles décisions vous seul pouviez prendre?
 
 ### Journal IA
 
-Clôturez votre journal IA. Il comprend au moins 5 entrées, c'est-à-dire une entrée par étape de travail avec l'IA.
+Clôturez votre journal IA. Il documente les interactions avec l'IA qui ont été pertinentes pour votre travail et les décisions méthodiques que vous en avez tirées.
 
 ## Résultat d'apprentissage
 
 À la fin de l'exercice, vous disposez:
 
 - d'une **question de recherche historique analytique clairement formulée**,
-- d'un **journal IA** avec au moins 5 entrées,
+- d'un **journal IA** avec les interactions pertinentes avec l'IA et les décisions qui en découlent,
 - d'une compréhension réfléchie des **potentiels et des limites de l'IA** dans le dispositif de recherche,
 - d'une appréciation méthodiquement fondée de la **faisabilité** de votre projet.
 

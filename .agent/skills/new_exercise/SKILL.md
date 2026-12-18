@@ -91,9 +91,12 @@ This exercise exists in German only.
 - Add every new term to `de/glossary.qmd`, then link to the anchor of the entry.
 - Caution: `callout-info` is not valid. Use only `note`, `tip`, `important`, `caution`, and `warning`.
 - State the workload of the exercise before the first step.
+- Prescribe methodological standards, not procedures. Present prompts and tables as suggestions.
+- Do not set a quota without a methodological function. Do not set a minimum number of KI-Protokoll entries.
+- Ask open questions about AI output. Do not presuppose an AI error or an AI benefit.
 
 ## 4. Next Steps
 
-1. Check the result with `quarto preview`. `npm run check` does not read `.qmd` files.
+1. Run `npm run format` and `npm run check`, then check the result with `quarto preview`.
 2. Tell the user that the German file and the two stubs exist.
 3. Suggest the Translation skill for the English version and the French version.

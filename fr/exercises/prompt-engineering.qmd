@@ -10,7 +10,7 @@ author:
     affiliations:
       - "Université de Berne"
 date: "2025-12-29"
-date-modified: "2026-08-17"
+date-modified: "2026-12-10"
 categories: [IA & Méthodes numériques]
 image: ../../assets/images/prompting_Gemini_Generated_Image_ez3ygnez3ygnez3y.png
 tags:
@@ -53,19 +53,22 @@ Contrairement aux exercices thématiques ([Question de recherche](formuler-quest
 ## Règle de base: l'IA comme hypothèse
 
 Dès que le modèle fournit des faits, de la littérature, des archives, des cotes ou des citations qui ne viennent pas de votre entrée ou de références vérifiables, traitez cela comme une **hypothèse**, et non comme un résultat. [@bender2021stochastic] Votre travail reste le même: **contre-épreuve, preuve, décision**.
+
 :::
 
 ## En un coup d'œil
 
-| Indication                      | Valeur                                                                |
-| ------------------------------- | --------------------------------------------------------------------- |
-| **Durée**                       | env. 150 minutes                                                      |
-| **Niveau**                      | Beginner                                                              |
-| **Parcours principal**          | 1 → 2 → 3 → 4 → 6 → 7 → 8                                             |
-| **Approfondissement optionnel** | 5 (trace de raisonnement structurée)                                  |
-| **Rendu (minimum)**             | [Journal IA](../glossary.qmd#gl-ki-protokoll) avec au moins 8 entrées |
+| Indication                      | Valeur                                                                                                                                               |
+| ------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Durée**                       | env. 150 minutes                                                                                                                                     |
+| **Niveau**                      | Beginner                                                                                                                                             |
+| **Parcours principal**          | 1 → 2 → 3 → 4 → 6 → 7 → 8                                                                                                                            |
+| **Approfondissement optionnel** | 5 (trace de raisonnement structurée)                                                                                                                 |
+| **Rendu (minimum)**             | [Journal IA](../glossary.qmd#gl-ki-protokoll) avec les interactions IA pertinentes pour votre travail et les décisions méthodiques que vous en tirez |
 
 Le parcours principal vous mène à un résultat complet en 150 minutes environ. L'approfondissement optionnel coûte environ 30 minutes de plus.
+
+Les étapes, les prompts et les tableaux sont des suggestions, et non des déroulements obligatoires. Choisissez vous-même votre démarche et justifiez vos décisions méthodiques.
 
 Cet exercice est la base de tous les autres exercices. Prévoyez plus de temps au premier passage, car vous mettez aussi en place votre journal IA.
 
@@ -99,23 +102,33 @@ Le système doit savoir faire les trois choses suivantes:
 - choisir le prompting zero-shot et few-shot **selon la situation**,
 - demander une **trace de raisonnement structurée** (décomposition de la tâche, produits intermédiaires, auto-vérifications),
 - mettre en œuvre le prompting itératif comme un **flux de travail contrôlé** (générer → critiquer → réviser → vérifier),
-- optimiser les prompts selon des **critères de qualité** (réduction des erreurs, stabilité du format, vérifiabilité, reproductibilité),
+- comparer des variantes de prompt selon des **critères de qualité** et les évaluer de façon argumentée (liaison à l'entrée, stabilité du format, vérifiabilité, reproductibilité),
 - distinguer une trace de raisonnement demandée d'un **mode de raisonnement intégré**,
 - nommer cinq **capacités** récentes des systèmes d'IA et situer leurs sources d'erreur (mode de raisonnement, déroulements agentiques, extraction depuis vos propres documents, reconnaissance de l'écriture manuscrite, modèles locaux).
 
 ## Mode de travail: journal IA et test A/B
 
-Tenez un journal IA. Utilisez-le aussi dans les autres exercices.
+Tenez un journal IA. Utilisez-le aussi dans les autres exercices. Le journal IA documente les interactions IA pertinentes pour votre travail et les décisions méthodiques que vous en tirez.
 
 {{< include ../_journal-ia.qmd >}}
 
-### Test A/B (minimum)
+### Comparaison A/B
 
-Pour chaque technique, exécutez au moins **deux variantes de prompt**. Comparez ensuite:
+Choisissez les techniques de prompting que vous voulez tester. Vous n'avez pas à tester chaque technique. Pour une comparaison, exécutez **deux variantes de prompt**. Comparez par exemple:
 
 1. la stabilité du format,
 2. les débordements (spéculations),
 3. l'utilité pour vos prochaines étapes de travail.
+
+Justifiez votre évaluation des techniques choisies.
+
+::: callout-note
+
+## Évaluation ouverte
+
+L'examen critique de l'IA ne suppose ni erreurs ni valeur ajoutée. Justifiez votre évaluation à l'aide du matériel et de votre question de recherche.
+
+:::
 
 ## Paquet de cas pour tous les exercices
 
@@ -188,7 +201,7 @@ Reformuler une demande imprécise pour que la réponse devienne **vérifiable**,
 
 ### Exercice: de «vague» à «opérationnalisé»
 
-**Demande vague (mauvaise à dessein):**
+**Demande vague (point de départ):**
 
 ```markdown
 Résume le document et dis-moi ce qui est important.
@@ -197,11 +210,13 @@ Résume le document et dis-moi ce qui est important.
 **Tâche:** créez-en deux prompts propres:
 
 - **Variante A (minimale):** seulement le but et le format de réponse.
-- **Variante B (robuste):** but + contexte structuré + contraintes + format de réponse + auto-vérification.
+- **Variante B (détaillée):** but + contexte structuré + contraintes + format de réponse + auto-vérification.
+
+Comparez les réponses des deux variantes. En quoi diffèrent-elles sur le plan méthodique, et quelle variante convient à votre tâche?
 
 Orientez-vous sur la configuration de l'exercice [Critique des sources](critique-sources-conseil-federal-conseil-europe-1949.qmd) (paraphrase minimale, 4 phrases au plus).
 
-**Ossature de prompt (robuste, adaptable):**
+**Ossature de prompt (détaillée, adaptable):**
 
 ```markdown
 Tâche: [concrète, 1–2 phrases]
@@ -281,7 +296,7 @@ Le prompting zero-shot signifie que le modèle ne reçoit aucun exemple, mais se
 
 ### Objectif
 
-Utiliser le zero-shot comme **base de comparaison**: rapide, mais sujet aux erreurs. Vous apprenez _où_ le zero-shot suffit et _où_ il esquive de façon systématique.
+Utiliser le zero-shot comme **base de comparaison**: rapide et sans exemples. Vous vérifiez _où_ le zero-shot suffit pour votre tâche et _où_ il ne suffit pas.
 
 ### Exercice 3A: paraphrase minimale (zero-shot)
 
@@ -322,10 +337,10 @@ VOTRE PROMPT
 
 **Diagnostic:**
 
-Marquez dans la réponse:
+Examinez la réponse. Marquez, le cas échéant:
 
 - les passages qui ne découlent pas clairement du texte,
-- les hypothèses de contexte implicites (où le modèle «sait»-il plus que votre entrée?).
+- les hypothèses de contexte implicites (le modèle «sait»-il plus que votre entrée?).
 
 ### Exercice 3B: trois questions de recherche (zero-shot)
 
@@ -345,17 +360,17 @@ Pour chaque question, nomme les genres de sources supplémentaires dont j'ai bes
 
 ## Définition: prompting few-shot
 
-Le prompting few-shot signifie que le modèle reçoit des exemples explicites, ce qui conduit souvent à de meilleures réponses.
+Le prompting few-shot signifie que le modèle reçoit des exemples explicites. L'effet des exemples sur la réponse dépend de la tâche et des exemples.
 
 :::
 
 ### Objectif
 
-Le few-shot utilise des exemples pour stabiliser les **catégories**, les **formats de réponse** et les **critères de qualité**.
+Le few-shot doit stabiliser, par des exemples, les **catégories**, les **formats de réponse** et les **critères de qualité**. Vous vérifiez comment les exemples agissent sur la réponse.
 
 ### Exercice 4A: few-shot pour la séparation des niveaux (texte du document/édition/conclusion)
 
-Créez 3 à 5 phrases d'exemple courtes (elles peuvent être **fictives**, mais historiquement plausibles) et étiquetez-les.
+Créez quelques phrases d'exemple courtes, par exemple 3 à 5, et étiquetez-les. Les phrases peuvent être **fictives**, mais historiquement plausibles.
 
 **Exemple:**
 
@@ -372,11 +387,11 @@ Pour chaque étiquette, donne 1 indice de preuve (fragment de citation ou champ 
 Matériel: ...
 ```
 
-**Consigne de travail:** reprenez ensuite le bloc few-shot dans votre prompt de l'exercice [Critique des sources](critique-sources-conseil-federal-conseil-europe-1949.qmd) et vérifiez si les étiquettes deviennent plus fiables.
+**Consigne de travail:** reprenez ensuite le bloc few-shot dans votre prompt de l'exercice [Critique des sources](critique-sources-conseil-federal-conseil-europe-1949.qmd). Comparez les réponses avec et sans le bloc few-shot: en quoi les réponses diffèrent-elles sur le plan méthodique?
 
 ### Exercice 4B: few-shot pour les questions de recherche (faible ou forte)
 
-Prenez 2 questions faibles et 2 questions fortes (de votre exercice [Question de recherche](formuler-question-recherche-historique-suisse-conseil-europe.qmd) ou du séminaire) et saisissez-les comme exemples, avec un bref commentaire.
+Prenez des questions faibles et fortes, par exemple deux de chaque. Les questions viennent de votre exercice [Question de recherche](formuler-question-recherche-historique-suisse-conseil-europe.qmd) ou du séminaire. Saisissez-les comme exemples, avec un bref commentaire.
 
 **Ossature:**
 
@@ -415,6 +430,7 @@ Décomposer les tâches complexes en **produits intermédiaires** et imposer une
 ## Remarque sur la «trace de raisonnement»
 
 Formulez la trace de raisonnement pour qu'elle reste **courte** et **vérifiable** (points, critères, tests). Le but est la vérifiabilité, et non un «journal intime» détaillé.
+
 :::
 
 ::: callout-caution
@@ -431,6 +447,7 @@ Seule la trace de raisonnement demandée est un artefact que vous avez produit v
 La même limite vaut pour les deux formes. Les étapes visibles ne prouvent pas le calcul réel. Les modèles nomment des raisons qui taisent l'influence véritable sur la réponse. [@turpin2023unfaithful] Traitez chaque trace de raisonnement comme une aide à la vérification, et jamais comme une preuve.
 
 La section [Vérifier et situer les capacités](#sec-capacites) approfondit le mode de raisonnement.
+
 :::
 
 ### Exercice 5A: cartographie d'arguments avec étapes intermédiaires
@@ -476,18 +493,18 @@ Réponse: tableau (sous-question | preuve | chaîne de recherche | lieu de reche
 
 ## Définition: prompting itératif
 
-Le prompting itératif désigne un **cycle de travail contrôlé**, dans lequel les réponses de l'IA sont améliorées pas à pas, parce que chaque sortie est **critiquée et révisée de manière ciblée**.
+Le prompting itératif désigne un **cycle de travail contrôlé**, dans lequel les réponses de l'IA sont améliorées pas à pas, parce que vous faites **critiquer et réviser de manière ciblée** chaque sortie.
 
 :::
 
 ### Objectif
 
-L'itération comme **révision contrôlée**: vous ne produisez pas «plus de texte», vous améliorez la précision du but, la discipline des preuves et le format.
+L'itération comme **révision contrôlée**: vous ne produisez pas «plus de texte», vous travaillez de façon ciblée la précision du but, la discipline des preuves et le format.
 
 ### Exercice 6A: générer → critiquer → réviser (question de recherche)
 
 1. **Générer (v1):** questions de recherche en zero-shot (exercice 3B).\
-2. **Critiquer:** utilisez la confrontation critique de l'exercice [Question de recherche](formuler-question-recherche-historique-suisse-conseil-europe.qmd) («Pourquoi l'aspect de la neutralité manque-t-il?» / «Sur quelles sources cela repose-t-il?»).\
+2. **Critiquer:** utilisez la confrontation critique de l'exercice [Question de recherche](formuler-question-recherche-historique-suisse-conseil-europe.qmd), par exemple avec ces questions («Quels aspects historiques la réponse pondère-t-elle, comment, et avec quelles conséquences?» / «Sur quelles sources cela repose-t-il?»).\
 3. **Réviser (v2):** faites réviser les questions par l'IA, mais uniquement à partir de vos points de critique.
 
 **Prompt de critique (modèle):**
@@ -511,29 +528,29 @@ Prenez l'exercice [Citation](citer.qmd) et imposez une sortie en deux temps:
 1. extraction de métadonnées structurées (champs),\
 2. seulement ensuite la citation Chicago et le format d'import pour le logiciel de gestion bibliographique.
 
-**Question d'optimisation:** l'approche en deux temps améliore-t-elle le diagnostic d'erreur (par exemple des numéros de page manquants ou de mauvais éditeurs)?
+**Question de réflexion:** comment l'approche en deux temps agit-elle sur la vérification des indications (par exemple numéros de page, éditeurs)?
 
 ## 7. Optimisation du prompt
 
 ### Objectif
 
-Améliorer les prompts de manière systématique: non pas «plus jolis», mais **plus robustes** (moins d'hallucinations, meilleure stabilité du format, vérifiabilité plus claire).
+Comparer systématiquement des variantes de prompt et les évaluer de façon argumentée: non pas selon leur «beauté», mais selon des critères comme la **liaison à l'entrée**, la **stabilité du format** et la **vérifiabilité**.
 
-### Critères de qualité (grille)
+### Critères de qualité (grille, optionnelle)
 
-Évaluez chaque variante de prompt (0 à 2 points par critère):
+La grille est un outil, et non une obligation. Vous pouvez par exemple évaluer une variante de prompt avec 0 à 2 points par critère. Vous pouvez aussi choisir vos propres critères et les justifier.
 
 1. **Liaison à l'entrée** (travaille-t-il vraiment uniquement avec le matériel?)
 2. **Séparation des niveaux** (texte / métadonnées / conclusion)
 3. **Stabilité du format** (livre-t-il ce qui est demandé, sans esquive?)
 4. **Transparence des erreurs** (marque-t-il les incertitudes?)
-5. **Utilité pour la suite** (la réponse est-elle directement réutilisable, par exemple pour un extrait, un plan ou un journal de recherche documentaire?)
+5. **Utilité pour la suite** (la réponse est-elle directement réutilisable, par exemple pour un extrait, un plan ou un [journal de recherche documentaire](../glossary.qmd#gl-rechercheprotokoll)?)
 
-### Exercice 7A: «durcir» un prompt (recherche bibliographique)
+### Exercice 7A: remanier un prompt (recherche bibliographique)
 
-Prenez un prompt bibliographique naïf («Nomme la littérature centrale sur X») et optimisez-le pour qu'il serve d'**assistance à la recherche**, et non de producteur de sources. Orientation: l'exercice [Recherche bibliographique](recherche-bibliographique-securite-sociale-ch.qmd) («Pas de titres inventés; pas de connaissance simulée des catalogues; marquer les incertitudes»).
+Prenez un prompt bibliographique simple («Nomme la littérature centrale sur X») et remaniez-le pour qu'il serve d'**assistance à la recherche**, et non de producteur de sources. Orientation: l'exercice [Recherche bibliographique](recherche-bibliographique-securite-sociale-ch.qmd) («Pas de titres inventés; pas de connaissance simulée des catalogues; marquer les incertitudes»). Comparez les réponses des deux versions.
 
-**Prompt optimisé (ossature):**
+**Prompt remanié (ossature):**
 
 ```markdown
 Tu es assistant de recherche en histoire.
@@ -548,17 +565,17 @@ Réponse:
 3) 6 étapes de vérification (comment je vérifie, exporte et documente les résultats)
 ```
 
-### Exercice 7B: l'optimisation du prompt comme «budget d'erreur»
+### Exercice 7B: orienter les itérations selon un critère de vérification
 
-Définissez un budget d'erreur et optimisez sur cette base:
+Vous pouvez fixer un critère de vérification pour vos itérations, par exemple:
 
-- **Budget A:** «0 titre inventé» (littérature),
-- **Budget B:** «0 hypothèse de contexte non étayée» (critique des sources),
-- **Budget C:** «0 infraction au format» (par exemple 4 phrases au plus, tableau, identifiants d'affirmation).
+- **Critère A:** aucun titre inventé (littérature),
+- **Critère B:** aucune hypothèse de contexte non étayée (critique des sources),
+- **Critère C:** aucune infraction au format (par exemple 4 phrases au plus, tableau, identifiants d'affirmation).
 
-Menez 3 itérations (v1 à v3) et consignez:
+Menez autant d'itérations que votre question l'exige et consignez:
 
-- quelle modification du prompt a réduit quel champ d'erreur,
+- quel effet la modification du prompt a eu sur le résultat,
 - quels effets secondaires apparaissent (par exemple une réponse qui devient trop vague).
 
 ## 8. Vérifier et situer les capacités {#sec-capacites}
@@ -572,6 +589,7 @@ Nommer cinq capacités récentes des systèmes d'IA, les vérifier dans votre pr
 ## Ces capacités non plus ne produisent pas de preuve
 
 Aucune des cinq capacités ne transforme une sortie en preuve. Chacune produit des hypothèses, et vous vérifiez chaque hypothèse sur l'original. [@bender2021stochastic] Les capacités déplacent seulement l'endroit **où** l'erreur naît: dans le mode de raisonnement, dans l'étape de recherche, dans l'extraction, dans la transcription ou dans le modèle lui-même.
+
 :::
 
 ### 8.1 Mode de raisonnement intégré
@@ -617,6 +635,7 @@ Cet exercice est un exercice de critique des sources. L'erreur est donc au premi
 ## Traitez une transcription automatique comme une hypothèse de lecture
 
 Comparez chaque citation avec la numérisation avant de la reprendre. Notez dans le [journal d'analyse de source](../glossary.qmd#gl-analyseprotokoll) que le texte a été reconnu par machine. Notez aussi la date et la forme d'affichage. Dans un texte, une transcription sans cette mention ne se distingue pas d'une lecture vérifiée.
+
 :::
 
 ### 8.5 Modèles locaux et modèles ouverts
@@ -652,17 +671,17 @@ Ne vous fiez pas pour cela à ce que le système dit de lui-même. Vérifiez les
 
 ### Tâche 8B: trace de raisonnement contre mode de raisonnement
 
-Prenez la tâche de l'exercice 5A et exécutez-la deux fois.
+Prenez un prompt qui prescrit des étapes intermédiaires et exécutez-le deux fois. Si vous avez travaillé l'étape 5, prenez le prompt de l'exercice 5A. Sinon, complétez un prompt de l'étape 1 ou de l'étape 3 par quelques étapes intermédiaires.
 
-1. Exécutez le prompt de 5A sans le mode de raisonnement.
+1. Exécutez le prompt sans le mode de raisonnement.
 2. Exécutez le même prompt avec le mode de raisonnement activé.
 3. Notez les deux réponses dans le journal IA.
 
-Si votre compte n'a pas de mode de raisonnement, comparez plutôt le prompt de 5A avec une version sans les étapes intermédiaires prescrites.
+Si votre compte n'a pas de mode de raisonnement, comparez plutôt le prompt avec une version sans les étapes intermédiaires prescrites.
 
 ### Consigne de travail (réflexion)
 
-Écrivez cinq à huit phrases sur ces questions:
+Répondez à ces questions en quelques phrases:
 
 - Quelle part du résultat avez-vous pilotée vous-même dans la tâche 8B?
 - Quelle part le système a-t-il pilotée?
@@ -700,8 +719,8 @@ Auto-vérification: nomme 3 contre-preuves plausibles ou interprétations altern
 
 À la fin, vous disposez de ces artefacts:
 
-1. Un journal IA avec au moins 8 entrées, réparties sur les techniques.\
-2. Par technique, une courte comparaison A/B et 5 à 8 phrases de réflexion. Décrivez-y ce qui s'est amélioré ou détérioré sur le plan méthodique.\
+1. Un journal IA. Il documente les interactions IA pertinentes pour votre travail et les décisions méthodiques que vous en tirez.\
+2. Pour les techniques que vous avez choisies, une courte comparaison A/B avec une évaluation argumentée. Décrivez-y en quoi les réponses diffèrent sur le plan méthodique.\
 3. Un modèle de «bonne pratique». C'est votre prompt standard personnel pour (a) la critique des sources, (b) la recherche bibliographique ou (c) l'assistance à l'écriture.\
 4. Le tableau rempli de la tâche 8A. Il décrit les capacités de votre compte et fait partie de la documentation de votre environnement de travail.
 

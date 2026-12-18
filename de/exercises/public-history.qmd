@@ -10,7 +10,7 @@ author:
     affiliations:
       - "Universität Bern"
 date: "2025-12-29"
-date-modified: "2026-08-16"
+date-modified: "2026-12-10"
 categories: [Public History]
 image: ../../assets/images/public_history_Gemini_Generated_Image_alc722alc722alc7.png
 tags:
@@ -108,19 +108,19 @@ Diese Übung trainiert Public-History-Wissenskommunikation als **prozessuale Üb
 
 ## Auf einen Blick
 
-| Angabe                   | Wert                                                                                                                                                 |
-| ------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Dauer**                | ca. 4 Stunden                                                                                                                                        |
-| **Niveau**               | Intermediate                                                                                                                                         |
-| **Kernpfad**             | 1 → 2 → 3 → 4 → 5A → 6                                                                                                                               |
-| **Optionale Vertiefung** | 5B (Podcast-Skript), 5C (Poster-Textbausteine)                                                                                                       |
-| **Abgabe (Minimum)**     | Ein Blogpost von 700 bis 1000 Wörtern. [KI-Protokoll](../glossary.qmd#gl-ki-protokoll): 8 Einträge und eine Reflexionsnotiz von 300 bis 500 Wörtern. |
+| Angabe                   | Wert                                                                                                                                                                                               |
+| ------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Dauer**                | ca. 4 Stunden                                                                                                                                                                                      |
+| **Niveau**               | Intermediate                                                                                                                                                                                       |
+| **Kernpfad**             | 1 → 2 → 3 → 4 → 5A → 6                                                                                                                                                                             |
+| **Optionale Vertiefung** | 5B (Podcast-Skript), 5C (Poster-Textbausteine)                                                                                                                                                     |
+| **Abgabe (Minimum)**     | Ein Blogpost von 700 bis 1000 Wörtern. [KI-Protokoll](../glossary.qmd#gl-ki-protokoll) mit den relevanten KI-Interaktionen und den daraus abgeleiteten Entscheidungen. Eine kurze Reflexionsnotiz. |
 
 Der Kernpfad führt Sie in ca. 4 Stunden zu einem Blogpost und zu zwei Kurzformaten. Teilen Sie die Zeit auf zwei Sitzungen auf. Jede optionale Vertiefung kostet ca. 45 Minuten zusätzlich.
 
 Statt des Blogposts können Sie ein Podcast-Skript von 6 bis 8 Minuten abgeben. Ersetzen Sie dafür Schritt 3 durch Schritt 5B.
 
-Der Blogpost bleibt eine Textabgabe, deshalb nennt die Übung dafür eine Wortzahl. Für das KI-Protokoll zählen Sie Einträge.
+Der Blogpost bleibt eine Textabgabe, deshalb nennt die Übung dafür eine Wortzahl. Das KI-Protokoll dokumentiert die relevanten KI-Interaktionen und die daraus abgeleiteten Entscheidungen.
 
 ## Was Sie brauchen
 
@@ -430,7 +430,7 @@ Am Ende verfügen Sie über diese Artefakte:
 2. **Message Map und Evidenzmatrix** (Tabellen- oder Stichpunktform)
 3. **Blogpost** (ca. 700–1'000 Wörter) _oder_ **Podcast-Skript** (ca. 6–8 Minuten)
 4. **Zwei Kurzformate** aus: Social Media, Poster-Textbausteine, Interview-Kit
-5. **KI-Protokoll** mit mindestens 8 Einträgen und einer Reflexionsnotiz (ca. 300–500 Wörter)
+5. **KI-Protokoll** mit den relevanten KI-Interaktionen, den daraus abgeleiteten methodischen Entscheidungen und einer kurzen Reflexionsnotiz
 
 Dazu kommt eine methodische Einsicht: Sie können begründen, wo die KI eine Vermittlung verbessert und wo Sie die Verantwortung für Evidenz und Deutung selbst tragen.
 

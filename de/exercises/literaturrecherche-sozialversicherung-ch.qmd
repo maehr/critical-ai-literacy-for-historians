@@ -10,7 +10,7 @@ author:
     affiliations:
       - "Universität Bern"
 date: "2025-12-29"
-date-modified: "2026-08-16"
+date-modified: "2026-12-10"
 categories: [Methoden]
 image: ../../assets/images/literature_research_Gemini_Generated_Image_77nsl877nsl877ns.png
 tags:
@@ -98,13 +98,13 @@ Die Übung folgt einem zirkulären Such- und Analyseprozess: Ausgangspunkt ist e
 
 ## Auf einen Blick
 
-| Angabe                   | Wert                                                                                                                                                                                            |
-| ------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Dauer**                | ca. 1 Arbeitstag (6 bis 8 Stunden)                                                                                                                                                              |
-| **Niveau**               | Intermediate                                                                                                                                                                                    |
-| **Kernpfad**             | 1 → 2 → 3 → 5 → 6 → 8 → 9                                                                                                                                                                       |
-| **Optionale Vertiefung** | 4 (Spezialpfade), 7 (Debattenkartierung), Advanced Track                                                                                                                                        |
-| **Abgabe (Minimum)**     | [Rechercheprotokoll](../glossary.qmd#gl-rechercheprotokoll): 12 Einträge. [Reject-Log](../glossary.qmd#gl-reject-log): 5 Einträge. [KI-Protokoll](../glossary.qmd#gl-ki-protokoll): 4 Einträge. |
+| Angabe                   | Wert                                                                                                                                                                                                                  |
+| ------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Dauer**                | ca. 1 Arbeitstag (6 bis 8 Stunden)                                                                                                                                                                                    |
+| **Niveau**               | Intermediate                                                                                                                                                                                                          |
+| **Kernpfad**             | 1 → 2 → 3 → 5 → 6 → 8 → 9                                                                                                                                                                                             |
+| **Optionale Vertiefung** | 4 (Spezialpfade), 7 (Debattenkartierung), Advanced Track                                                                                                                                                              |
+| **Abgabe (Minimum)**     | [Rechercheprotokoll](../glossary.qmd#gl-rechercheprotokoll) mit Abschnitt Suche und [Reject-Log](../glossary.qmd#gl-reject-log). [KI-Protokoll](../glossary.qmd#gl-ki-protokoll) mit den relevanten KI-Interaktionen. |
 
 Teilen Sie den Arbeitstag auf zwei oder drei Sitzungen auf. Der Kernpfad führt Sie zu einer präzisierten Forschungsfrage. Die optionale Vertiefung kostet ca. 2 Stunden zusätzlich.
 
@@ -407,9 +407,9 @@ Markiere: welche 3 wären für einen „State of Research“-Abschnitt unverzich
 
 ### Kritischer Check
 
-Führen Sie im Rechercheprotokoll einen Abschnitt _Reject-Log_: mind. 5 abgelehnte, aber „verführerisch plausible“ Treffer inkl. Ablehnungsgrund (falscher Zeitraum, falsche Arena, nur populärwissenschaftlich, etc.).
+Führen Sie im Rechercheprotokoll einen Abschnitt _Reject-Log_: Notieren Sie abgelehnte, aber „verführerisch plausible“ Treffer inkl. Ablehnungsgrund (falscher Zeitraum, falsche Arena, nur populärwissenschaftlich, etc.).
 
-**Deliverable**: Snowball-Liste (≥ 30 Referenzen insgesamt) + Abschnitt _Reject-Log_ (≥ 5).
+**Deliverable**: Snowball-Liste + Abschnitt _Reject-Log_.
 
 ## 6. Screening und Qualitätsbewertung: Relevanz, Argument, Methode, Evidenz
 
@@ -505,10 +505,10 @@ Literaturarbeit als nachvollziehbarer Forschungsprozess (FAIR-orientiert, zitati
 
 ### Mindestanforderungen
 
-- **Rechercheprotokoll, Abschnitt Suche**: Datum, System, Suchanfrage, Filter, Treffer, Auswahlregeln (≥ 12 Einträge)
+- **Rechercheprotokoll, Abschnitt Suche**: Datum, System, Suchanfrage, Filter, Treffer, Auswahlregeln
 - **Zotero/BibTeX-Export**: Versionierter Stand (Datum), Dubletten-Strategie
 - **Rechercheprotokoll, Abschnitt Entscheidungen**: Warum Titel aufgenommen oder abgelehnt (stichwortartig)
-- **KI-Protokoll (Anhang)**: ≥ 4 Einträge mit Prompt, gekürzter Antwort, Ihren Korrekturen oder Rejects und dem Verwendungszweck
+- **KI-Protokoll (Anhang)**: die relevanten KI-Interaktionen mit Prompt, gekürzter Antwort, Ihren Korrekturen oder Rejects und dem Verwendungszweck sowie die daraus abgeleiteten methodischen Entscheidungen
 
 ::: callout-warning
 
@@ -527,11 +527,11 @@ KI darf in dieser Übung helfen, Suchräume zu erweitern und Texte zu strukturie
 Am Ende verfügen Sie über diese Artefakte:
 
 1. Fokus-Statement und Debattenkarte (1–2 Seiten)
-2. Rechercheprotokoll mit Abschnitt Suche (≥ 12 Einträge) und Abschnitt _Reject-Log_ (≥ 5 Einträge)
+2. Rechercheprotokoll mit Abschnitt Suche und Abschnitt _Reject-Log_
 3. Kurzannotierte Bibliografie (10–15 Titel)
 4. Debattenmemo (400–600 Wörter)
 5. Forschungslücke, Forschungsfrage und Risikofeld (ca. 1 Seite)
-6. KI-Protokoll (Anhang, ≥ 4 Einträge)
+6. KI-Protokoll (Anhang)
 
 Dazu kommt eine methodische Einsicht: Sie können begründen, welche Treffer ein Katalog zeigt und welche er systematisch verbirgt.
 

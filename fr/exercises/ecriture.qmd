@@ -12,7 +12,7 @@ author:
   affiliations:
   - Université de Berne
 date: '2025-12-24'
-date-modified: "2026-08-17"
+date-modified: "2026-12-10"
 categories: [Méthodes]
 image: ../../assets/images/writing_Gemini_Generated_Image_ssnsi1ssnsi1ssns.png
 tags:
@@ -120,21 +120,23 @@ Cet exercice a été traduit automatiquement depuis l'[original allemand](../../
 
 ## Aperçu et objectif didactique
 
-Cet exercice entraîne l'**usage critique de l'IA générative comme assistante d'écriture**, dans plusieurs rôles clairement délimités. Les rôles sont ordonnés pour correspondre à un processus d'écriture scientifique typique: **clarifier le problème → développer les idées → structurer → rédiger → réviser → finaliser**.
+Cet exercice entraîne l'**usage critique de l'IA générative comme assistante d'écriture**, dans plusieurs rôles clairement délimités. Les neuf rôles forment une collection d'usages possibles le long d'un processus d'écriture scientifique (par exemple: clarifier le problème, développer les idées, structurer, rédiger, réviser, finaliser). Vous n'avez à les parcourir ni tous ni dans cet ordre.
 
 Le but n'est pas d'«automatiser» la production de texte, mais d'augmenter la **qualité des décisions**: de meilleures problématiques, des arguments plus cohérents, une langue plus précise, avec en même temps la **traçabilité** de la paternité du texte et des preuves employées.
 
 ## En un coup d'œil
 
-| Indication                      | Valeur                                                                                |
-| ------------------------------- | ------------------------------------------------------------------------------------- |
-| **Durée**                       | env. 45 à 60 minutes                                                                  |
-| **Niveau**                      | Beginner                                                                              |
-| **Parcours principal**          | 1 → 2 → 3 → 4 → 6 → 8                                                                 |
-| **Approfondissement optionnel** | 5 (blocages), 7 (style et traduction), 9 (test de lisibilité)                         |
-| **Rendu (minimum)**             | Un passage de texte révisé. [Journal IA](../glossary.qmd#gl-ki-protokoll): 6 entrées. |
+| Indication                      | Valeur                                                                                                                                                            |
+| ------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Durée**                       | env. 45 à 60 minutes                                                                                                                                              |
+| **Niveau**                      | Beginner                                                                                                                                                          |
+| **Parcours principal**          | Sélection libre parmi les rôles 1 à 9, à partir d'un texte à vous                                                                                                 |
+| **Approfondissement optionnel** | Autres rôles selon les besoins                                                                                                                                    |
+| **Rendu (minimum)**             | Un argument substantiellement révisé. [Journal IA](../glossary.qmd#gl-ki-protokoll) des interactions pertinentes avec l'IA et des décisions que vous en déduisez. |
 
-Le parcours principal vous mène à un texte révisé en 45 à 60 minutes. Chaque approfondissement optionnel coûte environ 15 minutes de plus. Faites une entrée dans le journal IA pour chaque étape du parcours principal.
+Choisissez, à partir d'un texte scientifique à vous, des formes appropriées de soutien par l'IA. Examinez comment elles modifient l'argumentation, la terminologie et la présentation des contextes historiques. Justifiez vos décisions de révision.
+
+Le journal IA documente les interactions avec l'IA qui sont pertinentes pour votre travail, et les décisions méthodiques que vous en déduisez. Les étapes, les prompts et les tableaux sont des suggestions, non des procédures obligatoires. Choisissez votre démarche vous-même et justifiez vos décisions méthodiques.
 
 ## Ce dont vous avez besoin
 
@@ -163,7 +165,7 @@ Cet exercice n'a besoin ni d'une recherche sur le web ni d'un téléversement de
 **Autres outils et accès**
 
 - Un fragment de sujet à vous, par exemple issu d'un travail de séminaire. Un passage d'une demi-page à une page suffit.
-- Vos propres notes ou mots-clés sur le sujet, au moins 10 points.
+- Vos propres notes ou mots-clés sur le sujet.
 - Un fichier pour votre journal IA.
 
 {{< include ../_exigences-ia.qmd >}}
@@ -198,7 +200,7 @@ N'utilisez l'IA que comme **outil de transformation et de vérification** pour _
 
 ## Structure de l'exercice
 
-Les rôles sont regroupés en **phases**. Vous pouvez sauter certaines étapes. Le parcours principal de la section «En un coup d'œil» vous mène par un tour complet jusqu'à la révision.
+Les rôles sont une collection d'usages possibles, non des phases successives. Choisissez les rôles qui conviennent à votre texte et combinez-les librement. La rédaction, la traduction, la critique et la révision sont des usages également légitimes.
 
 1. **Vérificateur de compréhension** (clarifier la consigne, repérer les angles morts)\
 2. **Partenaire de remue-méninges et avocat du diable** (ouvrir l'espace des idées et produire les contre-arguments)\
@@ -224,7 +226,7 @@ Rendre la consigne d'écriture et votre propre intention argumentative assez pr�
 **Ossature de prompt**
 
 ```markdown
-Tu es vérificateur de compréhension. Pose-moi 8–12 questions de suivi précises, pour clarifier la consigne d'écriture et le but argumentatif.
+Tu es vérificateur de compréhension. Pose-moi des questions de suivi précises, pour clarifier la consigne d'écriture et le but argumentatif.
 Marque:
 (1) les informations manquantes,
 (2) les présupposés implicites,
@@ -244,8 +246,8 @@ Public cible: …
 
 **Résultat:**
 
-- 1 consigne révisée (3 à 5 phrases)
-- 3 termes centraux définis
+- une consigne clarifiée
+- des termes centraux définis
 
 ## 2. Partenaire de remue-méninges et avocat du diable
 
@@ -256,7 +258,7 @@ Produire des idées sans inventer de preuves, et penser tout de suite les contre
 ### Tâche A: remue-méninges (orienté idées, neutre sur les preuves)
 
 ```markdown
-Rôle: partenaire de remue-méninges. Produis 12 lignes d'argumentation ou hypothèses possibles sur mon sujet.
+Rôle: partenaire de remue-méninges. Produis des lignes d'argumentation ou hypothèses possibles sur mon sujet.
 Conditions:
 - Formule chaque ligne comme une affirmation vérifiable (pas de faits).
 - Pour chaque ligne, indique quel type de preuve il me faudrait (types de sources, types de littérature).
@@ -285,9 +287,9 @@ Hypothèses: …
 
 **Résultat:**
 
-- 1 hypothèse ou thèse prioritaire
-- 2 contre-arguments centraux
-- 1 test de résistance planifié
+- une hypothèse ou thèse prioritaire
+- des contre-arguments centraux
+- un test de résistance possible
 
 ## 3. Structurateur
 
@@ -322,8 +324,8 @@ Matériel (notes, mots-clés): …
 
 **Résultat:**
 
-- 1 plan
-- 2 à 3 lacunes de preuve marquées
+- un plan
+- des lacunes de preuve marquées
 
 ## 4. Texte à partir de notes
 
@@ -333,7 +335,7 @@ Faire formuler des paragraphes à partir de votre propre matériel, sans céder 
 
 ### Tâche
 
-Choisissez **un** point du plan (par exemple «argument principal 1») et fournissez 8 à 12 puces (preuves, observations, citations ou paraphrases, termes).
+Choisissez **un** point du plan (par exemple «argument principal 1») et fournissez des puces (preuves, observations, citations ou paraphrases, termes).
 
 ```markdown
 Rôle: générateur de texte à partir de notes.
@@ -350,12 +352,12 @@ Notes: …
 ### Confrontation critique
 
 - Supprimez toutes les phrases qui ne sont pas directement rattachables à vos notes.\
-- Vérifiez la terminologie: où l'IA lisse-t-elle des termes de manière inadmissible (par exemple «État», «société», «acteur»)?
+- Vérifiez la terminologie: comment l'IA modifie-t-elle vos termes (par exemple «État», «société», «acteur»)?
 
 **Résultat:**
 
-- 1 paragraphe
-- 1 deuxième version du paragraphe, dans laquelle vous avez précisé vous-même 3 à 5 phrases
+- un paragraphe
+- une deuxième version, dans laquelle vous avez précisé vous-même l'argumentation
 
 ## 5. Débloqueur
 
@@ -363,7 +365,7 @@ Notes: …
 
 Résoudre des problèmes locaux (transitions, phrases d'ouverture, définitions de termes), sans faire «réécrire» le texte.
 
-### Micro-exercices (choisissez-en 2)
+### Micro-exercices (choix selon vos besoins)
 
 **A) Construire une transition**
 
@@ -401,8 +403,8 @@ Texte: …
 
 **Résultat:**
 
-- 1 transition révisée ou 1 définition révisée
-- 1 courte justification de votre choix de variante
+- une transition révisée ou une définition révisée
+- une courte justification de votre choix
 
 ## 6. Vérificateur de logique
 
@@ -420,7 +422,7 @@ Analyse mon texte (max. 300 mots) comme une carte d'arguments:
 3) les preuves explicites (tirées du texte)
 4) les prémisses implicites (que je présuppose visiblement)
 5) les sauts logiques ou les contradictions possibles
-Donne ensuite 5 recommandations de révision concrètes, classées par effet.
+Donne ensuite des recommandations de révision concrètes, classées par effet.
 Texte: …
 ```
 
@@ -431,8 +433,8 @@ Texte: …
 
 **Résultat:**
 
-- 1 carte d'arguments
-- 2 révisions ciblées dans le texte, avec une marque de ce qui s'améliore sur le plan logique
+- une carte d'arguments
+- des révisions ciblées dans le texte, avec une justification de la manière dont elles modifient l'argumentation
 
 ## 7. Correcteur et traducteur
 
@@ -467,9 +469,8 @@ Langue cible: …
 
 **Résultat:**
 
-- 1 version corrigée
-- en option: 1 traduction
-- en option: 1 glossaire
+- une version corrigée
+- en option: une traduction et un glossaire
 
 ## 8. Rédacteur de résumé
 
@@ -498,8 +499,8 @@ Base textuelle: …
 
 **Résultat:**
 
-- 1 résumé
-- 1 méta-commentaire en 2 phrases: qu'est-ce que l'IA a mis à tort en avant ou omis?
+- un résumé
+- un court commentaire: comment le résumé pondère-t-il votre argumentation par rapport à votre texte?
 
 ## 9. Vérificateur de compréhension (deuxième passage)
 
@@ -521,17 +522,17 @@ Texte: …
 
 **Résultat:**
 
-- 3 passages précisés dans le texte, 1 à 2 phrases révisées chacun
+- des passages précisés dans le texte, avec la justification de la révision
 
 ## Résultat d'apprentissage
 
 À la fin, vous avez un petit ensemble d'artefacts réutilisables scientifiquement:
 
 - le plan (avec les lacunes de preuve)\
-- 1 à 3 paragraphes révisés (avec des révisions traçables)\
+- un argument substantiellement révisé (avec des révisions traçables)\
 - la carte d'arguments (vérification logique)\
 - le résumé (et en option la traduction et le glossaire)\
-- le journal IA avec au moins 6 entrées
+- le journal IA des interactions pertinentes avec l'IA et des décisions qui en découlent
 
 ## Ressources complémentaires
 

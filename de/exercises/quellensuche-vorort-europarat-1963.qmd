@@ -10,7 +10,7 @@ author:
     affiliations:
       - "Universität Bern"
 date: "2025-12-29"
-date-modified: "2026-08-16"
+date-modified: "2026-12-10"
 categories: [Quellen]
 image: ../../assets/images/source_research_Gemini_Generated_Image_u5ngfyu5ngfyu5ng.png
 tags:
@@ -59,19 +59,19 @@ Beachten Sie bei der Archivarbeit **Schutzfristen, Nutzungsbedingungen und digit
 
 ## Auf einen Blick
 
-| Angabe                   | Wert                                                                                                                                   |
-| ------------------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
-| **Dauer**                | mehrere Tage, davon ca. 6 bis 8 Stunden am Bildschirm                                                                                  |
-| **Niveau**               | Advanced                                                                                                                               |
-| **Kernpfad**             | 1 → 2 → 3 → 4 → 6 → 7 → 8                                                                                                              |
-| **Optionale Vertiefung** | 5 (Sekundärliteratur und Referenzwerke)                                                                                                |
-| **Abgabe (Minimum)**     | [Rechercheprotokoll](../glossary.qmd#gl-rechercheprotokoll): 15 Einträge. [KI-Protokoll](../glossary.qmd#gl-ki-protokoll): 3 Einträge. |
+| Angabe                   | Wert                                                                                                                                                       |
+| ------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Dauer**                | mehrere Tage, davon ca. 6 bis 8 Stunden am Bildschirm                                                                                                      |
+| **Niveau**               | Advanced                                                                                                                                                   |
+| **Kernpfad**             | 1 → 2 → 3 → 4 → 6 → 7 → 8                                                                                                                                  |
+| **Optionale Vertiefung** | 5 (Sekundärliteratur und Referenzwerke)                                                                                                                    |
+| **Abgabe (Minimum)**     | [Rechercheprotokoll](../glossary.qmd#gl-rechercheprotokoll) Ihrer Suchen. [KI-Protokoll](../glossary.qmd#gl-ki-protokoll) der relevanten KI-Interaktionen. |
 
 ::: callout-important
 
 ## Diese Übung ist ein mehrtägiges Rechercheprojekt
 
-Diese Übung ist keine Übung für einen Nachmittag. Sie öffnen fünf Portale, Sie führen mindestens zehn dokumentierte Suchen durch, und Sie erstellen eine Shortlist von zehn Archiveinheiten.
+Diese Übung ist keine Übung für einen Nachmittag. Sie arbeiten mit mehreren Portalen, Sie dokumentieren Ihre Suchen, und Sie erstellen eine begründete Shortlist von Archiveinheiten.
 
 Planen Sie die Arbeit in drei Etappen:
 
@@ -85,6 +85,8 @@ Wenn Sie die Dossiers wirklich einsehen wollen, rechnen Sie mit zusätzlichen Wo
 :::
 
 ## Was Sie brauchen
+
+Entwickeln und erproben Sie geeignete Recherchestrategien. Diskutieren Sie, wie die KI, die Erschliessung der Bestände und die Suchinfrastruktur die Auswahl und Sichtbarkeit historischer Quellen beeinflussen. Die Schritte, Prompts und Tabellen sind Anregungen, keine verbindlichen Abläufe. Wählen Sie Ihr Vorgehen selbst und begründen Sie Ihre methodischen Entscheidungen.
 
 **Fachliches Wissen**
 
@@ -160,7 +162,7 @@ Skizzieren Sie in 10 Minuten ein Arbeitsmodell des _Entscheidungsprozesses_ (Akt
 ### Aufgabe (KI-Exploration)
 
 ```markdown
-Zerlege die Forschungsfrage in 4–6 Teilfragen, die jeweils quellenbasiert überprüfbar sind.
+Zerlege die Forschungsfrage in Teilfragen, die jeweils quellenbasiert überprüfbar sind.
 Gib für jede Teilfrage an, welche Dokumenttypen als Evidenz dienen könnten.
 ```
 
@@ -202,7 +204,7 @@ Ordne jede Quelle einer Arena zu (Bundesrat / Departement / Parlament / Verband 
 
 ### Reflexion
 
-Wo „erfindet“ KI typischerweise Quellen (z. B. scheinbar konkrete Protokolle oder Briefe ohne Nachweis)? Notieren Sie drei Risikofelder.
+Wie beurteilen Sie die Zuverlässigkeit der Quellenangaben in der Antwort? Prüfen Sie, ob sich die genannten Quellen nachweisen lassen, und notieren Sie die Risikofelder, die Sie dabei erkennen.
 
 ## 3. Systematische Suche I: Kontextgerüst über Tertiärquellen
 
@@ -216,25 +218,27 @@ Ein **orientierendes Referenzgerüst** aufbauen, bevor die Tiefenrecherche begin
 - [Dodis: Beitritt zum Europarat 1963](https://www.dodis.ch/de/beitritt-zum-europarat-1963)
 - [Année Politique Suisse: Europarat](https://anneepolitique.swiss/articles?keywords%5B%5D=99)
 - [Amtsdruckschriften der Schweiz (Bundesarchiv)](https://www.amtsdruckschriften.bar.admin.ch/)
-- [chgov.bar.admin.ch (Bundesarchiv)](https://www.chgov.bar.admin.ch/)
-- [e-newspaperarchives.ch (ETH-Bibliothek Zürich)](https://www.e-newspaperarchives.ch/)
-- [Archives Online (Staatsarchive der Schweiz)](https://www.archives-online.org/)
+- [Protokolle des Bundesrates 1848–1975 (chgov.bar.admin.ch, Bundesarchiv)](https://www.chgov.bar.admin.ch/)
+- [e-newspaperarchives.ch (Schweizerische Nationalbibliothek)](https://www.e-newspaperarchives.ch/)
+- [Archives Online (Bundesarchiv sowie Staats- und Kantonsarchive)](https://www.archives-online.org/)
 - [e-periodica.ch (ETH-Bibliothek Zürich)](https://www.e-periodica.ch/)
 - [IMPRESSO Project](https://impresso-project.ch/)
 - [Memobase](https://memobase.ch/)
 - [swisscollections.ch](https://swisscollections.ch/)
 
+Jedes Portal hat eine eigene Suchlogik. Die Portale unterscheiden sich zum Beispiel darin, ob sie Volltext oder nur Katalogdaten durchsuchen und ob sie Boolesche Operatoren, Phrasen und Trunkierung unterstützen. Lesen Sie die Hilfeseite des Portals, bevor Sie Treffer und Nullresultate deuten.
+
 ### Aufgabe (KI als Suchassistent, nicht als Quelle)
 
 ```markdown
-Erstelle eine Liste von 15 Suchorten (Portale, Kataloge, Editionen, Archive, Datenbanken),
+Erstelle eine Liste von Suchorten (Portale, Kataloge, Editionen, Archive, Datenbanken),
 die für die Frage nach dem Vorort und dem Europaratsbeitritt 1963 relevant sein könnten.
 Gib pro Suchort 1–2 typische Trefferarten an (z. B. Botschaft, Protokoll, Dossier, Zeitungsartikel).
 ```
 
 ### Validierung
 
-- Öffnen Sie mindestens **5** genannte Suchorte und testen Sie je **2** Suchanfragen.
+- Öffnen Sie die Suchorte, die Ihnen für Ihre Strategie geeignet scheinen, und testen Sie mehrere Suchanfragen. Beurteilen Sie, wie zuverlässig die Liste der KI ist.
 - Dokumentieren Sie **Nullresultate** (falsche Arena, falscher Begriff, falscher Zeitraum, fehlende Digitalisierung).
 
 ## 4. Systematische Suche II: Kataloge, Datenbanken, Amtsdruckschriften
@@ -254,7 +258,7 @@ Erstellen Sie drei Begriffsfelder (DE/FR/EN):
 ### Aufgabe B (KI-gestützt): kontrollierte Synonymlisten
 
 ```markdown
-Erstelle für die drei Begriffsfelder (Akteur / Institution-Ereignis / Prozess) je 12–20 Suchbegriffe.
+Erstelle für die drei Begriffsfelder (Akteur / Institution-Ereignis / Prozess) je eine Liste von Suchbegriffen.
 Bedingungen:
 - DE/FR/EN getrennt ausgeben
 - historische Schreibweisen und Abkürzungen berücksichtigen
@@ -271,7 +275,7 @@ Bedingungen:
 
 ### Ziel
 
-Eine belastbare Ausgangsbasis an Sekundärliteratur (inkl. Bibliografien) schaffen.
+Eine belastbare Ausgangsbasis an Sekundärliteratur (inkl. Bibliografien) schaffen. Dieser Schritt ist optional. Er ist der Weg zu mehr Literatur, wenn Ihre Fragestellung sie braucht.
 
 ### Aufgabe A: Katalogstrategie
 
@@ -298,12 +302,12 @@ Hier sind meine bisherigen Suchbegriffe und Trefferprobleme:
 - "SHIV AND Beitritt": 0 Treffer.
 - "Interessenverband AND Europapolitik": über 800 Treffer, kaum einschlägig.
 Optimiere die Suchbegriffe für Kataloge (Boolean, Phrasen, Trunkierung).
-Gib 6 Varianten an und erkläre kurz, welches Problem jede Variante adressiert.
+Gib mehrere Varianten an und erkläre kurz, welches Problem jede Variante adressiert.
 ```
 
 ### Deliverable
 
-- **Kurzannotierte Bibliografie** (8–12 Titel) mit:
+- **Kurzannotierte Bibliografie** der Titel, die Sie tatsächlich verwendet haben, mit:
   - Fragerelevanz (1–2 Sätze)
   - erwartetem Quellenwert (welche Primärquellen werden zitiert?)
 
@@ -323,16 +327,16 @@ Wählen Sie:
 
 ### Rechercheprotokoll, Abschnitt Schneeballverfahren
 
-- zentrale Referenzen (10–20),
+- zentrale Referenzen,
 - zitierte Primärquellen (Archive, Signaturen, Dokumenttypen),
 - wiederkehrende Akteure und Kommissionen.
 
 ### Aufgabe (KI-Exploration)
 
-Ersetzen Sie im folgenden Prompt die beiden Beispielangaben durch Ihre eigenen acht Angaben.
+Ersetzen Sie im folgenden Prompt die beiden Beispielangaben durch Ihre eigenen Angaben.
 
 ```markdown
-Ich habe folgende 8 Literatur- oder Quellenangaben:
+Ich habe folgende Literatur- oder Quellenangaben:
 1. Altermatt, Bernhard und Gilbert Casasus (Hg.): 50 Jahre Engagement der Schweiz im Europarat 1963–2013. Zürich 2013.
 2. Dodis-Dokument 5020: Aktennotiz Petitpierre, Bern, 7.7.1949.
 3. …
@@ -374,7 +378,7 @@ Rekonstruieren Sie für **ein** Archiv:
 
 ### Aufgabe B: Dossier-Shortlist (1960–1963)
 
-Erstellen Sie eine Shortlist von **10 Einheiten** mit:
+Erstellen Sie eine begründete Shortlist der Einheiten, die Sie für Ihre Frage auswerten würden, mit:
 
 - Signatur oder Permalink,
 - Titel und Laufzeit,
@@ -388,7 +392,7 @@ Schlage drei Suchpfade vor:
 1) akteurszentriert
 2) prozessorientiert
 3) ereigniszentriert
-Je Pfad: 8–12 Suchbegriffe (DE/FR/EN) inkl. Namensvarianten.
+Je Pfad: Suchbegriffe (DE/FR/EN) inkl. Namensvarianten.
 ```
 
 ::: callout-caution
@@ -415,22 +419,22 @@ Notieren Sie im Rechercheprotokoll, welche Texte maschinell erkannt wurden. Verg
 
 ### Rechercheprotokoll, Abschnitt Suche
 
-Mindestens:
+Das Rechercheprotokoll dokumentiert Ihre Suchen so, dass andere sie nachvollziehen können. Es enthält zum Beispiel:
 
 - Datum, Tool/Portal, Query, Filter, Trefferzahl
 - Auswahlkriterien
 - Bias-Notizen ([Texterkennung](../glossary.qmd#gl-ocr), [Handschriftenerkennung](../glossary.qmd#gl-htr), Erschliessung, Sprache)
 
-### Reflexionsfragen (250–400 Wörter)
+### Reflexionsfragen
 
-- Was hat KI konkret **beschleunigt**?
-- Wo hat sie **verführt** (Scheinspezifik, Anachronismen)?
+- Was hat KI konkret **beeinflusst** (Tempo, Auswahl, Begriffe)?
+- Wie hat der KI-Einsatz Ihre Recherche beeinflusst?
 - Welche Validierungsschritte haben Sie eingeführt?
 - Welche Entscheidungen blieben zwingend menschlich?
 
 ### KI-Protokoll (Anhang)
 
-Mindestens 3 Einträge. Jeder Eintrag enthält:
+Das KI-Protokoll dokumentiert die KI-Interaktionen, die für Ihre Arbeit relevant sind, und die methodischen Entscheidungen, die Sie daraus ableiten. Ein Eintrag enthält zum Beispiel:
 
 - den Prompt im Wortlaut,
 - die gekürzte Antwort,
@@ -441,10 +445,10 @@ Mindestens 3 Einträge. Jeder Eintrag enthält:
 Am Ende verfügen Sie über diese Artefakte:
 
 1. Quellen-Matrix (Teilfragen × Quellentypen)
-2. Rechercheprotokoll (≥ 15 Einträge)
-3. Shortlist: 10 Primärquellen-Einheiten
-4. Kurzannotierte Bibliografie (8–12 Titel)
-5. Reflexion zum KI-Einsatz inkl. KI-Protokoll (≥ 3 Einträge)
+2. Rechercheprotokoll
+3. Begründete Shortlist von Primärquellen-Einheiten
+4. Kurzannotierte Bibliografie der verwendeten Literatur
+5. Reflexion zum KI-Einsatz inkl. KI-Protokoll
 
 Dazu kommt eine methodische Einsicht: Sie können begründen, welche Suchwege belastbare Treffer liefern und wo eine KI-Antwort nur plausibel klingt.
 

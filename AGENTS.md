@@ -175,20 +175,30 @@ Prettier formats `.md`, `.yml`, and `.json` files, and also a YAML code block in
 
 ### Exercise Structure
 
-Each exercise follows a fixed pedagogical structure. Use `de/exercises/prompt-engineering.qmd` or `de/exercises/quellenkritik-bundesrat-europarat-1949.qmd` as the reference.
+Each exercise follows a common pedagogical structure. Use `de/exercises/prompt-engineering.qmd` or `de/exercises/quellenkritik-bundesrat-europarat-1949.qmd` as the reference.
 
 1. `## Überblick und didaktisches Ziel`: give the context, and name the competencies that the exercise trains.
 2. `## Was Sie brauchen`: name the duration, the core path, the optional steps, the hand-in minimum, the knowledge that the learner needs, and the capabilities that the tool needs. State the hand-in minimum here, not only in the hand-in section.
 3. `## Lernziele`: list what the learner can do after the exercise.
-4. Numbered steps, for example `## 1. Orientierung`, each with four parts:
+4. Numbered steps, for example `## 1. Orientierung`. Each step states a didactic goal, a task, and an expected result. The four parts below are the default form, not a required sequence:
    - `### Ziel`: state the result of the step.
-   - `### Aufgabe`: give the manual task.
-   - `### Aufgabe ... mittels KI`: give the prompt or the workflow to test.
-   - `### Arbeitsauftrag (Reflexion)`: compare the AI output with the manual work.
+   - `### Aufgabe`: give the task.
+   - `### Aufgabe ... mittels KI`: give a prompt or a workflow as a suggestion. Add this part only where AI use serves the goal.
+   - `### Arbeitsauftrag (Reflexion)`: ask an open question about the AI output and the learner's decisions.
 5. `## Lernergebnis`: list the artifacts, the protocols, and the insights that the learner takes away.
 6. `## Bibliographie`
 
 ### Pedagogical Principles
+
+The audience is graduate history students. They know historical method. The course teaches how AI changes historical research.
+
+Prescribe methodological standards, not methodological procedures:
+
+- Let the learner choose the approach, and ask the learner to justify each methodological decision.
+- Present prompts, tables, and work steps as suggestions, not as mandatory procedures.
+- Do not set a quantity without a methodological function. A comparison of two prompt variants needs two variants. It does not need a quota of experiments.
+- Do not set a minimum number of KI-Protokoll entries. The KI-Protokoll records the relevant interactions and the decisions that follow from them.
+- Ask open questions about AI output. Do not presuppose an AI error or an AI benefit.
 
 An exercise must promote:
 

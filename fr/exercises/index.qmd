@@ -1,7 +1,7 @@
 ---
 title: "Exercices"
 lang: fr
-date-modified: "2026-08-17"
+date-modified: "2026-12-10"
 listing:
   id: exercises
   # Ordre d'apprentissage, et non alphabétique. « sort: false » conserve cet ordre.
@@ -38,6 +38,12 @@ Chaque exercice commence par la section «En un coup d'œil». Cette section nom
 - **Rendu (minimum)**: ce que vous présentez à la fin.
 
 Suit ensuite la section «Ce dont vous avez besoin». Elle nomme les connaissances, les capacités nécessaires du système d'IA et les autres outils. Lisez les deux sections avant de commencer l'étape 1.
+
+## Ce que visent les exercices
+
+Chaque exercice formule un objectif didactique, une consigne de travail et un résultat d'apprentissage attendu. Les apprenants choisissent eux-mêmes leur démarche et justifient leurs décisions méthodologiques. Les prompts, les tableaux et les étapes de travail servent de suggestions, et non de déroulements obligatoires.
+
+L'analyse critique de l'IA ne suppose ni erreur ni plus-value. Justifiez votre évaluation à partir du matériel et de votre question de recherche.
 
 ## Ordre recommandé
 

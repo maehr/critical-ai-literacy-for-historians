@@ -50,16 +50,20 @@ exercise, create a stub file in the other two languages.
 
 ## How an exercise is built
 
-Each exercise follows a fixed structure. Use `de/exercises/prompt-engineering.qmd` as the model.
+Each exercise follows a common structure. Use `de/exercises/prompt-engineering.qmd` as the model.
 
 1. `## Überblick und didaktisches Ziel`: give the context, and name the competencies.
 2. `## Was Sie brauchen`: give the duration, the core path, the optional steps, the hand-in minimum, the
    prior knowledge, and the capabilities that the tool needs.
 3. `## Lernziele`: list what the learner can do after the exercise.
-4. Numbered steps, for example `## 1. Orientierung`. Each step holds four parts: `### Ziel`,
-   `### Aufgabe`, `### Aufgabe ... mittels KI`, and `### Arbeitsauftrag (Reflexion)`.
+4. Numbered steps, for example `## 1. Orientierung`. Each step states a goal, a task, and an expected
+   result. The default parts are `### Ziel`, `### Aufgabe`, `### Aufgabe ... mittels KI`, and
+   `### Arbeitsauftrag (Reflexion)`. Add an AI task only where AI use serves the goal.
 5. `## Lernergebnis`: list the artifacts, the protocols, and the insights.
 6. `## Bibliographie`
+
+Prescribe methodological standards, not methodological procedures. Present prompts, tables, and work
+steps as suggestions. Do not set quotas without a methodological function. See `AGENTS.md` section 11.
 
 ## The metadata standard
 

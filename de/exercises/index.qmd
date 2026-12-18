@@ -1,7 +1,7 @@
 ---
 title: Übungen
 lang: de
-date-modified: "2026-08-15"
+date-modified: "2026-12-10"
 listing:
   id: exercises
   # Lernreihenfolge, nicht alphabetisch. "sort: false" behält diese Reihenfolge bei.
@@ -38,6 +38,12 @@ Jede Übung beginnt mit dem Abschnitt «Auf einen Blick». Dieser Abschnitt nenn
 - **Abgabe (Minimum)**: was Sie am Ende vorlegen.
 
 Danach folgt der Abschnitt «Was Sie brauchen». Er nennt das Wissen, die nötigen Fähigkeiten des KI-Systems und die weiteren Werkzeuge. Lesen Sie beide Abschnitte, bevor Sie mit Schritt 1 beginnen.
+
+## Wie die Übungen gemeint sind
+
+Jede Übung formuliert ein didaktisches Ziel, einen Arbeitsauftrag und ein erwartetes Lernergebnis. Die Lernenden wählen ihr Vorgehen selbst und begründen ihre methodischen Entscheidungen. Prompts, Tabellen und Arbeitsschritte dienen als Anregungen, nicht als verbindliche Abläufe.
+
+Die kritische Auseinandersetzung mit KI setzt weder Fehler noch einen Mehrwert voraus. Begründen Sie Ihre Beurteilung anhand des Materials und Ihrer Forschungsfrage.
 
 ## Empfohlene Reihenfolge
 

@@ -1,7 +1,7 @@
 ---
 title: Exercises
 lang: en
-date-modified: "2026-08-16"
+date-modified: "2026-12-10"
 listing:
   id: exercises
   # Learning order, not alphabetical order. "sort: false" keeps this order.
@@ -38,6 +38,12 @@ Each exercise starts with the section "At a glance". This section names five ite
 - **Hand-in (minimum)**: what you present at the end.
 
 The section "What you need" follows. It names the knowledge, the necessary capabilities of the AI system and the other tools. Read both sections before you start with step 1.
+
+## How the Exercises Are Meant
+
+Each exercise states a teaching goal, a task and an expected learning result. The learners choose their own approach and justify their methodological decisions. Prompts, tables and work steps serve as suggestions, not as binding procedures.
+
+A critical examination of AI assumes neither errors nor added value. Justify your assessment with reference to the material and your research question.
 
 ## Recommended Order
 

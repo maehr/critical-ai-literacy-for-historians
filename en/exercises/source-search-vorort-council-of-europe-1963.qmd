@@ -10,7 +10,7 @@ author:
     affiliations:
       - "University of Bern"
 date: "2025-12-29"
-date-modified: "2026-08-16"
+date-modified: "2026-12-10"
 categories: [Sources]
 image: ../../assets/images/source_research_Gemini_Generated_Image_u5ngfyu5ngfyu5ng.png
 tags:
@@ -66,19 +66,19 @@ For work in an archive, note the **protection periods, the terms of use and the 
 
 ## At a Glance
 
-| Item                   | Value                                                                                                                  |
-| ---------------------- | ---------------------------------------------------------------------------------------------------------------------- |
-| **Duration**           | several days, of which about 6 to 8 hours at the screen                                                                |
-| **Level**              | Advanced                                                                                                               |
-| **Core path**          | 1 → 2 → 3 → 4 → 6 → 7 → 8                                                                                              |
-| **Optional deepening** | 5 (secondary literature and reference works)                                                                           |
-| **Hand-in (minimum)**  | [Search log](../glossary.qmd#gl-rechercheprotokoll): 15 entries. [AI log](../glossary.qmd#gl-ki-protokoll): 3 entries. |
+| Item                   | Value                                                                                                                                            |
+| ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Duration**           | several days, of which about 6 to 8 hours at the screen                                                                                          |
+| **Level**              | Advanced                                                                                                                                         |
+| **Core path**          | 1 → 2 → 3 → 4 → 6 → 7 → 8                                                                                                                        |
+| **Optional deepening** | 5 (secondary literature and reference works)                                                                                                     |
+| **Hand-in (minimum)**  | [Search log](../glossary.qmd#gl-rechercheprotokoll) of your searches. [AI log](../glossary.qmd#gl-ki-protokoll) of the relevant AI interactions. |
 
 ::: callout-important
 
 ## This exercise is a research project over several days
 
-This exercise is not an exercise for one afternoon. You open five portals, you run at least ten documented searches, and you build a shortlist of ten archive units.
+This exercise is not an exercise for one afternoon. You work with several portals, you document your searches, and you build a reasoned shortlist of archive units.
 
 Plan the work in three stages:
 
@@ -92,6 +92,8 @@ If you really want to consult the dossiers, plan for additional weeks. A request
 :::
 
 ## What You Need
+
+Develop and test suitable search strategies. Discuss how the AI, the cataloguing of the holdings and the search infrastructure shape the selection and visibility of historical sources. The steps, prompts and tables are suggestions, not binding procedures. Choose your own approach and give reasons for your methodological decisions.
 
 **Subject knowledge**
 
@@ -167,7 +169,7 @@ Sketch a working model of the _decision process_ in 10 minutes (actors, arenas, 
 ### Task (AI Exploration)
 
 ```markdown
-Break the research question into 4–6 sub-questions that I can check against sources.
+Break the research question into sub-questions that I can check against sources.
 For each sub-question, state which document types could serve as evidence.
 ```
 
@@ -209,7 +211,7 @@ Assign each source to an arena (Federal Council / department / parliament / asso
 
 ### Reflection
 
-Where does an AI typically "invent" sources, for example minutes or letters that look concrete but carry no record? Note three fields of risk.
+How do you assess the reliability of the source references in the answer? Check whether the named sources can be traced, and note the fields of risk that you recognize in the process.
 
 ## 3. Systematic Search I: A Context Frame from Tertiary Sources
 
@@ -223,25 +225,27 @@ Build an **orienting frame of reference** before the deep search starts.
 - [Dodis: Accession to the Council of Europe 1963](https://www.dodis.ch/en/accession-to-the-council-of-europe-1963)
 - [Année Politique Suisse: Council of Europe](https://anneepolitique.swiss/articles?keywords%5B%5D=99)
 - [Official Publications of Switzerland (Federal Archives)](https://www.amtsdruckschriften.bar.admin.ch/)
-- [chgov.bar.admin.ch (Federal Archives)](https://www.chgov.bar.admin.ch/)
-- [e-newspaperarchives.ch (ETH Library Zurich)](https://www.e-newspaperarchives.ch/)
-- [Archives Online (State Archives of Switzerland)](https://www.archives-online.org/)
+- [Federal Council Minutes 1848–1975 (chgov.bar.admin.ch, Federal Archives)](https://www.chgov.bar.admin.ch/)
+- [e-newspaperarchives.ch (Swiss National Library)](https://www.e-newspaperarchives.ch/)
+- [Archives Online (Federal Archives and state and cantonal archives)](https://www.archives-online.org/)
 - [e-periodica.ch (ETH Library Zurich)](https://www.e-periodica.ch/)
 - [IMPRESSO Project](https://impresso-project.ch/)
 - [Memobase](https://memobase.ch/)
 - [swisscollections.ch](https://swisscollections.ch/)
 
+Each portal has its own search logic. The portals differ, for example, in whether they search full text or only catalogue data, and in whether they support Boolean operators, phrases and truncation. Read the help page of the portal before you interpret hits and null results.
+
 ### Task (AI as a Search Assistant, Not as a Source)
 
 ```markdown
-Build a list of 15 search locations (portals, catalogues, editions, archives, databases)
+Build a list of search locations (portals, catalogues, editions, archives, databases)
 that could matter for the question about the Vorort and the accession to the Council of Europe in 1963.
 For each search location, state 1–2 typical types of hit (for example a message, a minute, a dossier, a newspaper article).
 ```
 
 ### Validation
 
-- Open at least **5** of the named search locations and test **2** queries in each.
+- Open the search locations that seem suitable for your strategy, and test several queries. Assess how reliable the list of the AI is.
 - Document the **null results** (wrong arena, wrong term, wrong period, missing digitization).
 
 ## 4. Systematic Search II: Catalogues, Databases, Official Publications
@@ -261,7 +265,7 @@ Build three fields of terms (DE/FR/EN):
 ### Task B (with AI): Controlled Lists of Synonyms
 
 ```markdown
-Build 12–20 search terms for each of the three fields of terms (actor / institution and event / process).
+Build a list of search terms for each of the three fields of terms (actor / institution and event / process).
 Conditions:
 - Give DE, FR and EN separately.
 - Take historical spellings and abbreviations into account.
@@ -278,7 +282,7 @@ Conditions:
 
 ### Goal
 
-Build a reliable starting base of secondary literature, including bibliographies.
+Build a reliable starting base of secondary literature, including bibliographies. This step is optional. It is the way to more literature if your question needs it.
 
 ### Task A: Catalogue Strategy
 
@@ -305,12 +309,12 @@ Here are my search terms so far and my hit problems:
 - "SHIV AND Beitritt": 0 hits.
 - "Interessenverband AND Europapolitik": over 800 hits, hardly any relevant.
 Optimize the search terms for catalogues (Boolean, phrases, truncation).
-Give 6 variants and explain briefly which problem each variant addresses.
+Give several variants and explain briefly which problem each variant addresses.
 ```
 
 ### Deliverable
 
-- A **short annotated bibliography** of 8 to 12 titles with:
+- A **short annotated bibliography** of the titles that you actually used, with:
   - the relevance to the question (1 to 2 sentences)
   - the expected source value (which primary sources does the title cite?)
 
@@ -330,16 +334,16 @@ Choose:
 
 ### Search Log, Section on Snowballing
 
-- the central references (10 to 20),
+- the central references,
 - the primary sources that the texts cite (archives, references, document types),
 - the actors and commissions that appear again and again.
 
 ### Task (AI Exploration)
 
-Replace the two example entries in the following prompt with your own eight entries.
+Replace the two example entries in the following prompt with your own entries.
 
 ```markdown
-I have the following 8 literature or source references:
+I have the following literature or source references:
 1. Altermatt, Bernhard and Gilbert Casasus (eds.): 50 Jahre Engagement der Schweiz im Europarat 1963–2013. Zurich 2013.
 2. Dodis document 5020: memorandum Petitpierre, Bern, 7.7.1949.
 3. …
@@ -381,7 +385,7 @@ Reconstruct for **one** archive:
 
 ### Task B: Shortlist of Dossiers (1960–1963)
 
-Build a shortlist of **10 units** with:
+Build a reasoned shortlist of the units that you would evaluate for your question, with:
 
 - the reference or permalink,
 - the title and the time span,
@@ -395,7 +399,7 @@ Suggest three search paths:
 1) centred on the actor
 2) centred on the process
 3) centred on the event
-Per path: 8–12 search terms (DE/FR/EN), including variants of names.
+Per path: search terms (DE/FR/EN), including variants of names.
 ```
 
 ::: callout-caution
@@ -422,22 +426,22 @@ Note in the search log which texts a machine recognized. Compare every citation 
 
 ### Search Log, Section on the Search
 
-At a minimum:
+The search log documents your searches so that others can retrace them. It holds, for example:
 
 - the date, the tool or portal, the query, the filters, the number of hits
 - the selection criteria
 - notes on bias ([optical character recognition](../glossary.qmd#gl-ocr), [handwritten text recognition](../glossary.qmd#gl-htr), cataloguing, language)
 
-### Questions for Reflection (250 to 400 Words)
+### Questions for Reflection
 
-- What did the AI concretely **accelerate**?
-- Where did it **mislead** you (false specificity, anachronisms)?
+- What did the AI concretely **influence** (pace, selection, terms)?
+- How did the use of AI influence your research?
 - Which validation steps did you introduce?
 - Which decisions stayed necessarily human?
 
 ### AI Log (Appendix)
 
-At least 3 entries. Each entry holds:
+The AI log documents the AI interactions that are relevant to your work, and the methodological decisions that you derive from them. An entry holds, for example:
 
 - the prompt in its exact wording,
 - the shortened answer,
@@ -448,10 +452,10 @@ At least 3 entries. Each entry holds:
 At the end you hold these artifacts:
 
 1. A matrix of sources (sub-questions × source types)
-2. A search log (15 entries or more)
-3. A shortlist of 10 units of primary sources
-4. A short annotated bibliography (8 to 12 titles)
-5. A reflection on the AI use, with an AI log (3 entries or more)
+2. A search log
+3. A reasoned shortlist of units of primary sources
+4. A short annotated bibliography of the literature used
+5. A reflection on the AI use, with an AI log
 
 One methodological insight comes on top: you can give reasons for which search paths deliver reliable hits, and where an AI answer only sounds plausible.
 

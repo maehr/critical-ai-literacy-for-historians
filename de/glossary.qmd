@@ -3,7 +3,7 @@ lang: de
 title: 'Glossar'
 description: 'Kurze Arbeitsdefinitionen der Fachbegriffe, die in den Übungen vorkommen.'
 date: '2026-08-14'
-date-modified: '2026-08-16'
+date-modified: "2026-12-10"
 toc-depth: 2
 draft: false
 citation: false
@@ -85,7 +85,7 @@ Eine Persona ist ein erfundenes Kurzprofil einer Zielgruppe mit Vorwissen, Motiv
 
 ### KI-Protokoll {#gl-ki-protokoll}
 
-Das KI-Protokoll dokumentiert Ihre KI-Nutzung: Material, Prompt, Antwort, Prüfschritte und Entscheidung. Die Definition, die Vorlage und ein ausgefülltes Beispiel stehen in der Übung [Prompt Engineering](exercises/prompt-engineering.qmd).
+Das KI-Protokoll dokumentiert die für Ihre Arbeit relevanten KI-Interaktionen, wie Sie die Ergebnisse beurteilt haben und welche methodischen Entscheidungen Sie daraus ableiten. Die Definition, ein Formbeispiel und ein ausgefüllter Eintrag stehen in der Übung [Prompt Engineering](exercises/prompt-engineering.qmd).
 
 ### Rechercheprotokoll {#gl-rechercheprotokoll}
 

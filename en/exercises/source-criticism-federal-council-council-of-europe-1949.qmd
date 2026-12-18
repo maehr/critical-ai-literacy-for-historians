@@ -23,7 +23,7 @@ author:
     affiliations:
       - "University of Bern"
 date: "2025-12-29"
-date-modified: "2026-08-16"
+date-modified: "2026-12-10"
 references:
 - id: altermatt-casasus-2013-europarat
   type: book
@@ -59,21 +59,28 @@ This exercise teaches **transferable competencies in source criticism** (externa
 ## Note on digital transmission
 
 The source that we use here exists in an **edited digital edition**. For source criticism, the object of study therefore holds not only the text, but also the **edition layer** (metadata, archive reference, links, editorial guidelines). [@fickers2022criticism]
+
 :::
 
 ## At a Glance
 
-| Item                   | Value                                                                                                                           |
-| ---------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| **Duration**           | about 180 minutes                                                                                                               |
-| **Level**              | Intermediate                                                                                                                    |
-| **Core path**          | 1 → 2 → 3 → 5 → 6                                                                                                               |
-| **Optional deepening** | 4 (contextualization and counter-check)                                                                                         |
-| **Hand-in (minimum)**  | [Source analysis log](../glossary.qmd#gl-analyseprotokoll) on one source. [AI log](../glossary.qmd#gl-ki-protokoll): 6 entries. |
+| Item                   | Value                                                                                                                                                                                                                                                                                                                                                    |
+| ---------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Duration**           | about 180 minutes                                                                                                                                                                                                                                                                                                                                        |
+| **Level**              | Intermediate                                                                                                                                                                                                                                                                                                                                             |
+| **Core path**          | 1 → 2 → 3 → 5 → 6                                                                                                                                                                                                                                                                                                                                        |
+| **Optional deepening** | 4 (systematic counter-check and research plan)                                                                                                                                                                                                                                                                                                           |
+| **Hand-in (minimum)**  | [Source analysis log](../glossary.qmd#gl-analyseprotokoll) on one source. Your interpretation of the source as a short text. [AI log](../glossary.qmd#gl-ki-protokoll) with the AI interactions that are relevant to your work and the methodological decisions that you derive from them, including the comparison with an AI-supported interpretation. |
 
 The core path leads you to a complete source criticism in about 180 minutes. Step 4 costs about 90 minutes more, because you search for further sources.
 
 The two logs have different tasks. The source analysis log describes the source. The AI log describes your AI use. Keep the two separately.
+
+Contextualization belongs to every interpretation, also on the core path. Step 4 deepens it with a systematic counter-check and a research plan. This deepening is optional.
+
+**Core assignment:** Interpret the source with regard to your research question. Compare your interpretation with an AI-supported interpretation. Discuss differences in contextualization, in the weighting of statements, in perspectivity and in epistemic value.
+
+The steps, prompts, matrices and tables are suggestions, and not binding procedures. Choose your approach yourself, and justify your methodological decisions.
 
 ## What You Need
 
@@ -119,16 +126,16 @@ After the exercise you can:
 
 ## Structure of the Exercise
 
-Each step holds:
+Each step offers:
 
 - an **objective**,
-- **concrete tasks**, including optional AI prompts,
+- **suggestions for tasks**, including optional AI prompts,
 - a **work assignment and a reflection assignment**.
 
 1. Orientation: source type, minimal paraphrase, first research heuristic
 2. External criticism: provenance, authenticity, transmission, edition
 3. Internal criticism: speaker position, intention, argument logic, bias
-4. Contextualization and counter-check: triangulation with further sources
+4. Contextualization and counter-check (optional deepening): triangulation with further sources
 5. Evidence value and "veto power": what holds, and what does not?
 6. Documentation and reflection: reproducibility, AI log
 
@@ -140,7 +147,7 @@ A **first controlled classification** of the source as an object: type, situatio
 
 ### Task 1a: Minimal Paraphrase Without AI
 
-Formulate in **at most 4 sentences**:
+Formulate briefly, for example in four sentences:
 
 - Who speaks or acts?
 - What is the occasion?
@@ -190,6 +197,7 @@ This exercise uses an edited version with a checked text. For a scan or for a ha
 A general AI system does not stop at an illegible passage. It inserts a plausible word and marks nothing. The error rate of [handwritten text recognition](../glossary.qmd#gl-htr) depends strongly on the script, the layout and the language [@romein2025assessing; @diezgarcia2025evaluating]. Such errors change every later analysis [@vanstrien2020assessing].
 
 Compare therefore every citation with the digitized item. Note in the [source analysis log](../glossary.qmd#gl-analyseprotokoll) whether a machine recognized the text. The section [Check and classify capabilities](prompt-engineering.qmd#sec-capabilities) explains this point in detail.
+
 :::
 
 ### Work Assignment (Reflection)
@@ -200,7 +208,7 @@ Compare therefore every citation with the digitized item. Note in the [source an
 
 ### Task 2a: First Research Heuristic Without AI
 
-Note three **possible research questions** that you could _in principle_ work on with this source, still without a delimitation. Examples of question types:
+Note some **possible research questions** that you could _in principle_ work on with this source, still without a delimitation. Examples of question types:
 
 - conceptual history (neutrality as an argument)
 - institutional history (decision paths in foreign policy)
@@ -217,7 +225,7 @@ For each question, name the additional source types that I need for the counter-
 
 ### Work Assignment (Reflection)
 
-- Which of your three questions **depends most strongly** on this specific source (high binding to the source)?
+- Which of your questions **depends most strongly** on this specific source (high binding to the source)?
 - Which question depends **least** on the source (you would formulate it "similarly" with other sources)?
 - Which terms already carry **an interpretation** (for example "neutrality", "Europe", "compatibility")?
 
@@ -239,11 +247,11 @@ Collect from the Dodis page and record:
 - the institutional context (department, commissions, participating organizations)
 - the tags, persons, organizations and geography (as edition metadata)
 
-**Result:** a small table and 5 to 8 lines of "edition notes" (What does the edition deliver? What stays open?).
+**Possible result:** for example a small table and short "edition notes" (What does the edition deliver? What stays open?).
 
 ### Task 2: Authenticity as a Question Form
 
-Formulate three verifiable questions on authenticity, for example:
+Formulate verifiable questions on authenticity, for example:
 
 - Is this an original, a copy or an edited version?
 - Are there signs of later editing (cuts, translations, editorial normalization)?
@@ -293,8 +301,8 @@ Important:
 
 ### Reflection Assignment
 
-- Where does the AI add systematically, and where does it **hallucinate** assumptions about the transmission?
-- Which metadata does it adopt correctly, and which stay vague or wrong?
+- How do you rate the reliability of the answer on the transmission? Does the AI add information that is not in the material, and what does it base it on?
+- How do the metadata in the answer relate to the information of the Dodis edition?
 - How far does the explicit marking of the levels force methodological clarity?
 
 ## 3. Internal Source Criticism: Intent, Standpoint, Argument Logic, Bias
@@ -312,7 +320,7 @@ Determine the function of the memorandum in the administrative context, with a p
 - Does it steer the internal formation of opinion?
 - Does it mark a red line (neutrality as a stop signal)?
 
-**Result:** 1 paragraph (6 to 10 sentences) that argues the _function_ and the _addressing_, with evidence from the text.
+**Possible result:** a paragraph that argues the _function_ and the _addressing_, with evidence from the text.
 
 ### Task 2: Argument Mapping (Neutrality as the Key Operator)
 
@@ -323,7 +331,7 @@ Extract all passages on neutrality, compatibility or decision processes, and bre
 - **assumption**
 - **implication (so what)**
 
-**Format suggestion (Markdown):**
+**Format suggestion (Markdown, optional):**
 
 ```markdown
 - Claim:
@@ -335,7 +343,7 @@ Extract all passages on neutrality, compatibility or decision processes, and bre
 
 ### Task 3: Witting Against Unwitting Testimony
 
-Mark two examples for each of:
+Mark examples of:
 
 - **witting testimony** (deliberately addressed communications, statements of a position)
 - **unwitting testimony** (things taken for granted, implicit norms, institutional routines)
@@ -390,8 +398,8 @@ Rules:
 ### Reflection Assignment
 
 - Which readings of the AI are close to the text, and which are speculative?
-- Where does the AI level institutional perspectives into general statements?
-- Which hermeneutic steps stay impossible to automate here as well?
+- How does the AI deal with institutional perspectives, and with which consequences for the interpretation?
+- Which hermeneutic steps could the AI take over, and which could it not?
 
 ## 4. Contextualization and Counter-Check: Triangulation Instead of "Context as Décor"
 
@@ -399,11 +407,13 @@ Rules:
 
 Check the force of the memorandum through a **comparative embedding**: what is specific? what is routine? what is strategic?
 
+This step is an optional deepening. It adds a systematic counter-check and a research plan to the contextualization of your interpretation.
+
 ### Task 1: Intertextual Search for Traces (Laid Out in the Document)
 
 The memorandum points indirectly to further contexts, for example commissions, private federalist networks and the comparison with Sweden.
 
-Build a **research matrix** with at least 6 rows:
+You can, for example, build a **research matrix**:
 
 | Trace in the text | What exactly to search? | Expected source type | Where to search? | Purpose of the counter-check |
 | ----------------- | ----------------------- | -------------------- | ---------------- | ---------------------------- |
@@ -418,7 +428,7 @@ Examples for "Where to search?", as categories and not as a complete list:
 
 ### Task 2: Counterfactual Counter-Question (Control Instrument)
 
-Formulate two counter-questions that _challenge_ the memorandum:
+Formulate counter-questions that _challenge_ the memorandum, for example:
 
 - What would I have to find so that the thesis "neutrality prevented the accession" becomes **too crude**?
 - What would I have to find so that the statement on the referendum looks like **strategic rhetoric** and not like a forecast?
@@ -445,9 +455,9 @@ Make no claims about the content of these sources. Give only the plan and the he
 ```markdown
 Derive a systematic research plan from the memorandum (Bern, 7.7.1949, Petitpierre/Hansen).
 
-1) Name at least:
-   - 5 additional primary sources (different genres)
-   - 3 types of secondary literature
+1) Name:
+   - additional primary sources (different genres)
+   - types of secondary literature
 
 2) Assign each source to a concrete purpose of verification
    (for example confirmation, contextualization, refutation).
@@ -462,9 +472,9 @@ Constraints:
 
 ### Reflection Assignment
 
-- Which contexts does the AI prioritize systematically (politics, institutions)?
-- Which contexts are conspicuously missing (for example media, law, economy)?
-- Where does the AI tend to use "context" as an explanation instead of as a means of verification?
+- How does the AI weight which contexts (for example politics, institutions, media, law, economy)?
+- Which consequences does this weighting have for your counter-check?
+- Does the AI use "context" as a means of verification or as an explanation?
 
 ## 5. Evidence Value and "Veto Power": What Does the Source Support, and What Not?
 
@@ -488,7 +498,7 @@ Guiding questions:
 
 ### Task 2: Micro-Hypotheses with a Path to Falsification
 
-Formulate two micro-hypotheses of one sentence each, for example:
+Formulate brief micro-hypotheses, for example:
 
 - "In 1949, neutrality works as an institutional gatekeeper term that blocks a rapprochement with the Council of Europe politically."
 - "The reference to the referendum serves as an argument of legitimation towards foreign interlocutors."
@@ -529,8 +539,8 @@ concrete path to falsification each (which source would have to show what?).
 
 ### Reflection Assignment
 
-- Where is the AI surprisingly restrictive, and where is it too generous?
-- Which statements look "plausible", but get a correct veto?
+- How do you rate the classifications of the AI in comparison with your own?
+- Which statements that look "plausible" does the AI assign to list B, and how do you rate this assignment?
 - How does the explicit split into A and B change your own urge to interpret?
 
 ### Work Assignment (Reflection)
@@ -556,16 +566,19 @@ Set up a short log:
 - your research question (working version)
 - the external criticism (bullet points)
 - the internal criticism (bullet points)
-- the evidence profile (list A and list B)
+- the evidence profile (for example as list A and list B)
 - the open questions and the next search steps
 
-### Task 2: AI Log (At Least 6 Entries)
+Record your interpretation of the source with regard to the research question separately from the source analysis log, for example as a short text.
 
-Note:
+### Task 2: AI Log
+
+The AI log documents the AI interactions that are relevant to your work, and the methodological decisions that you derive from them. You can note, for example:
 
 - Which prompts did you use (verbatim)?
 - Which answers helped you, and why?
-- Where did you find shortenings or overgeneralizations?
+- How do you rate the reliability of the answers?
+- How does your interpretation differ from the AI-supported interpretation (contextualization, weighting of statements, perspectivity, epistemic value)?
 - Which steps stayed **unavoidably human decisions** (for example the choice of the research question, the weighting of evidence, decisions about context)?
 
 ::: callout-tip
@@ -573,6 +586,7 @@ Note:
 ## Quality criterion
 
 A good source criticism is not the one that "explains everything". It is the one that makes **limits and verification steps** visible: what has support? what is hypothetical? what would you have to check next?
+
 :::
 
 ## Learning Outcome
@@ -580,10 +594,11 @@ A good source criticism is not the one that "explains everything". It is the one
 At the end you hold:
 
 - a **reasoned external and internal source criticism** of Dodis 5020,
+- your **own interpretation** of the source with regard to your research question, compared with an AI-supported interpretation,
 - an **evidence profile**, with the veto points, in relation to a research question,
-- a **research plan** for the context and the counter-check,
-- a **reproducible source analysis log**, with a structured extraction of claims,
-- an **AI log** with at least 6 entries,
+- optionally a **research plan** for the context and the counter-check (step 4),
+- a **reproducible source analysis log**,
+- an **AI log** with the AI interactions that are relevant to your work and the methodological decisions that you derive from them,
 - a considered judgement on **where AI supports exploration** and **where you must limit it methodologically**.
 
 ## Further Resources

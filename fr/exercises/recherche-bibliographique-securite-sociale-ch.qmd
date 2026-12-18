@@ -10,7 +10,7 @@ author:
     affiliations:
       - "Université de Berne"
 date: "2025-12-29"
-date-modified: "2026-08-17"
+date-modified: "2026-12-10"
 categories: [Méthodes]
 image: ../../assets/images/literature_research_Gemini_Generated_Image_77nsl877nsl877ns.png
 tags:
@@ -105,13 +105,13 @@ L'exercice suit un processus circulaire de recherche et d'analyse: le point de d
 
 ## En un coup d'œil
 
-| Indication                      | Valeur                                                                                                                                                                                                            |
-| ------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Durée**                       | env. 1 journée de travail (6 à 8 heures)                                                                                                                                                                          |
-| **Niveau**                      | Intermediate                                                                                                                                                                                                      |
-| **Parcours principal**          | 1 → 2 → 3 → 5 → 6 → 8 → 9                                                                                                                                                                                         |
-| **Approfondissement optionnel** | 4 (voies spécialisées), 7 (cartographie des débats), Advanced Track                                                                                                                                               |
-| **Rendu (minimum)**             | [Journal de recherche documentaire](../glossary.qmd#gl-rechercheprotokoll): 12 entrées. [Journal des rejets](../glossary.qmd#gl-reject-log): 5 entrées. [Journal IA](../glossary.qmd#gl-ki-protokoll): 4 entrées. |
+| Indication                      | Valeur                                                                                                                                                                                                                                              |
+| ------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Durée**                       | env. 1 journée de travail (6 à 8 heures)                                                                                                                                                                                                            |
+| **Niveau**                      | Intermediate                                                                                                                                                                                                                                        |
+| **Parcours principal**          | 1 → 2 → 3 → 5 → 6 → 8 → 9                                                                                                                                                                                                                           |
+| **Approfondissement optionnel** | 4 (voies spécialisées), 7 (cartographie des débats), Advanced Track                                                                                                                                                                                 |
+| **Rendu (minimum)**             | [Journal de recherche documentaire](../glossary.qmd#gl-rechercheprotokoll) avec la section recherche et le [Journal des rejets](../glossary.qmd#gl-reject-log). [Journal IA](../glossary.qmd#gl-ki-protokoll) avec les interactions IA pertinentes. |
 
 Répartissez la journée de travail sur deux ou trois séances. Le parcours principal vous mène à une question de recherche précisée. L'approfondissement optionnel coûte environ 2 heures de plus.
 
@@ -414,9 +414,9 @@ Marque: lesquelles des 3 seraient indispensables pour une section «état de la 
 
 ### Contrôle critique
 
-Tenez dans le journal de recherche documentaire une section _journal des rejets_: au moins 5 résultats rejetés, mais «plausibles et tentants», avec le motif du rejet (mauvaise période, mauvaise arène, seulement de vulgarisation, etc.).
+Tenez dans le journal de recherche documentaire une section _journal des rejets_: notez les résultats rejetés, mais «plausibles et tentants», avec le motif du rejet (mauvaise période, mauvaise arène, seulement de vulgarisation, etc.).
 
-**Livrable**: liste boule de neige (≥ 30 références au total) et section _journal des rejets_ (≥ 5).
+**Livrable**: liste boule de neige et section _journal des rejets_.
 
 ## 6. Tri et évaluation de la qualité: pertinence, argument, méthode, preuve
 
@@ -512,10 +512,10 @@ Faire du travail bibliographique un processus de recherche traçable (orienté F
 
 ### Exigences minimales
 
-- **Journal de recherche documentaire, section recherche**: date, système, requête, filtres, résultats, règles de sélection (≥ 12 entrées)
+- **Journal de recherche documentaire, section recherche**: date, système, requête, filtres, résultats, règles de sélection
 - **Export du logiciel de gestion bibliographique ou BibTeX**: état versionné (date), stratégie pour les doublons
 - **Journal de recherche documentaire, section décisions**: pourquoi un titre a été retenu ou rejeté (en mots-clés)
-- **Journal IA (annexe)**: ≥ 4 entrées avec le prompt, la réponse abrégée, vos corrections ou vos rejets et l'usage prévu
+- **Journal IA (annexe)**: les interactions IA pertinentes, avec le prompt, la réponse abrégée, vos corrections ou vos rejets et l'usage prévu, ainsi que les décisions méthodiques qui en découlent.
 
 ::: callout-warning
 
@@ -534,11 +534,11 @@ Dans cet exercice, l'IA peut aider à élargir les espaces de recherche et à st
 À la fin, vous disposez de ces artefacts:
 
 1. L'énoncé de focus et la carte des débats (1 à 2 pages)
-2. Le journal de recherche documentaire avec sa section recherche (≥ 12 entrées) et sa section _journal des rejets_ (≥ 5 entrées)
+2. Le journal de recherche documentaire avec sa section recherche et sa section _journal des rejets_
 3. La bibliographie brièvement annotée (10 à 15 titres)
 4. Le mémo de débat (400 à 600 mots)
 5. La lacune de recherche, la question de recherche et le champ de risque (env. 1 page)
-6. Le journal IA (annexe, ≥ 4 entrées)
+6. Le journal IA (annexe)
 
 S'y ajoute une connaissance méthodique: vous pouvez justifier quels résultats un catalogue montre et lesquels il cache systématiquement.
 
